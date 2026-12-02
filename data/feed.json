@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T00:37:18+08:00",
+  "generatedAt": "2026-12-02T09:52:20+08:00",
   "lastScanStartedAt": "2026-12-02T00:33:13+08:00",
   "lastScanCompletedAt": "2026-12-02T00:37:17+08:00",
-  "lastVerifiedAt": "2026-12-01T09:27:35+08:00",
+  "lastVerifiedAt": "2026-12-02T09:51:57+08:00",
   "scanMode": "offline-rebuild",
   "scanSummary": {
     "configured": 79,
@@ -4836,7 +4836,8 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/447250.html",
       "alternateUrls": [
         "https://www.gdkm.edu.cn/rlzyb/rczp",
-        "https://www.gaoxiaojob.com/announcement/detail/447509.html"
+        "https://www.gaoxiaojob.com/announcement/detail/447509.html",
+        "https://www.gdkm.edu.cn/rlzyb/rczp/gccrczp/content_61270"
       ],
       "publishedAt": "2026-11-20",
       "headcount": null,
@@ -4845,7 +4846,7 @@
       "rolling": true,
       "verifiedLevel": "lead",
       "sourceAuthority": "repost",
-      "verifiedAt": "2026-11-27T09:14:24+08:00",
+      "verifiedAt": "2026-12-02T09:51:57+08:00",
       "firstSeenAt": "2026-11-22T09:40:06+08:00",
       "affiliation": "广东省教育厅所属公办职业院校；校编非事业编（据转载，官方待核）",
       "remainingVacancies": "仅转载岗位行可读，官方原计划及当前空额未核实，人数null",
@@ -4891,6 +4892,14 @@
         {
           "note": "11月23日平台另一条转载，正文仍指同一第五批公告和11月24日至12月4日首轮；仅作为去重辅助，平台下线不等同单位公告撤销。",
           "url": "https://www.gaoxiaojob.com/announcement/detail/447509.html"
+        },
+        {
+          "note": "12月2日针对变更标记重新实读原转载完整正文及SM01、WM01、GL01、KJ01岗位行：首轮12月4日23:59截止、45岁、港澳/境外认证须报名首日前、校编非事业编未见变化。由另一公开转载定位学校具体原文URL并尝试，仍不可访问；保留lead、headcount=null及reviewNeeded，未将转载行人数当官方核实名额。",
+          "url": "https://www.gaoxiaojob.com/announcement/detail/447250.html"
+        },
+        {
+          "note": "本轮新定位的学校第五批具体原文地址；访问不可用，尚未实读官方正文和附件，仅保留定位证据，不作为核验成功。",
+          "url": "https://www.gdkm.edu.cn/rlzyb/rczp/gccrczp/content_61270"
         }
       ],
       "summary": "新增商贸学院SM01待核线索，转载接受应用经济学博士，首轮11月24日开始至12月4日23:59；港澳认证须报名首日前，校编非事业编。官方403，人数null、条件待确认。",
@@ -4905,7 +4914,8 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/447250.html",
       "alternateUrls": [
         "https://www.gdkm.edu.cn/rlzyb/rczp",
-        "https://www.gaoxiaojob.com/announcement/detail/447509.html"
+        "https://www.gaoxiaojob.com/announcement/detail/447509.html",
+        "https://www.gdkm.edu.cn/rlzyb/rczp/gccrczp/content_61270"
       ],
       "publishedAt": "2026-11-20",
       "headcount": null,
@@ -4914,7 +4924,7 @@
       "rolling": true,
       "verifiedLevel": "lead",
       "sourceAuthority": "repost",
-      "verifiedAt": "2026-11-27T09:14:24+08:00",
+      "verifiedAt": "2026-12-02T09:51:57+08:00",
       "firstSeenAt": "2026-11-22T09:40:06+08:00",
       "affiliation": "广东省教育厅所属公办职业院校；校编非事业编（据转载，官方待核）",
       "remainingVacancies": "仅转载岗位行可读，官方原计划及当前空额未核实，人数null",
@@ -4960,6 +4970,14 @@
         {
           "note": "11月23日平台另一条转载，正文仍指同一第五批公告和11月24日至12月4日首轮；仅作为去重辅助，平台下线不等同单位公告撤销。",
           "url": "https://www.gaoxiaojob.com/announcement/detail/447509.html"
+        },
+        {
+          "note": "12月2日针对变更标记重新实读原转载完整正文及SM01、WM01、GL01、KJ01岗位行：首轮12月4日23:59截止、45岁、港澳/境外认证须报名首日前、校编非事业编未见变化。由另一公开转载定位学校具体原文URL并尝试，仍不可访问；保留lead、headcount=null及reviewNeeded，未将转载行人数当官方核实名额。",
+          "url": "https://www.gaoxiaojob.com/announcement/detail/447250.html"
+        },
+        {
+          "note": "本轮新定位的学校第五批具体原文地址；访问不可用，尚未实读官方正文和附件，仅保留定位证据，不作为核验成功。",
+          "url": "https://www.gdkm.edu.cn/rlzyb/rczp/gccrczp/content_61270"
         }
       ],
       "summary": "新增外语外贸学院WM01待核线索，转载接受应用经济学博士，首轮11月24日开始至12月4日23:59；港澳认证须报名首日前，校编非事业编。官方403，人数null、条件待确认。",
@@ -4974,7 +4992,8 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/447250.html",
       "alternateUrls": [
         "https://www.gdkm.edu.cn/rlzyb/rczp",
-        "https://www.gaoxiaojob.com/announcement/detail/447509.html"
+        "https://www.gaoxiaojob.com/announcement/detail/447509.html",
+        "https://www.gdkm.edu.cn/rlzyb/rczp/gccrczp/content_61270"
       ],
       "publishedAt": "2026-11-20",
       "headcount": null,
@@ -4983,7 +5002,7 @@
       "rolling": true,
       "verifiedLevel": "lead",
       "sourceAuthority": "repost",
-      "verifiedAt": "2026-11-27T09:14:24+08:00",
+      "verifiedAt": "2026-12-02T09:51:57+08:00",
       "firstSeenAt": "2026-11-22T09:40:06+08:00",
       "affiliation": "广东省教育厅所属公办职业院校；校编非事业编（据转载，官方待核）",
       "remainingVacancies": "仅转载岗位行可读，官方原计划及当前空额未核实，人数null",
@@ -5029,6 +5048,14 @@
         {
           "note": "11月23日平台另一条转载，正文仍指同一第五批公告和11月24日至12月4日首轮；仅作为去重辅助，平台下线不等同单位公告撤销。",
           "url": "https://www.gaoxiaojob.com/announcement/detail/447509.html"
+        },
+        {
+          "note": "12月2日针对变更标记重新实读原转载完整正文及SM01、WM01、GL01、KJ01岗位行：首轮12月4日23:59截止、45岁、港澳/境外认证须报名首日前、校编非事业编未见变化。由另一公开转载定位学校具体原文URL并尝试，仍不可访问；保留lead、headcount=null及reviewNeeded，未将转载行人数当官方核实名额。",
+          "url": "https://www.gaoxiaojob.com/announcement/detail/447250.html"
+        },
+        {
+          "note": "本轮新定位的学校第五批具体原文地址；访问不可用，尚未实读官方正文和附件，仅保留定位证据，不作为核验成功。",
+          "url": "https://www.gdkm.edu.cn/rlzyb/rczp/gccrczp/content_61270"
         }
       ],
       "summary": "新增管理学院GL01待核线索，转载接受应用经济学博士，首轮11月24日开始至12月4日23:59；港澳认证须报名首日前，校编非事业编。官方403，人数null、条件待确认。",
@@ -5043,7 +5070,8 @@
       "url": "https://www.gaoxiaojob.com/announcement/detail/447250.html",
       "alternateUrls": [
         "https://www.gdkm.edu.cn/rlzyb/rczp",
-        "https://www.gaoxiaojob.com/announcement/detail/447509.html"
+        "https://www.gaoxiaojob.com/announcement/detail/447509.html",
+        "https://www.gdkm.edu.cn/rlzyb/rczp/gccrczp/content_61270"
       ],
       "publishedAt": "2026-11-20",
       "headcount": null,
@@ -5052,7 +5080,7 @@
       "rolling": true,
       "verifiedLevel": "lead",
       "sourceAuthority": "repost",
-      "verifiedAt": "2026-11-27T09:14:24+08:00",
+      "verifiedAt": "2026-12-02T09:51:57+08:00",
       "firstSeenAt": "2026-11-22T09:40:06+08:00",
       "affiliation": "广东省教育厅所属公办职业院校；校编非事业编（据转载，官方待核）",
       "remainingVacancies": "仅转载岗位行可读，官方原计划及当前空额未核实，人数null",
@@ -5098,6 +5126,14 @@
         {
           "note": "11月23日平台另一条转载，正文仍指同一第五批公告和11月24日至12月4日首轮；仅作为去重辅助，平台下线不等同单位公告撤销。",
           "url": "https://www.gaoxiaojob.com/announcement/detail/447509.html"
+        },
+        {
+          "note": "12月2日针对变更标记重新实读原转载完整正文及SM01、WM01、GL01、KJ01岗位行：首轮12月4日23:59截止、45岁、港澳/境外认证须报名首日前、校编非事业编未见变化。由另一公开转载定位学校具体原文URL并尝试，仍不可访问；保留lead、headcount=null及reviewNeeded，未将转载行人数当官方核实名额。",
+          "url": "https://www.gaoxiaojob.com/announcement/detail/447250.html"
+        },
+        {
+          "note": "本轮新定位的学校第五批具体原文地址；访问不可用，尚未实读官方正文和附件，仅保留定位证据，不作为核验成功。",
+          "url": "https://www.gdkm.edu.cn/rlzyb/rczp/gccrczp/content_61270"
         }
       ],
       "summary": "新增会计学院KJ01待核线索，转载接受应用经济学博士，首轮11月24日开始至12月4日23:59；港澳认证须报名首日前，校编非事业编。官方403，人数null、条件待确认。",
