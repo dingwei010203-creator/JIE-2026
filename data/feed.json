@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T06:00:49+08:00",
+  "generatedAt": "2026-12-03T09:32:53+08:00",
   "lastScanStartedAt": "2026-12-03T05:57:58+08:00",
   "lastScanCompletedAt": "2026-12-03T06:00:47+08:00",
-  "lastVerifiedAt": "2026-12-02T09:51:57+08:00",
+  "lastVerifiedAt": "2026-12-03T09:30:51+08:00",
   "scanMode": "offline-rebuild",
   "scanSummary": {
     "configured": 79,
@@ -6598,6 +6598,508 @@
         }
       ],
       "summary": "具体博士科研岗原计划1名，12月13日18:00截止；应届及留学回国须1篇AMI权威以上论文，同时评审材料要求5篇（部）正式发表代表作，不能忽略；港澳认证及落户适用待确认。"
+    },
+    {
+      "id": "naujsc-phd-teacher-1-20260527",
+      "institution": "南京审计大学金审学院",
+      "region": "江苏",
+      "city": "南京",
+      "type": "普通高校",
+      "kind": "faculty",
+      "title": "审计学院专任教师（岗位表序号1，空额待复核）",
+      "positionCode": "博士岗位表序号1/审计学院",
+      "url": "https://www.naujsc.edu.cn/2026/0527/c54a23777/page.htm",
+      "publishedAt": "2026-05-27",
+      "startDate": "2026-05-27",
+      "deadline": "2026-12-31",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-03T09:30:51+08:00",
+      "firstSeenAt": "2026-12-03T09:30:51+08:00",
+      "sourceAuthority": "official",
+      "reviewNeeded": true,
+      "affiliation": "南京审计大学金审学院教师岗位，聘用为学校人事代理并签劳动合同；不视作南京审计大学本部事业编岗位",
+      "majors": [
+        "审计学（审计）、会计学（会计）、数据科学与大数据技术等相关专业；或工商管理、应用经济学、统计学、管理科学与工程、计算机科学与技术等专业，研究方向须与审计学、大数据管理领域密切相关。"
+      ],
+      "requirements": {
+        "education": "博士研究生学历、博士学位；应用经济学属本行明确范围，且须符合研究方向限制",
+        "freshGraduate": "面向社会招聘，未限定2026或2027届；报名材料要求学历学位证书，未列未毕业人员获证宽限或国内应届专门口径，不能仅凭2026届判断可报",
+        "ageText": "一般不超过40周岁，原文1986年1月1日（含）后出生；高校系列副高及以上职称、有高校教学经验或相关行业经验者可适当放宽",
+        "partyText": "正文要求中华人民共和国国籍、拥护党的领导、政治立场坚定；本行及通用正文未列必须党员",
+        "overseas": "报名须提交本科以来学历学位证及学信网验证材料；原文对国外取得学历学位要求留服认证。港澳适用口径及未认证能否先报未单列，待确认",
+        "research": "应用经济学等列明专业须研究方向与审计学、大数据管理领域密切相关；未列论文篇数、项目或职称硬门槛，考核评价科研业绩与发展潜力",
+        "employment": "学校人事代理，录用后签订劳动合同",
+        "application": "公告发布日起至2026年12月31日邮件报名；报名表Word及资格扫描件合并PDF，原件面试提供。未列招满即止或分批滚动条款",
+        "assessment": "包括试讲、面试、心理测试，随后体检、考察与拟聘公示"
+      },
+      "remainingVacancies": "本行原计划1名，为列明专业共享；10月已有会计学博士专任教师聘用公示，但未列部门/岗位序号，不能对应本行或据此算出余额。当前是否仍有空额待复核",
+      "attachments": [
+        {
+          "label": "官方博士岗位表（已实读序号1）",
+          "url": "https://www.naujsc.edu.cn/_upload/article/files/2f/a9/7e3b8b234d95af9a5c82bd130710/b00fa80b-4fc2-4b87-9d12-11e6b82811e9.xls"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月3日实读5月27日学校招聘完整正文，核对12月31日真实报名截止、博士学历学位、40岁原文日期、人事代理及认证材料；未按转载11月9日重发日期改变原公告发布日期。",
+          "url": "https://www.naujsc.edu.cn/2026/0527/c54a23777/page.htm"
+        },
+        {
+          "note": "12月3日通过常规公开HTTP下载并解析学校官方XLS全部4行，序号1审计学院专任教师原计划1名，列应用经济学及研究方向限制；其他学院计划不计经济学名额。",
+          "url": "https://www.naujsc.edu.cn/_upload/article/files/2f/a9/7e3b8b234d95af9a5c82bd130710/b00fa80b-4fc2-4b87-9d12-11e6b82811e9.xls"
+        },
+        {
+          "note": "实读学校10月14日发布、10月15日至23日公示的专任教师聘用通知，确认有会计学博士聘用，但公示未列需求部门、岗位序号，且称6月2日招聘；无法与本行可靠对应，不认定仍余1名或已招满。",
+          "url": "https://zhb.naujsc.edu.cn/2026/1014/c29a25028/page.htm"
+        },
+        {
+          "note": "实读学校人事师资及通知公告列表并补查后续；另定位7月聘用公示，但打开转登录/验证码页，未绕过且未实读。保留reviewNeeded，不能保证空额及后续覆盖。",
+          "url": "https://zhb.naujsc.edu.cn/2026/0715/c29a24414/page.htm"
+        }
+      ],
+      "summary": "补录5月27日官方具体岗位，原计划1名；应用经济学须与审计学、大数据管理方向密切相关。12月31日截止，人事代理；后续已有未标岗位聘用公示，当前空额待复核。"
+    },
+    {
+      "id": "naujsc-phd-teacher-2-20260527",
+      "institution": "南京审计大学金审学院",
+      "region": "江苏",
+      "city": "南京",
+      "type": "普通高校",
+      "kind": "faculty",
+      "title": "会计学院专任教师（岗位表序号2，空额待复核）",
+      "positionCode": "博士岗位表序号2/会计学院",
+      "url": "https://www.naujsc.edu.cn/2026/0527/c54a23777/page.htm",
+      "publishedAt": "2026-05-27",
+      "startDate": "2026-05-27",
+      "deadline": "2026-12-31",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-03T09:30:51+08:00",
+      "firstSeenAt": "2026-12-03T09:30:51+08:00",
+      "sourceAuthority": "official",
+      "reviewNeeded": true,
+      "affiliation": "南京审计大学金审学院教师岗位，聘用为学校人事代理并签劳动合同；不视作南京审计大学本部事业编岗位",
+      "majors": [
+        "会计学（会计）、财务管理、数据科学与大数据技术等相关专业；或工商管理、应用经济学、统计学、管理科学与工程、计算机科学与技术等专业，研究方向须与财务会计、大数据管理等领域密切相关。"
+      ],
+      "requirements": {
+        "education": "博士研究生学历、博士学位；应用经济学属本行明确范围，且须符合研究方向限制",
+        "freshGraduate": "面向社会招聘，未限定2026或2027届；报名材料要求学历学位证书，未列未毕业人员获证宽限或国内应届专门口径，不能仅凭2026届判断可报",
+        "ageText": "一般不超过40周岁，原文1986年1月1日（含）后出生；高校系列副高及以上职称、有高校教学经验或相关行业经验者可适当放宽",
+        "partyText": "正文要求中华人民共和国国籍、拥护党的领导、政治立场坚定；本行及通用正文未列必须党员",
+        "overseas": "报名须提交本科以来学历学位证及学信网验证材料；原文对国外取得学历学位要求留服认证。港澳适用口径及未认证能否先报未单列，待确认",
+        "research": "应用经济学等列明专业须研究方向与财务会计、大数据管理领域密切相关；未列论文篇数、项目或职称硬门槛，考核评价科研业绩与发展潜力",
+        "employment": "学校人事代理，录用后签订劳动合同",
+        "application": "公告发布日起至2026年12月31日邮件报名；报名表Word及资格扫描件合并PDF，原件面试提供。未列招满即止或分批滚动条款",
+        "assessment": "包括试讲、面试、心理测试，随后体检、考察与拟聘公示"
+      },
+      "remainingVacancies": "本行原计划1名，为列明专业共享；10月已有会计学博士专任教师聘用公示，但未列部门/岗位序号，不能对应本行或据此算出余额。当前是否仍有空额待复核",
+      "attachments": [
+        {
+          "label": "官方博士岗位表（已实读序号2）",
+          "url": "https://www.naujsc.edu.cn/_upload/article/files/2f/a9/7e3b8b234d95af9a5c82bd130710/b00fa80b-4fc2-4b87-9d12-11e6b82811e9.xls"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月3日实读5月27日学校招聘完整正文，核对12月31日真实报名截止、博士学历学位、40岁原文日期、人事代理及认证材料；未按转载11月9日重发日期改变原公告发布日期。",
+          "url": "https://www.naujsc.edu.cn/2026/0527/c54a23777/page.htm"
+        },
+        {
+          "note": "12月3日通过常规公开HTTP下载并解析学校官方XLS全部4行，序号2会计学院专任教师原计划1名，列应用经济学及研究方向限制；其他学院计划不计经济学名额。",
+          "url": "https://www.naujsc.edu.cn/_upload/article/files/2f/a9/7e3b8b234d95af9a5c82bd130710/b00fa80b-4fc2-4b87-9d12-11e6b82811e9.xls"
+        },
+        {
+          "note": "实读学校10月14日发布、10月15日至23日公示的专任教师聘用通知，确认有会计学博士聘用，但公示未列需求部门、岗位序号，且称6月2日招聘；无法与本行可靠对应，不认定仍余1名或已招满。",
+          "url": "https://zhb.naujsc.edu.cn/2026/1014/c29a25028/page.htm"
+        },
+        {
+          "note": "实读学校人事师资及通知公告列表并补查后续；另定位7月聘用公示，但打开转登录/验证码页，未绕过且未实读。保留reviewNeeded，不能保证空额及后续覆盖。",
+          "url": "https://zhb.naujsc.edu.cn/2026/0715/c29a24414/page.htm"
+        }
+      ],
+      "summary": "补录5月27日官方具体岗位，原计划1名；应用经济学须与财务会计、大数据管理方向密切相关。12月31日截止，人事代理；后续已有未标岗位聘用公示，当前空额待复核。"
+    },
+    {
+      "id": "samr-drc-research-2-20261123",
+      "institution": "国家市场监督管理总局发展研究中心",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "kind": "faculty",
+      "title": "研究岗（2）· 市场监管战略、政策与经济形势研究（硕士及以上）",
+      "positionCode": "国家市场监督管理总局发展研究中心/研究岗2",
+      "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html",
+      "alternateUrls": [
+        "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600173.html"
+      ],
+      "publishedAt": "2026-11-23",
+      "startDate": "2026-11-24T09:00:00+08:00",
+      "deadline": "2026-12-08T00:00:00+08:00",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-03T09:30:51+08:00",
+      "firstSeenAt": "2026-12-03T09:30:51+08:00",
+      "sourceAuthority": "official",
+      "affiliation": "国家市场监督管理总局直属事业单位正式研究岗位；接收博士后出站人员不是招收博士后",
+      "majors": [
+        "应用经济学（0202）、法学（0301）、应用统计（0252）、工商管理学（1202）"
+      ],
+      "requirements": {
+        "education": "硕士研究生及以上及相应学位，接受符合专业的博士；不是博士专属计划",
+        "department": "宏观和法制研究部",
+        "freshGraduate": "本批为社会招聘，含留学回国人员及博士后出站人员；最高学历学位须2026年12月31日前取得，其余条件报名时具备。未列2026国内应届专场口径，不凭毕业年度推定资格",
+        "ageText": "正文一般不超过38周岁（原文1987年11月1日以后出生）；博士研究生或专技中级及以上岗位可放宽至40周岁（原文1985年11月1日以后出生）",
+        "partyText": "通用条件要求国籍、政治立场及品行；本行未单列必须中共党员，不能套用同表财务等岗位的党员条件",
+        "overseas": "港澳台毕业生参照留学回国人员，须报名截止前完成留服学历学位认证；本行备注仍明确北京市常住户口，不把其他行对非京籍留学人员的例外扩大到本行",
+        "household": "本行明确社会招聘、须北京市常住户口（不含北京高校学生集体户口）；本行未列非京籍留学回国或博士后出站落户例外",
+        "research": "须具有哲学和社会科学研究系列中级及以上专业技术职称；法学专业另须法律职业资格证。博士学位不能替代本行明确职称要求",
+        "duties": "市场监管战略规划、政策理论、法律制度、综合执法及体制机制研究，经济与市场形势分析、行风评估及对策研究",
+        "employment": "事业单位聘用，专业技术中级；按国家政策享工资福利并签聘用合同",
+        "application": "11月24日9时至12月7日24时报名，deadline换算为12月8日00:00+08:00；每人限1岗，官方招聘平台报名。获证最晚12月31日不是报名截止，未列滚动",
+        "assessment": "公共笔试、专业笔试、面试；各环节及总成绩合格线60分，总成绩权重30%/30%/40%；资格审查不足3:1可缩减或取消计划，后续时间另行通知"
+      },
+      "remainingVacancies": "本行原计划1名，为本行列明专业共享；全批67人、单位总人数均不作经济学人数，当前剩余名额待确认",
+      "attachments": [
+        {
+          "label": "总局官方完整岗位表（已实读Excel第7行及表末备注）",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月3日实读市场监管总局所属缺陷产品召回技术中心官网刊载的11月23日总局人事司完整公告：社会招聘、12月7日24时截止、港澳认证、户籍、年龄及12月31日获证。该网站是召回中心，不误称为发展研究中心官网。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html"
+        },
+        {
+          "note": "12月3日常规公开HTTP下载官方XLSX，实读第7行国家市场监督管理总局发展研究中心研究岗（2）· 市场监管战略、政策与经济形势研究，核对博士或硕士以上、经济学范围、原计划1名、部门、其他条件及备注；另读第12行考核办法与第127行职称备注。",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        },
+        {
+          "note": "定向补查本批更正、延期、取消及拟聘，未确认影响本岗的新通知；官方招聘列表动态内容未完整输出，人社部原页不可读、发展研究中心本单位后续公告未完整覆盖。当前空额待确认，不宣称检索穷尽。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/index.html"
+        }
+      ],
+      "summary": "补录总局第三批正式研究岗原计划1名；12月7日24时截止。硕士研究生及以上及相应学位，接受符合专业的博士；不是博士专属计划；明确要求北京常住户口，港澳认证须报名截止前完成。须具有哲学和社会科学研究系列中级及以上专业技术职称；法学专业另须法律职业资格证。博士学位不能替代本行明确职称要求"
+    },
+    {
+      "id": "samr-drc-research-4-20261123",
+      "institution": "国家市场监督管理总局发展研究中心",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "kind": "faculty",
+      "title": "研究岗（4）· 固定资产管理研究与政策咨询（硕士及以上）",
+      "positionCode": "国家市场监督管理总局发展研究中心/研究岗4",
+      "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html",
+      "alternateUrls": [
+        "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600173.html"
+      ],
+      "publishedAt": "2026-11-23",
+      "startDate": "2026-11-24T09:00:00+08:00",
+      "deadline": "2026-12-08T00:00:00+08:00",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-03T09:30:51+08:00",
+      "firstSeenAt": "2026-12-03T09:30:51+08:00",
+      "sourceAuthority": "official",
+      "affiliation": "国家市场监督管理总局直属事业单位正式研究岗位；接收博士后出站人员不是招收博士后",
+      "majors": [
+        "财政学（原表020203）、法学（0301）、公共管理（1252）；财政学代码照录原表，不自行改码或扩大至全部应用经济学"
+      ],
+      "requirements": {
+        "education": "硕士研究生及以上及相应学位，接受符合专业的博士；不是博士专属计划",
+        "department": "宏观和法制研究部",
+        "freshGraduate": "本批为社会招聘，含留学回国人员及博士后出站人员；最高学历学位须2026年12月31日前取得，其余条件报名时具备。未列2026国内应届专场口径，不凭毕业年度推定资格",
+        "ageText": "正文一般不超过38周岁（原文1987年11月1日以后出生）；博士研究生或专技中级及以上岗位可放宽至40周岁（原文1985年11月1日以后出生）",
+        "partyText": "通用条件要求国籍、政治立场及品行；本行未单列必须中共党员，不能套用同表财务等岗位的党员条件",
+        "overseas": "港澳台毕业生参照留学回国人员，须报名截止前完成留服学历学位认证；本行备注仍明确北京市常住户口，不把其他行对非京籍留学人员的例外扩大到本行",
+        "household": "本行明确社会招聘、须北京市常住户口（不含北京高校学生集体户口）；本行未列非京籍留学回国或博士后出站落户例外",
+        "research": "熟悉政府采购和招投标政策法规，须3年及以上相关工作经验，并具哲学和社会科学研究系列中级及以上专业技术职称；博士不能替代工作年限与本行职称",
+        "duties": "固定资产管理研究、政策咨询及技术支撑",
+        "employment": "事业单位聘用，专业技术中级；按国家政策享工资福利并签聘用合同",
+        "application": "11月24日9时至12月7日24时报名，deadline换算为12月8日00:00+08:00；每人限1岗，官方招聘平台报名。获证最晚12月31日不是报名截止，未列滚动",
+        "assessment": "公共笔试、专业笔试、面试；各环节及总成绩合格线60分，总成绩权重30%/30%/40%；资格审查不足3:1可缩减或取消计划，后续时间另行通知"
+      },
+      "remainingVacancies": "本行原计划1名，为本行列明专业共享；全批67人、单位总人数均不作经济学人数，当前剩余名额待确认",
+      "attachments": [
+        {
+          "label": "总局官方完整岗位表（已实读Excel第9行及表末备注）",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月3日实读市场监管总局所属缺陷产品召回技术中心官网刊载的11月23日总局人事司完整公告：社会招聘、12月7日24时截止、港澳认证、户籍、年龄及12月31日获证。该网站是召回中心，不误称为发展研究中心官网。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html"
+        },
+        {
+          "note": "12月3日常规公开HTTP下载官方XLSX，实读第9行国家市场监督管理总局发展研究中心研究岗（4）· 固定资产管理研究与政策咨询，核对博士或硕士以上、经济学范围、原计划1名、部门、其他条件及备注；另读第12行考核办法与第127行职称备注。",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        },
+        {
+          "note": "定向补查本批更正、延期、取消及拟聘，未确认影响本岗的新通知；官方招聘列表动态内容未完整输出，人社部原页不可读、发展研究中心本单位后续公告未完整覆盖。当前空额待确认，不宣称检索穷尽。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/index.html"
+        }
+      ],
+      "summary": "补录总局第三批正式研究岗原计划1名；12月7日24时截止。硕士研究生及以上及相应学位，接受符合专业的博士；不是博士专属计划；明确要求北京常住户口，港澳认证须报名截止前完成。熟悉政府采购和招投标政策法规，须3年及以上相关工作经验，并具哲学和社会科学研究系列中级及以上专业技术职称；博士不能替代工作年限与本行职称"
+    },
+    {
+      "id": "samr-drc-research-6-20261123",
+      "institution": "国家市场监督管理总局发展研究中心",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "kind": "faculty",
+      "title": "研究岗（6）· 国际制度、贸易便利化与技术贸易措施研究（硕士及以上）",
+      "positionCode": "国家市场监督管理总局发展研究中心/研究岗6",
+      "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html",
+      "alternateUrls": [
+        "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600173.html"
+      ],
+      "publishedAt": "2026-11-23",
+      "startDate": "2026-11-24T09:00:00+08:00",
+      "deadline": "2026-12-08T00:00:00+08:00",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-03T09:30:51+08:00",
+      "firstSeenAt": "2026-12-03T09:30:51+08:00",
+      "sourceAuthority": "official",
+      "affiliation": "国家市场监督管理总局直属事业单位正式研究岗位；接收博士后出站人员不是招收博士后",
+      "majors": [
+        "应用经济学（0202）、法学（0301）、应用统计（0252）、管理科学与工程（1201）"
+      ],
+      "requirements": {
+        "education": "硕士研究生及以上及相应学位，接受应用经济学博士；不是博士专属计划",
+        "department": "国际合作研究部",
+        "freshGraduate": "本批为社会招聘，含留学回国人员及博士后出站人员；最高学历学位须2026年12月31日前取得，其余条件报名时具备。未列2026国内应届专场口径，不凭毕业年度推定资格",
+        "ageText": "正文一般不超过38周岁（原文1987年11月1日以后出生）；博士研究生或专技中级及以上岗位可放宽至40周岁（原文1985年11月1日以后出生）",
+        "partyText": "通用条件要求国籍、政治立场及品行；本行未单列必须中共党员，不能套用同表财务等岗位的党员条件",
+        "overseas": "港澳台毕业生参照留学回国人员，须报名截止前完成留服学历学位认证；本行备注仍明确北京市常住户口，不把其他行对非京籍留学人员的例外扩大到本行",
+        "household": "本行明确社会招聘、须北京市常住户口（不含北京高校学生集体户口）；本行未列非京籍留学回国或博士后出站落户例外",
+        "research": "本行其他要求栏为空，未列论文篇数、工作年限或单独职称门槛；全表备注聘至专技十级须中级职称/相应职业资格/博士学位之一。不推定当前空额或个人资格",
+        "duties": "市场监管国际制度比较、国际贸易便利化及技术贸易措施、“一带一路”有关研究",
+        "employment": "事业单位聘用，专业技术十级及以下；按国家政策享工资福利并签聘用合同",
+        "application": "11月24日9时至12月7日24时报名，deadline换算为12月8日00:00+08:00；每人限1岗，官方招聘平台报名。获证最晚12月31日不是报名截止，未列滚动",
+        "assessment": "公共笔试、专业笔试、面试；各环节及总成绩合格线60分，总成绩权重30%/30%/40%；资格审查不足3:1可缩减或取消计划，后续时间另行通知"
+      },
+      "remainingVacancies": "本行原计划1名，为本行列明专业共享；全批67人、单位总人数均不作经济学人数，当前剩余名额待确认",
+      "attachments": [
+        {
+          "label": "总局官方完整岗位表（已实读Excel第11行及表末备注）",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月3日实读市场监管总局所属缺陷产品召回技术中心官网刊载的11月23日总局人事司完整公告：社会招聘、12月7日24时截止、港澳认证、户籍、年龄及12月31日获证。该网站是召回中心，不误称为发展研究中心官网。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html"
+        },
+        {
+          "note": "12月3日常规公开HTTP下载官方XLSX，实读第11行国家市场监督管理总局发展研究中心研究岗（6）· 国际制度、贸易便利化与技术贸易措施研究，核对博士或硕士以上、经济学范围、原计划1名、部门、其他条件及备注；另读第12行考核办法与第127行职称备注。",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        },
+        {
+          "note": "定向补查本批更正、延期、取消及拟聘，未确认影响本岗的新通知；官方招聘列表动态内容未完整输出，人社部原页不可读、发展研究中心本单位后续公告未完整覆盖。当前空额待确认，不宣称检索穷尽。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/index.html"
+        }
+      ],
+      "summary": "补录总局第三批正式研究岗原计划1名；12月7日24时截止。硕士研究生及以上及相应学位，接受应用经济学博士；不是博士专属计划；明确要求北京常住户口，港澳认证须报名截止前完成。本行其他要求栏为空，未列论文篇数、工作年限或单独职称门槛；全表备注聘至专技十级须中级职称/相应职业资格/博士学位之一。不推定当前空额或个人资格"
+    },
+    {
+      "id": "caqit-research-2-20261123",
+      "institution": "中国质量检验检测科学研究院",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "kind": "faculty",
+      "title": "科学研究岗（2）· 质量安全监管技术与制度研究",
+      "positionCode": "中国质量检验检测科学研究院/研究岗2",
+      "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html",
+      "alternateUrls": [
+        "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600173.html"
+      ],
+      "publishedAt": "2026-11-23",
+      "startDate": "2026-11-24T09:00:00+08:00",
+      "deadline": "2026-12-08T00:00:00+08:00",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-03T09:30:51+08:00",
+      "firstSeenAt": "2026-12-03T09:30:51+08:00",
+      "sourceAuthority": "official",
+      "affiliation": "国家市场监督管理总局直属事业单位正式研究岗位；接收博士后出站人员不是招收博士后",
+      "majors": [
+        "应用经济学（0202）；亦列安全科学与工程、电子信息、管理科学与工程、公共管理学、信息资源管理、系统科学、统计学、机械工程、电子科学与技术、信息与通信工程、控制科学与工程、计算机科学与技术、交通运输工程、智能科学与技术等同一计划共享专业"
+      ],
+      "requirements": {
+        "education": "博士研究生及与最高学历对应学位",
+        "department": "产品质量监督抽检与核查处置技术研究所（总局产品质量安全风险监测中心）",
+        "freshGraduate": "本批为社会招聘，含留学回国人员及博士后出站人员；最高学历学位须2026年12月31日前取得，其余条件报名时具备。未列2026国内应届专场口径，不凭毕业年度推定资格",
+        "ageText": "正文一般不超过38周岁（原文1987年11月1日以后出生）；博士研究生或专技中级及以上岗位可放宽至40周岁（原文1985年11月1日以后出生）",
+        "partyText": "通用条件要求国籍、政治立场及品行；本行未单列必须中共党员，不能套用同表财务等岗位的党员条件",
+        "overseas": "港澳台毕业生参照留学回国人员，须报名截止前完成留服学历学位认证；本行备注仍明确北京市常住户口，不把其他行对非京籍留学人员的例外扩大到本行",
+        "household": "本行社会招聘须北京市常住户口（不含北京高校学生集体户口）；国内在站博士后2027年1月31日前出站可报，其中非京籍博士后须符合在京落户条件。该例外仅为国内在站博士后，不扩大至普通留学回国人员",
+        "research": "本行其他要求栏为空，未列论文篇数或工作年限；不能套用同院其他行的英语或工作年限门槛。全表备注专技十级需中级职称/相应职业资格/博士学位之一",
+        "duties": "监督抽查、风险监测、追溯防伪技术体系与业务支撑，产品质量安全智慧监管技术及政府决策制度研究",
+        "employment": "事业单位聘用，专业技术十级；按国家政策享工资福利并签聘用合同",
+        "application": "11月24日9时至12月7日24时报名，deadline换算为12月8日00:00+08:00；每人限1岗，官方招聘平台报名。获证最晚12月31日不是报名截止，未列滚动",
+        "assessment": "专业笔试、面试；各占40%/60%，专业笔试合格线60分，面试与总成绩70分；资格审查不足3:1可缩减或取消计划，后续时间另行通知"
+      },
+      "remainingVacancies": "本行原计划1名，为本行列明专业共享；全批67人、单位总人数均不作经济学人数，当前剩余名额待确认",
+      "attachments": [
+        {
+          "label": "总局官方完整岗位表（已实读Excel第87行及表末备注）",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月3日实读市场监管总局所属缺陷产品召回技术中心官网刊载的11月23日总局人事司完整公告：社会招聘、12月7日24时截止、港澳认证、户籍、年龄及12月31日获证。该网站是召回中心，不误称为发展研究中心官网。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html"
+        },
+        {
+          "note": "12月3日常规公开HTTP下载官方XLSX，实读第87行中国质量检验检测科学研究院科学研究岗（2）· 质量安全监管技术与制度研究，核对博士或硕士以上、经济学范围、原计划1名、部门、其他条件及备注；另读第95行考核办法与第127行职称备注。",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        },
+        {
+          "note": "定向补查本批更正、延期、取消及拟聘，未确认影响本岗的新通知；官方招聘列表动态内容未完整输出，人社部原页不可读、院官网亦不可访问。当前空额待确认，不宣称检索穷尽。",
+          "url": "https://www.caqit.org.cn/"
+        }
+      ],
+      "summary": "补录总局第三批正式研究岗原计划1名；12月7日24时截止。博士研究生及与最高学历对应学位；北京常住户口或本行限定的国内在站博士后落户例外，港澳认证须报名截止前完成。本行其他要求栏为空，未列论文篇数或工作年限；不能套用同院其他行的英语或工作年限门槛。全表备注专技十级需中级职称/相应职业资格/博士学位之一"
+    },
+    {
+      "id": "caqit-research-3-20261123",
+      "institution": "中国质量检验检测科学研究院",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "kind": "faculty",
+      "title": "科学研究岗（3）· 抽查、监测与追溯防伪制度研究（硕士及以上）",
+      "positionCode": "中国质量检验检测科学研究院/研究岗3",
+      "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html",
+      "alternateUrls": [
+        "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600173.html"
+      ],
+      "publishedAt": "2026-11-23",
+      "startDate": "2026-11-24T09:00:00+08:00",
+      "deadline": "2026-12-08T00:00:00+08:00",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-03T09:30:51+08:00",
+      "firstSeenAt": "2026-12-03T09:30:51+08:00",
+      "sourceAuthority": "official",
+      "affiliation": "国家市场监督管理总局直属事业单位正式研究岗位；接收博士后出站人员不是招收博士后",
+      "majors": [
+        "应用经济学（0202）；亦列安全科学与工程、电子信息、管理科学与工程、公共管理学、信息资源管理、系统科学、统计学、机械工程、电子科学与技术、信息与通信工程、控制科学与工程、计算机科学与技术、交通运输工程、智能科学与技术等同一计划共享专业"
+      ],
+      "requirements": {
+        "education": "硕士研究生及以上及相应学位，接受应用经济学博士；不是博士专属计划",
+        "department": "产品质量监督抽检与核查处置技术研究所（总局产品质量安全风险监测中心）",
+        "freshGraduate": "本批为社会招聘，含留学回国人员及博士后出站人员；最高学历学位须2026年12月31日前取得，其余条件报名时具备。未列2026国内应届专场口径，不凭毕业年度推定资格",
+        "ageText": "正文一般不超过38周岁（原文1987年11月1日以后出生）；博士研究生或专技中级及以上岗位可放宽至40周岁（原文1985年11月1日以后出生）",
+        "partyText": "通用条件要求国籍、政治立场及品行；本行未单列必须中共党员，不能套用同表财务等岗位的党员条件",
+        "overseas": "港澳台毕业生参照留学回国人员，须报名截止前完成留服学历学位认证；本行备注仍明确北京市常住户口，不把其他行对非京籍留学人员的例外扩大到本行",
+        "household": "本行社会招聘须北京市常住户口（不含北京高校学生集体户口）；国内在站博士后2027年1月31日前出站可报，其中非京籍博士后须符合在京落户条件。该例外仅为国内在站博士后，不扩大至普通留学回国人员",
+        "research": "本行其他要求栏为空，未列论文篇数或工作年限；不能套用同院其他行的英语或工作年限门槛。全表备注聘至专技十级需中级职称/相应职业资格/博士学位之一",
+        "duties": "监督抽查、风险监测、追溯及防伪制度建设支撑",
+        "employment": "事业单位聘用，专业技术十级及以下；按国家政策享工资福利并签聘用合同",
+        "application": "11月24日9时至12月7日24时报名，deadline换算为12月8日00:00+08:00；每人限1岗，官方招聘平台报名。获证最晚12月31日不是报名截止，未列滚动",
+        "assessment": "公共笔试、面试；各占40%/60%，公共笔试合格线60分，面试与总成绩70分；资格审查不足3:1可缩减或取消计划，后续时间另行通知"
+      },
+      "remainingVacancies": "本行原计划1名，为本行列明专业共享；全批67人、单位总人数均不作经济学人数，当前剩余名额待确认",
+      "attachments": [
+        {
+          "label": "总局官方完整岗位表（已实读Excel第88行及表末备注）",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月3日实读市场监管总局所属缺陷产品召回技术中心官网刊载的11月23日总局人事司完整公告：社会招聘、12月7日24时截止、港澳认证、户籍、年龄及12月31日获证。该网站是召回中心，不误称为发展研究中心官网。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html"
+        },
+        {
+          "note": "12月3日常规公开HTTP下载官方XLSX，实读第88行中国质量检验检测科学研究院科学研究岗（3）· 抽查、监测与追溯防伪制度研究，核对博士或硕士以上、经济学范围、原计划1名、部门、其他条件及备注；另读第95行考核办法与第127行职称备注。",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        },
+        {
+          "note": "定向补查本批更正、延期、取消及拟聘，未确认影响本岗的新通知；官方招聘列表动态内容未完整输出，人社部原页不可读、院官网亦不可访问。当前空额待确认，不宣称检索穷尽。",
+          "url": "https://www.caqit.org.cn/"
+        }
+      ],
+      "summary": "补录总局第三批正式研究岗原计划1名；12月7日24时截止。硕士研究生及以上及相应学位，接受应用经济学博士；不是博士专属计划；北京常住户口或本行限定的国内在站博士后落户例外，港澳认证须报名截止前完成。本行其他要求栏为空，未列论文篇数或工作年限；不能套用同院其他行的英语或工作年限门槛。全表备注聘至专技十级需中级职称/相应职业资格/博士学位之一"
+    },
+    {
+      "id": "caqit-research-8-20261123",
+      "institution": "中国质量检验检测科学研究院",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "kind": "faculty",
+      "title": "科学研究岗（8）· 质量强国战略、质量管理及量化评价研究",
+      "positionCode": "中国质量检验检测科学研究院/研究岗8",
+      "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html",
+      "alternateUrls": [
+        "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261123_600173.html"
+      ],
+      "publishedAt": "2026-11-23",
+      "startDate": "2026-11-24T09:00:00+08:00",
+      "deadline": "2026-12-08T00:00:00+08:00",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-03T09:30:51+08:00",
+      "firstSeenAt": "2026-12-03T09:30:51+08:00",
+      "sourceAuthority": "official",
+      "affiliation": "国家市场监督管理总局直属事业单位正式研究岗位；接收博士后出站人员不是招收博士后",
+      "majors": [
+        "理论经济学（0201）、应用经济学（0202）、法学（0301）、政治学（0302）、系统科学（0711）、统计学（0714）、管理科学与工程（1201）"
+      ],
+      "requirements": {
+        "education": "博士研究生及与最高学历对应学位",
+        "department": "国家质量强国建设专家咨询委员会秘书处办公室",
+        "freshGraduate": "本批为社会招聘，含留学回国人员及博士后出站人员；最高学历学位须2026年12月31日前取得，其余条件报名时具备。未列2026国内应届专场口径，不凭毕业年度推定资格",
+        "ageText": "正文一般不超过38周岁（原文1987年11月1日以后出生）；博士研究生或专技中级及以上岗位可放宽至40周岁（原文1985年11月1日以后出生）",
+        "partyText": "通用条件要求国籍、政治立场及品行；本行未单列必须中共党员，不能套用同表财务等岗位的党员条件",
+        "overseas": "港澳台毕业生参照留学回国人员，须报名截止前完成留服学历学位认证；本行备注仍明确北京市常住户口，不把其他行对非京籍留学人员的例外扩大到本行",
+        "household": "本行社会招聘须北京市常住户口（不含北京高校学生集体户口）；国内在站博士后2027年1月31日前出站可报，其中非京籍博士后须符合在京落户条件。该例外仅为国内在站博士后，不扩大至普通留学回国人员",
+        "research": "须具有2年及以上材料撰写、政策研究、质量管理、统计分析等相关工作和研究经验；是否接受在读期间研究经历须单位认定，不能按博士应届身份豁免。全表备注专技十级需中级职称/相应职业资格/博士学位之一",
+        "duties": "质量强国重大问题的战略、激励制度及基础科研，质量管理与量化评价分析研究",
+        "employment": "事业单位聘用，专业技术十级；按国家政策享工资福利并签聘用合同",
+        "application": "11月24日9时至12月7日24时报名，deadline换算为12月8日00:00+08:00；每人限1岗，官方招聘平台报名。获证最晚12月31日不是报名截止，未列滚动",
+        "assessment": "专业笔试、面试；各占40%/60%，专业笔试合格线60分，面试与总成绩70分；资格审查不足3:1可缩减或取消计划，后续时间另行通知"
+      },
+      "remainingVacancies": "本行原计划1名，为本行列明专业共享；全批67人、单位总人数均不作经济学人数，当前剩余名额待确认",
+      "attachments": [
+        {
+          "label": "总局官方完整岗位表（已实读Excel第93行及表末备注）",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月3日实读市场监管总局所属缺陷产品召回技术中心官网刊载的11月23日总局人事司完整公告：社会招聘、12月7日24时截止、港澳认证、户籍、年龄及12月31日获证。该网站是召回中心，不误称为发展研究中心官网。",
+          "url": "https://www.samrdprc.org.cn/gsgg/zp/art/2026/art_33834a1a77f641fc9ae833d37fbe1e5e.html"
+        },
+        {
+          "note": "12月3日常规公开HTTP下载官方XLSX，实读第93行中国质量检验检测科学研究院科学研究岗（8）· 质量强国战略、质量管理及量化评价研究，核对博士或硕士以上、经济学范围、原计划1名、部门、其他条件及备注；另读第95行考核办法与第127行职称备注。",
+          "url": "https://www.samrdprc.org.cn/api-gateway/jpaas-web-server/front/document/download?fileName=%E5%B8%82%E5%9C%BA%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%E7%9B%B4%E5%B1%9E%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D2026%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%89%E6%89%B9%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D%E4%BF%A1%E6%81%AF%E8%A1%A8.xlsx&fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6MQxjykuk1cY%2BQ4hcWbLuox6qBmBePsp5bMjAfAxMizv01Rxu%2BZbN5aie47z%2F6H2tgx0%2BfItIy1j4FvrUxM69LOcpYI69nX7hlgjjFnFGEzXewqTGRAO7XGR86tA3uzIkt1ZytSLs9fUwm5t7ymnCO0%3D"
+        },
+        {
+          "note": "定向补查本批更正、延期、取消及拟聘，未确认影响本岗的新通知；官方招聘列表动态内容未完整输出，人社部原页不可读、院官网亦不可访问。当前空额待确认，不宣称检索穷尽。",
+          "url": "https://www.caqit.org.cn/"
+        }
+      ],
+      "summary": "补录总局第三批正式研究岗原计划1名；12月7日24时截止。博士研究生及与最高学历对应学位；北京常住户口或本行限定的国内在站博士后落户例外，港澳认证须报名截止前完成。须具有2年及以上材料撰写、政策研究、质量管理、统计分析等相关工作和研究经验；是否接受在读期间研究经历须单位认定，不能按博士应届身份豁免。全表备注专技十级需中级职称/相应职业资格/博士学位之一"
     },
     {
       "id": "auto-1dc3b0c952a3ac",
