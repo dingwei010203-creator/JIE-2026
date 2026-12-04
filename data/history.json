@@ -243,5 +243,12 @@
     "leads": 30,
     "sourcesOk": 33,
     "sourcesAttempted": 79
+  },
+  {
+    "date": "2026-12-04",
+    "reviewedPositions": 94,
+    "leads": 33,
+    "sourcesOk": 36,
+    "sourcesAttempted": 79
   }
 ]
