@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:15:02+08:00",
+  "generatedAt": "2026-12-09T09:54:29+08:00",
   "lastScanStartedAt": "2026-12-08T19:11:40+08:00",
   "lastScanCompletedAt": "2026-12-08T19:15:00+08:00",
-  "lastVerifiedAt": "2026-12-08T09:38:13+08:00",
+  "lastVerifiedAt": "2026-12-09T09:53:42+08:00",
   "scanMode": "offline-rebuild",
   "scanSummary": {
     "configured": 79,
@@ -7757,6 +7757,61 @@
         "application": "转载称邮箱投递，未列固定截止或滚动明文；deadline=null、rolling=false仅表示未确认滚动"
       },
       "summary": "与专职教师分开的师资博士后转载线索，官方原文不可访问，A/B/C类实际条件及空额待核，截止不明。"
+    },
+    {
+      "id": "gd-transport-planning-economic-analysis-20261201-lead",
+      "institution": "广东省交通运输规划研究中心",
+      "region": "广东",
+      "city": "广州",
+      "type": "政府科研院所",
+      "kind": "faculty",
+      "title": "综合运输所专业技术岗 · 经济运行分析（已截止转载线索）",
+      "positionCode": "综合运输所/专业技术岗（正式代码待核）",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/450355.html",
+      "alternateUrls": [
+        "https://www.gaoxiaojob.com/job/detail/2419449.html",
+        "https://www.qgsydw.com/qgsydw/recruit/comrecruit/20261201/229274.html"
+      ],
+      "publishedAt": null,
+      "startDate": null,
+      "deadline": "2026-12-06",
+      "rolling": false,
+      "closed": true,
+      "headcount": null,
+      "verifiedLevel": "lead",
+      "verifiedAt": "2026-12-09T09:53:42+08:00",
+      "firstSeenAt": "2026-12-09T09:53:42+08:00",
+      "sourceAuthority": "repost",
+      "affiliation": "转载正文称广东省交通运输厅直属事业单位、人员经费自理；按部门研究中心暂归政府科研院所，单位设立及用工细节待官方原文核实",
+      "majors": [
+        "转载岗位页列理论经济学、应用经济学、统计学、交通运输工程等，学科代码和具体二级专业待官方岗位表确认"
+      ],
+      "requirements": {
+        "education": "转载公告为硕士研究生及以上，具体岗位页另写博士研究生优先；并非仅招博士，正式学历学位要求待原表核实",
+        "freshGraduate": "转载正文提接收应届后协助入户广州，但未明确2026/2027届及择业期口径；学历最晚取得时间待核",
+        "ageText": "转载正文及本岗说明未列年龄，不能推定不限",
+        "partyText": "转载本岗未列党员条件，正式条件待核",
+        "overseas": "港澳及境外学历认证、专业比对材料和取得时限均待确认",
+        "research": "转载岗位职责为经济运行分析，要求数据处理、指标对比和趋势研判、公文报告写作、沟通协调；统计分析工具、经济运行分析工作或实习经验为优先。未列硬性论文篇数，原表条件仍待核",
+        "employment": "转载正文明确所聘人员签订劳动合同、薪酬按中心规定；不能因单位为事业单位而推定本岗有事业编",
+        "application": "转载正文明确报名截止2026年12月6日，邮箱投递登记表、信息简表、简历和证明；起始日期、具体截止时刻未列。报名已结束，未确认延期；不以平台12月3日发布日期或12月1日落款当报名开始"
+      },
+      "remainingVacancies": "仅转载岗位页称本岗1人，未实读正式岗位表，headcount=null；全批2人不算经济学人数。已截止不等于已招满，当前名额和录用进度待核",
+      "evidence": [
+        {
+          "note": "12月9日实读高才网完整转载招聘正文：署2026年12月1日，平台12月3日发布；部门直属属性、劳动合同、邮箱报名及12月6日截止明确。官方原始发布日期未确认，publishedAt=null，报名期已过保留closed。",
+          "url": "https://www.gaoxiaojob.com/announcement/detail/450355.html"
+        },
+        {
+          "note": "实读转载的综合运输所岗位页：经济运行分析，列理论/应用经济学等、硕士研究生及博士优先；数据、文字、行业交流及经验优先条件。未读取单位正式需求计划表，不提升position，不把转载1人写入headcount；数据生产力研究组仅列交通运输工程，不并入经济学岗位。",
+          "url": "https://www.gaoxiaojob.com/job/detail/2419449.html"
+        },
+        {
+          "note": "转载指向全国事业单位招聘网12月1日来源及附件，但该源页本次不可读；定向检索未找到可实读的单位/主管部门本批正式公告、附件或延期通知，不声称已核验原文。",
+          "url": "https://www.qgsydw.com/qgsydw/recruit/comrecruit/20261201/229274.html"
+        }
+      ],
+      "summary": "补录广东部门研究中心经济运行分析历史线索，转载称硕士以上、博士优先，12月6日已截止；仅转载可读，正式专业表、人数、资格和录用进度未核，不计已核验具体岗位。"
     },
     {
       "id": "auto-1dc3b0c952a3ac",
