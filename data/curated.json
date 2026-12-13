@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerifiedAt": "2026-12-12T09:10:42+08:00",
+  "lastVerifiedAt": "2026-12-13T09:10:41+08:00",
   "reviewPolicy": "具体岗位依据正文和岗位表；只读到综合计划或转载线索的不提升为已核验具体岗位。",
   "jobs": [
     {
@@ -8077,6 +8077,73 @@
         }
       ],
       "summary": "新发具体团队博士后：数字经济与企业数字化转型等方向，35岁以下、博士3年内，全职；3篇近5年代表作可含返修稿/工作论文，面试2封推荐信。常年有效额满即止，计划1—2人为区间、人数留空，认证及空额待核。"
+    },
+    {
+      "id": "jxdx-teacher1-202612-lead",
+      "institution": "中共揭西县委党校",
+      "region": "广东",
+      "city": "揭阳·揭西",
+      "type": "党校",
+      "kind": "faculty",
+      "title": "党校教师1 · 理论经济学等（博士适用及官方岗位表待核）",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/452471.html",
+      "alternateUrls": [
+        "https://www.jiexi.gov.cn/tzgg/content/post_1065201.html",
+        "https://m.gaoxiaojob.com/job/detail/2430513.html",
+        "https://www.gaoxiaojob.com/announcement/detail/452208.html"
+      ],
+      "publishedAt": null,
+      "startDate": "2026-12-14T09:00:00+08:00",
+      "deadline": "2026-12-18T16:00:00+08:00",
+      "rolling": false,
+      "headcount": null,
+      "verifiedLevel": "lead",
+      "verifiedAt": "2026-12-13T09:10:41+08:00",
+      "firstSeenAt": "2026-12-13T09:10:41+08:00",
+      "sourceAuthority": "repost",
+      "majors": [
+        "转载教师1专业摘要含理论经济学等；具体代码及完整范围须核官方岗位表"
+      ],
+      "requirements": {
+        "education": "转载教师1标硕士研究生；官方岗位表未读，是否为硕士及以上、博士是否可按本专业报考待确认，不认定为博士专设岗位",
+        "freshGraduate": "转载总公告面向2027届及社会人员；2025、2026届非在职且未就业等可按应届口径审核，境外口径另定；其他人员须报名首日前获证",
+        "ageText": "转载总公告18—38岁；43岁放宽仅针对以最高学历报考的2027届应届硕博，不推定适用于2026届",
+        "partyText": "转载教师1列中共党员；转载指南允许预备党员，须提交支部证明，正式岗位条件待核",
+        "overseas": "转载正文要求报名上传留服认证。转载指南称截至报名首日未获境外学历学位者视为在读，不能用其他已获学历报考；专业相近须报名提供课程对比等材料，港澳具体适用待核",
+        "research": "从事党校教学教研；具体成果、经历和专业限制待官方岗位表确认，不套用揭阳市委党校本科与研究生专业一致或相近条款",
+        "employment": "转载称事业编制，须工作满5年（含1年试用期）方可申请调动；统一笔试及面试等程序，不推定博士可免笔试",
+        "application": "12月14日9时至18日16时网上报名，限一岗；补材料截止12月19日16时、笔试确认12月21日9时至22日16时，均不是报名截止"
+      },
+      "remainingVacancies": "转载称教师1原计划1人，官方具体岗位表未读取，headcount=null；其他党校岗位不合并计为经济学名额，空额待确认",
+      "attachments": [
+        {
+          "label": "官方岗位表（未能读取）",
+          "url": "https://www.jiexi.gov.cn/attachment/0/178/178620/1065201.pdf"
+        },
+        {
+          "label": "官方报考指南（未能读取）",
+          "url": "https://www.jiexi.gov.cn/attachment/0/178/178621/1065201.pdf"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月13日实读招聘总公告转载，核对12月14日9时至18日16时报名、应届/社会人员获证、认证材料、年龄、事业编制及5年服务期等；未把转载发布时间当官方发布日期。",
+          "url": "https://jiuyesz.jrzp.com/shiyezhaopin/2642E488D0FF111D.shtml"
+        },
+        {
+          "note": "具体教师1检索摘要含理论经济学、硕士和党员要求，但完整职位页及官方岗位表未读。博士适用待核，保持lead、人数null，不计已核验经济学博士具体岗位。",
+          "url": "https://m.gaoxiaojob.com/job/detail/2430513.html"
+        },
+        {
+          "note": "实读转载版8页报考指南，核对预备党员、境外在读与获证限制、专业比对、认证材料；转载附件不等于已核验官方原件。",
+          "url": "https://img.jrzp.com/images_server/LocalUser/news/pic1/tqpptairkzs04.pdf"
+        },
+        {
+          "note": "县政府公告及岗位表、指南原件普通公开HTTP均503；转载岗位表下载403，未绕过限制，未确认岗位代码、博士适用、后续更正延期或现存空额。与揭阳市委党校为不同单位及批次。",
+          "url": "https://www.jiexi.gov.cn/tzgg/content/post_1065201.html"
+        }
+      ],
+      "summary": "新增广东县级党校待核线索：教师1含理论经济学，转载标硕士及党员，博士能否适用待官方岗位表核验；12月14日9时至18日16时报名。官方原文附件503、转载表403，人数留空，5年服务期等须复核。"
     }
   ]
 }
