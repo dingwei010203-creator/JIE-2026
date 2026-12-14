@@ -372,43 +372,6 @@
     "alternateUrls": []
   },
   {
-    "id": "auto-24a1b6125089d1",
-    "sourceId": "gd-party-45",
-    "institution": "中山市委党校",
-    "region": "广东",
-    "city": "中山",
-    "type": "党校",
-    "kind": "faculty",
-    "title": "中共中山市委党校2026年公开招聘事业单位人员公告“”",
-    "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2569079.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-29T12:14:24+08:00",
-    "lastSeenAt": "2026-12-10T22:49:05+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "从事经济学或中共党史方",
-      "十一级 2 不限 中共党员（含预备党员） 研究生 博士 经济学(A02)中共党史（含：党的学说"
-    ],
-    "attachments": [
-      {
-        "label": "附件1：中共中山市委党校2026年公开招聘事业单位人员岗位表 - 公告附件.pdf",
-        "url": "http://hrss.zs.gov.cn/attachment/0/553/553894/2569079.pdf"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "54d0aa282fed2f11799dd74b14b16c49176155b2a757f35d450463df4c181f45",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
     "id": "auto-57db2f6addea78",
     "sourceId": "gd-gz-party",
     "institution": "中共广州市委党校",
@@ -445,6 +408,43 @@
     "alternateUrls": []
   },
   {
+    "id": "auto-24a1b6125089d1",
+    "sourceId": "gd-party-45",
+    "institution": "中山市委党校",
+    "region": "广东",
+    "city": "中山",
+    "type": "党校",
+    "kind": "faculty",
+    "title": "中共中山市委党校2026年公开招聘事业单位人员公告“”",
+    "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2569079.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-29T12:14:24+08:00",
+    "lastSeenAt": "2026-12-14T22:49:39+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "从事经济学或中共党史方",
+      "十一级 2 不限 中共党员（含预备党员） 研究生 博士 经济学(A02)中共党史（含：党的学说"
+    ],
+    "attachments": [
+      {
+        "label": "附件1：中共中山市委党校2026年公开招聘事业单位人员岗位表 - 公告附件.pdf",
+        "url": "http://hrss.zs.gov.cn/attachment/0/553/553894/2569079.pdf"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "54d0aa282fed2f11799dd74b14b16c49176155b2a757f35d450463df4c181f45",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
     "id": "auto-38cfd171af2e56",
     "sourceId": "gd-hrss",
     "institution": "单位详见原公告",
@@ -462,7 +462,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-07T16:51:49+08:00",
-    "lastSeenAt": "2026-12-13T21:48:13+08:00",
+    "lastSeenAt": "2026-12-14T22:49:43+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -501,7 +501,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:29+08:00",
-    "lastSeenAt": "2026-12-13T21:48:18+08:00",
+    "lastSeenAt": "2026-12-14T22:49:50+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -540,7 +540,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:05+08:00",
-    "lastSeenAt": "2026-12-13T21:48:28+08:00",
+    "lastSeenAt": "2026-12-14T22:50:00+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -579,7 +579,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-11T23:41:23+08:00",
-    "lastSeenAt": "2026-12-13T21:48:36+08:00",
+    "lastSeenAt": "2026-12-14T22:49:50+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -616,7 +616,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:27+08:00",
-    "lastSeenAt": "2026-12-13T21:48:43+08:00",
+    "lastSeenAt": "2026-12-14T22:50:01+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -656,7 +656,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:56+08:00",
-    "lastSeenAt": "2026-12-13T21:48:50+08:00",
+    "lastSeenAt": "2026-12-14T22:50:06+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -687,7 +687,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:26:02+08:00",
-    "lastSeenAt": "2026-12-13T21:48:52+08:00",
+    "lastSeenAt": "2026-12-14T22:50:09+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -718,7 +718,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:21:53+08:00",
-    "lastSeenAt": "2026-12-13T21:48:54+08:00",
+    "lastSeenAt": "2026-12-14T22:50:11+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -752,7 +752,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-10T22:49:32+08:00",
-    "lastSeenAt": "2026-12-13T21:48:42+08:00",
+    "lastSeenAt": "2026-12-14T22:50:04+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -791,7 +791,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-09T15:06:45+08:00",
-    "lastSeenAt": "2026-12-13T21:48:55+08:00",
+    "lastSeenAt": "2026-12-14T22:50:21+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -834,7 +834,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:43+08:00",
-    "lastSeenAt": "2026-12-13T21:49:00+08:00",
+    "lastSeenAt": "2026-12-14T22:50:25+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -870,7 +870,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:22:19+08:00",
-    "lastSeenAt": "2026-12-13T21:49:05+08:00",
+    "lastSeenAt": "2026-12-14T22:50:24+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -913,7 +913,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:07+08:00",
-    "lastSeenAt": "2026-12-13T21:48:59+08:00",
+    "lastSeenAt": "2026-12-14T22:50:22+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -945,7 +945,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:43+08:00",
-    "lastSeenAt": "2026-12-13T21:49:15+08:00",
+    "lastSeenAt": "2026-12-14T22:50:34+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -955,6 +955,39 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "724b6eafee5c348c9fbf789e86bd06544179168e6f1674864910096d9dfb1ad0",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-cbabdedc61f24c",
+    "sourceId": "bj-amr",
+    "institution": "中国宏观经济研究院",
+    "region": "北京",
+    "city": "北京",
+    "type": "政府科研院所",
+    "kind": "postdoc",
+    "title": "中国宏观经济研究院联合中国人民大学招收2026年度博士后研究人员简章",
+    "url": "https://www.amr.org.cn/tzgg/202604/t20260417_1404747.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-29T12:15:58+08:00",
+    "lastSeenAt": "2026-12-14T22:50:38+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "1 | 产业经济 | 1 | 黄汉权",
+      "2 | 区域经济 | 1 | 宋葛龙",
+      "4 | 城市经济、区域经济 | 1 | 申 | 兵"
+    ],
+    "attachments": [],
+    "verificationIssues": [],
+    "contentHash": "1ac9903d1f67563ddab569b46202fc3c6cc96e3c5bc9ae0b1d2ef876b4bd14e2",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -977,7 +1010,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:22:22+08:00",
-    "lastSeenAt": "2026-12-13T21:49:21+08:00",
+    "lastSeenAt": "2026-12-14T22:50:39+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1003,39 +1036,6 @@
     "alternateUrls": []
   },
   {
-    "id": "auto-cbabdedc61f24c",
-    "sourceId": "bj-amr",
-    "institution": "中国宏观经济研究院",
-    "region": "北京",
-    "city": "北京",
-    "type": "政府科研院所",
-    "kind": "postdoc",
-    "title": "中国宏观经济研究院联合中国人民大学招收2026年度博士后研究人员简章",
-    "url": "https://www.amr.org.cn/tzgg/202604/t20260417_1404747.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-29T12:15:58+08:00",
-    "lastSeenAt": "2026-12-13T21:49:27+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "1 | 产业经济 | 1 | 黄汉权",
-      "2 | 区域经济 | 1 | 宋葛龙",
-      "4 | 城市经济、区域经济 | 1 | 申 | 兵"
-    ],
-    "attachments": [],
-    "verificationIssues": [],
-    "contentHash": "1ac9903d1f67563ddab569b46202fc3c6cc96e3c5bc9ae0b1d2ef876b4bd14e2",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
     "id": "auto-bee549e8932bd3",
     "sourceId": "zj-ass",
     "institution": "浙江省社会科学院",
@@ -1053,7 +1053,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-07T14:31:45+08:00",
-    "lastSeenAt": "2026-12-13T21:49:33+08:00",
+    "lastSeenAt": "2026-12-14T22:50:53+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1085,7 +1085,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-23T16:07:59+08:00",
-    "lastSeenAt": "2026-12-13T21:49:37+08:00",
+    "lastSeenAt": "2026-12-14T22:50:50+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1124,7 +1124,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:19+08:00",
-    "lastSeenAt": "2026-12-13T21:49:54+08:00",
+    "lastSeenAt": "2026-12-14T22:50:59+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1163,7 +1163,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-13T21:49:57+08:00",
+    "lastSeenAt": "2026-12-14T22:51:03+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1202,7 +1202,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:42+08:00",
-    "lastSeenAt": "2026-12-13T21:50:02+08:00",
+    "lastSeenAt": "2026-12-14T22:51:08+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1241,7 +1241,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-13T21:49:58+08:00",
+    "lastSeenAt": "2026-12-14T22:51:07+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1275,7 +1275,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:41+08:00",
-    "lastSeenAt": "2026-12-13T21:50:11+08:00",
+    "lastSeenAt": "2026-12-14T22:51:14+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
