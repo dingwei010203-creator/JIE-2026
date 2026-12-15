@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerifiedAt": "2026-12-14T09:15:01+08:00",
+  "lastVerifiedAt": "2026-12-15T09:41:45+08:00",
   "reviewPolicy": "具体岗位依据正文和岗位表；只读到综合计划或转载线索的不提升为已核验具体岗位。",
   "jobs": [
     {
@@ -169,18 +169,18 @@
       "publishedAt": null,
       "deadline": "2026-12-31",
       "rolling": false,
-      "verifiedLevel": "position",
-      "verifiedAt": "2026-11-27T09:14:24+08:00",
+      "verifiedLevel": "lead",
+      "verifiedAt": "2026-12-15T09:41:45+08:00",
       "requirements": {
         "education": "招聘系统列明博士",
         "freshGraduate": "是否接受尚未取得学位的2026届博士，以单位审核为准",
         "overseas": "港澳学历认证、博士专业与课程对应关系需核对",
         "research": "需进一步核对数字经济系对研究方向和科研成果的要求",
         "employment": "用工方式及具体待遇以学校确认为准",
-        "application": "官方招聘系统仍列2026年12月31日截止；本次可读正文及岗位列表未见长期有效、滚动或招满即止条款，rolling=false。报名起始日、当前剩余名额待确认",
-        "noticeComparison": "11月17日平台综合简章与11月19日经济学院6人详情为转载，与官方数字经济系3人岗位对应待确认；转载所列2027年6月底获学位、50岁等不直接套用于本记录。新版官方完整专业、年龄、成果及认证时限仍待核。"
+        "application": "旧记录历史截止为2026年12月31日，但原行已不在当前列表，是否仍独立接受报名待确认；现行经济学院博士具体岗位另录，不据旧列表保证在招。",
+        "noticeComparison": "12月15日实读当前教师系列和高层次人才列表：旧数字经济系3人行已不见，现经济学院博士具体岗位为6人。旧计划与新岗对应关系未明，本ID保留原计划及历史、降为待核线索，不与新岗相加；未见正式停招或招满通知，不推定已招满。"
       },
-      "remainingVacancies": "未核实，请以招聘单位最新确认为准",
+      "remainingVacancies": "历史原计划3人保留，当前原行已不在官方教师列表，空额和与新经济学院6人岗位对应关系待核；旧记录不计已核验在招岗位。",
       "evidence": [
         {
           "note": "学校招聘系统教师系列第10条：经济学院数字经济系，专任教师，博士，3人，职称不限，截止2026.12.31。",
@@ -213,9 +213,13 @@
         {
           "note": "11月27日实读11月17日平台综合转载及11月19日经济学院教师详情：另列经济学院博士教师6人，经济学、数字经济、大数据管理与应用等；应届于2027年6月底前获最高学位不是报名截止。与官方数字经济系3人对应关系未明，未另建重复岗位、未修改原计划人数或套用转载资格。",
           "url": "https://www.gaoxiaojob.com/announcement/detail/383611.html"
+        },
+        {
+          "note": "12月15日实读教师系列现仅4条硕士岗位、高层次人才现列经济学院博士6人，旧数字经济系3人条目未见。已实读新具体岗位及12月1日简章，旧岗是否被合并/替代仍不确定；保留ID及原计划，降为lead并保留reviewNeeded，不以消失判招满。",
+          "url": "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitPostViewNew.jsp?FM_SYS_ID=gpy&postTypeCode=7&postId=DBB92B5BAFAC4E7EB28D3D1AF43ECFD4T50K"
         }
       ],
-      "summary": "官方系统复核：数字经济系博士教师原计划3人，12月31日截止、职称不限；空额及完整资格待核。近期转载的经济学院6人计划与本岗对应不明，未另计新增名额。",
+      "summary": "历史数字经济系博士3人记录保留；12月15日该行已不在当前列表，现经济学院6人具体岗位另录。两者对应关系待核，本条降为待核线索，不合并人数或保证仍在招。",
       "sourceId": "gd-peizheng",
       "urlType": "listing",
       "affiliation": "民办普通本科高校",
@@ -225,7 +229,8 @@
         "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitPostNew.jsp?FM_SYS_ID=gpy&page=1&postTypeCode=1",
         "https://www.gaoxiaojob.com/announcement/detail/383611.html",
         "https://www.gaoxiaojob.com/job/detail/2403112.html"
-      ]
+      ],
+      "reviewNeeded": true
     },
     {
       "id": "pku-nsd-2027-assistant",
@@ -8314,6 +8319,199 @@
         }
       ],
       "summary": "新增江苏职业院校待核线索：经济管理学院博士专任教师，12月14日9时至18日16时报名。官方正文已读，岗位附件403；转载另要求本科、硕士均经济类。岗位代码、专业范围及限制待原表，人数留空。"
+    },
+    {
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-15T09:41:45+08:00",
+      "firstSeenAt": "2026-12-15T09:41:45+08:00",
+      "sourceAuthority": "official",
+      "rolling": false,
+      "id": "peizheng-econ-doctor-20261201",
+      "institution": "广东培正学院",
+      "region": "广东",
+      "city": "广州",
+      "type": "普通高校",
+      "kind": "faculty",
+      "title": "经济学院专任教师（博士）· 经济学、数字经济等",
+      "positionCode": "DBB92B5BAFAC4E7EB28D3D1AF43ECFD4T50K",
+      "url": "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitPostViewNew.jsp?FM_SYS_ID=gpy&postTypeCode=7&postId=DBB92B5BAFAC4E7EB28D3D1AF43ECFD4T50K",
+      "alternateUrls": [
+        "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitNoticeViewNew.jsp?FM_SYS_ID=gpy&noticeId=9B3F22D28A9F43CA89356A5358FCB601Z460"
+      ],
+      "publishedAt": "2026-12-01",
+      "startDate": "2025-11-08",
+      "deadline": "2026-12-31",
+      "headcount": 6,
+      "majors": [
+        "经济学博士、数字经济和大数据管理与应用相关专业"
+      ],
+      "requirements": {
+        "education": "已获博士或岗位详情称2027年8月底前取得博士学位；12月1日总简章通用条款另称2027年3月前获最高学位，且指明具体条件以系统岗位为准。时间表述不一致，实际获证口径待确认，均非报名截止",
+        "freshGraduate": "岗位允许尚未获博士者填预定毕业时间并上传博士成绩单或在读证明，未限2026届；不保证应届身份自动符合",
+        "ageText": "具体岗位45周岁以下，生日计算时点未列；不套用总简章默认50岁",
+        "partyText": "经济学院本岗未另列必须党员；通用政治、品行、学术道德等须满足",
+        "overseas": "境外毕业学校须应聘时在系统上传境外学历学位认证，尚未获证及港澳材料具体适用待确认，不推定可免认证先报",
+        "research": "承担过国家级或省部级课题，或发表过学校规定核心期刊A类文章；须核科研奖励办法具体分类。能用Python教学并承担数字经济学、机器学习、商务数据分析、数字营销、区块链等课程；论文正式见刊、外文核心附官方检索、项目立项或合同等佐证",
+        "employment": "民办普通本科高校聘任教师，签订聘用合同，任务与工作量一人一议，不推定事业编制",
+        "application": "通过学校系统高层次人才分类申请，具体岗位列2025年11月8日起至2026年12月31日；未见滚动明文。总简章业绩近五年自2021年10月1日算起"
+      },
+      "remainingVacancies": "官方具体岗位原计划6人，经济学、数字经济、大数据管理等共享；不是剩余空额。与旧数字经济系3人对应关系未明，旧条目已降为待核线索，不重复加总",
+      "evidence": [
+        {
+          "note": "12月15日普通公开HTTP实读官方具体岗位完整正文：博士、6人、45岁以下、经济学等专业、获证及认证时限、项目或A类论文、Python课程教学和报名起止。网页检索工具不可访问，不等于未读；未绕过访问限制。",
+          "url": "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitPostViewNew.jsp?FM_SYS_ID=gpy&postTypeCode=7&postId=DBB92B5BAFAC4E7EB28D3D1AF43ECFD4T50K"
+        },
+        {
+          "note": "实读12月1日官方新简章及高层次人才列表，经济学院6人博士行与具体岗位一致；总简章3月与具体岗8月底获证表述不同，如实保留。未把另列3人副高/正高岗位或旧系3人叠加。",
+          "url": "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitNoticeViewNew.jsp?FM_SYS_ID=gpy&noticeId=9B3F22D28A9F43CA89356A5358FCB601Z460"
+        }
+      ],
+      "summary": "新版官方经济学院博士岗原计划6人，12月31日截止、45岁以下；须项目或学校A类核心论文及Python教学能力，应聘上传境外认证。获证通用条款与岗位表述存在差异，实际口径待确认。"
+    },
+    {
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-15T09:41:45+08:00",
+      "firstSeenAt": "2026-12-15T09:41:45+08:00",
+      "sourceAuthority": "official",
+      "rolling": false,
+      "id": "nustti-business-phd-20261125",
+      "institution": "南京理工大学泰州科技学院",
+      "region": "江苏",
+      "city": "泰州",
+      "type": "普通高校",
+      "kind": "faculty",
+      "title": "商学院专任教师岗（博士研究生）· 国际经济与贸易、经济与金融等",
+      "positionCode": "商学院/专任教师岗（博士研究生）",
+      "url": "https://www.nustti.edu.cn/2026/1125/c51a17811/pagem.htm",
+      "publishedAt": "2026-11-25",
+      "startDate": "2026-11-27",
+      "deadline": "2026-12-15",
+      "headcount": null,
+      "majors": [
+        "财务管理、国际经济与贸易、会计学、经济与金融、人力资源管理、审计学、市场营销、大数据管理与运用（筹）"
+      ],
+      "requirements": {
+        "education": "附件博士岗位商学院行要求全日制博士研究生；未列所有理论/应用经济学专业代码，具体专业名称及方向审核待确认",
+        "freshGraduate": "正文及附件未限毕业年份，尚未获博士学位者是否接受、最晚获证时点待确认",
+        "ageText": "一般40周岁以下，1986年7月1日（含）后出生；有高级职称、3年以上高校经历或5年以上企业行业专业领域经历可放宽45岁，1981年7月1日（含）后出生",
+        "partyText": "本博士岗及通用条件未另列必须党员，不沿用硕士思政教师的党员条件；须政治品行及师德审核",
+        "overseas": "报名上传学历学位及相关证明，境外及港澳认证与提交时限未明确，待确认",
+        "research": "具备良好教学科研基础并已有一定成果、发展潜力，承担课程、学科专业建设、实验室建设及科研创新；未量化论文篇数",
+        "employment": "学校单独组织博士考核、心理测试、体检和政审等，待遇按校规，未据高校与地方合作办学推定政府科研院所或事业编制",
+        "application": "11月27日起在学校人才招聘网申请，12月15日截止，具体时刻未列；注册不等于申请，提交后不能修改简历"
+      },
+      "remainingVacancies": "官方商学院博士行计划为若干，headcount=null；不采纳转载单条1人的元数据，空额待确认",
+      "attachments": [
+        {
+          "label": "官方下半年专任教师岗位表（已实读博士商学院行）",
+          "url": "https://www.nustti.edu.cn/_upload/article/files/6b/65/29484f344f27b19ffe01a4255716/3a0f6e7e-bd43-402c-bb77-addd366edcf3.pdf"
+        }
+      ],
+      "evidence": [
+        {
+          "note": "12月15日实读11月25日官方完整正文，确认11月27日起申请、12月15日截止、博士考核程序及材料；未将硕士程序或其他管理岗混入本记录。",
+          "url": "https://www.nustti.edu.cn/2026/1125/c51a17811/pagem.htm"
+        },
+        {
+          "note": "实读官方4页岗位PDF第一页博士通用条件及商学院行：全日制博士、若干、国际经济与贸易/经济与金融等专业、40岁和附条件45岁口径及成果要求。",
+          "url": "https://www.nustti.edu.cn/_upload/article/files/6b/65/29484f344f27b19ffe01a4255716/3a0f6e7e-bd43-402c-bb77-addd366edcf3.pdf"
+        },
+        {
+          "note": "实读学校招聘列表并补查更正延期，未确认本批延期或招满，不保证完整覆盖；今天尚未结束，不提前标closed。",
+          "url": "https://www.nustti.edu.cn/51/listm.htm"
+        }
+      ],
+      "summary": "商学院博士专任教师，国际经济与贸易、经济与金融等，11月27日起至12月15日报名，截止时刻未列；全日制博士，通常40岁以下，特定经历可45岁。计划若干、认证及未获证适用待确认。"
+    },
+    {
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-15T09:41:45+08:00",
+      "firstSeenAt": "2026-12-15T09:41:45+08:00",
+      "sourceAuthority": "official",
+      "rolling": false,
+      "id": "caqit-postdoc-policy-20261211",
+      "institution": "中国质量检验检测科学研究院政策法规研究所",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "kind": "postdoc",
+      "title": "博士后 · 质量政策研究岗",
+      "url": "https://caqit.org.cn/tzgg/2026/12/913366.shtml",
+      "positionCode": "质量政策研究岗",
+      "publishedAt": "2026-12-11",
+      "startDate": null,
+      "deadline": null,
+      "headcount": 1,
+      "majors": [
+        "工业工程、管理科学与工程、系统工程、经济学、统计学、公共管理等相关专业"
+      ],
+      "requirements": {
+        "education": "已获得博士学位，获学位一般不超过3年；未单列尚未获博士者申请通道，进站节点待确认",
+        "freshGraduate": "未限毕业年份，不凭公告2026年份推定只收2026届或在读可报",
+        "ageText": "本公告未列年龄上限和计算日，待确认，不套其他博士后公告35岁",
+        "partyText": "未单列党员身份条件，其他统一进站条件待确认",
+        "overseas": "国境外及港澳学历认证、提交时限未明确，待确认",
+        "research": "质量政策国内外比较及趋势、量化评估、政策制定、产品工程服务质量量化比较。须主持或核心参与省部级及以上课题或政府委托项目；一作或导师一作本人二作CSSCI/SSCI/SCI论文至少1篇，或管理/经济类权威期刊论文至少1篇；须量化分析、建模或案例研究能力",
+        "employment": "博士后单列，期满考核优秀可优先推荐留院，不保证留院或正式编制；年收入及地方补助须满足各政策条件",
+        "application": "按官方邮箱提交个人简历，未列固定报名起止、滚动或招满即止明文，deadline=null、rolling=false"
+      },
+      "remainingVacancies": "官方明确本岗原计划1人，与另一个方向各1人分列；当前空额待确认，不计入正式科研岗统计",
+      "evidence": [
+        {
+          "note": "12月15日普通公开HTTP实读12月11日官方完整正文：质量政策研究、质量工程技术各1名，通用经济学等博士专业、3年学位时限、项目经历及论文要求，两方向分别建记录。无另附岗位表。",
+          "url": "https://caqit.org.cn/tzgg/2026/12/913366.shtml"
+        },
+        {
+          "note": "官网首页定位该公告，实读通知列表并补查未确认延期或招满。原文未列年龄、认证、报名截止和滚动条款，均保持待确认；未混同11月事业编招聘。",
+          "url": "https://caqit.org.cn/tzgg/index.shtml"
+        }
+      ],
+      "summary": "12月11日官方新发博士后：质量政策研究岗原计划1人，经济学等专业；博士一般3年内，须项目经历及至少1篇规定期刊论文，截止、年龄、认证待确认，单列博士后。"
+    },
+    {
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-15T09:41:45+08:00",
+      "firstSeenAt": "2026-12-15T09:41:45+08:00",
+      "sourceAuthority": "official",
+      "rolling": false,
+      "id": "caqit-postdoc-engineering-20261211",
+      "institution": "中国质量检验检测科学研究院政策法规研究所",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "kind": "postdoc",
+      "title": "博士后 · 质量工程技术岗",
+      "url": "https://caqit.org.cn/tzgg/2026/12/913366.shtml",
+      "positionCode": "质量工程技术岗",
+      "publishedAt": "2026-12-11",
+      "startDate": null,
+      "deadline": null,
+      "headcount": 1,
+      "majors": [
+        "工业工程、管理科学与工程、系统工程、经济学、统计学、公共管理等相关专业"
+      ],
+      "requirements": {
+        "education": "已获得博士学位，获学位一般不超过3年；未单列尚未获博士者申请通道，进站节点待确认",
+        "freshGraduate": "未限毕业年份，不凭公告2026年份推定只收2026届或在读可报",
+        "ageText": "本公告未列年龄上限和计算日，待确认，不套其他博士后公告35岁",
+        "partyText": "未单列党员身份条件，其他统一进站条件待确认",
+        "overseas": "国境外及港澳学历认证、提交时限未明确，待确认",
+        "research": "质量管理与实践前沿跟踪、数智化质量工程技术研究。须主持或核心参与省部级及以上课题或政府委托项目；一作或导师一作本人二作CSSCI/SSCI/SCI论文至少1篇，或管理/经济类权威期刊论文至少1篇；须量化分析、建模或案例研究能力",
+        "employment": "博士后单列，期满考核优秀可优先推荐留院，不保证留院或正式编制；年收入及地方补助须满足各政策条件",
+        "application": "按官方邮箱提交个人简历，未列固定报名起止、滚动或招满即止明文，deadline=null、rolling=false"
+      },
+      "remainingVacancies": "官方明确本岗原计划1人，与另一个方向各1人分列；当前空额待确认，不计入正式科研岗统计",
+      "evidence": [
+        {
+          "note": "12月15日普通公开HTTP实读12月11日官方完整正文：质量政策研究、质量工程技术各1名，通用经济学等博士专业、3年学位时限、项目经历及论文要求，两方向分别建记录。无另附岗位表。",
+          "url": "https://caqit.org.cn/tzgg/2026/12/913366.shtml"
+        },
+        {
+          "note": "官网首页定位该公告，实读通知列表并补查未确认延期或招满。原文未列年龄、认证、报名截止和滚动条款，均保持待确认；未混同11月事业编招聘。",
+          "url": "https://caqit.org.cn/tzgg/index.shtml"
+        }
+      ],
+      "summary": "12月11日官方新发博士后：质量工程技术岗原计划1人，经济学等专业；博士一般3年内，须项目经历及至少1篇规定期刊论文，截止、年龄、认证待确认，单列博士后。"
     }
   ]
 }
