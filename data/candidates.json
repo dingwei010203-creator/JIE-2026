@@ -372,43 +372,6 @@
     "alternateUrls": []
   },
   {
-    "id": "auto-24a1b6125089d1",
-    "sourceId": "gd-party-45",
-    "institution": "中山市委党校",
-    "region": "广东",
-    "city": "中山",
-    "type": "党校",
-    "kind": "faculty",
-    "title": "中共中山市委党校2026年公开招聘事业单位人员公告“”",
-    "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2569079.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-29T12:14:24+08:00",
-    "lastSeenAt": "2026-12-14T22:49:39+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "从事经济学或中共党史方",
-      "十一级 2 不限 中共党员（含预备党员） 研究生 博士 经济学(A02)中共党史（含：党的学说"
-    ],
-    "attachments": [
-      {
-        "label": "附件1：中共中山市委党校2026年公开招聘事业单位人员岗位表 - 公告附件.pdf",
-        "url": "http://hrss.zs.gov.cn/attachment/0/553/553894/2569079.pdf"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "54d0aa282fed2f11799dd74b14b16c49176155b2a757f35d450463df4c181f45",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
     "id": "auto-880042515c8e1f",
     "sourceId": "gd-hrss",
     "institution": "单位详见原公告",
@@ -443,157 +406,6 @@
       "岗位附件未解析：Unsupported format, or corrupt file: Expected BOF record; found b'<?xml ve'"
     ],
     "contentHash": "ed3b0f7d8f0e9e571d2d51b1282a2d32696e348063e7036632cddbe264c5f86a",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-57db2f6addea78",
-    "sourceId": "gd-gz-party",
-    "institution": "中共广州市委党校",
-    "region": "广东",
-    "city": "广州",
-    "type": "党校",
-    "kind": "faculty",
-    "title": "中共广州市委党校（广州行政学院）2026年公开招聘专业技术人员公告",
-    "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202601/t20260127_10520.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-29T12:13:46+08:00",
-    "lastSeenAt": "2026-12-16T03:48:36+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      " | 公共管理教研部 | 1-2 | 教学科研岗 | 从事人口学领域相关专业教学、科研、决策咨询工作 | 专业技术岗 | 十级 | 1.0 | 研究生博士 | 人口学（A030302）；人口、资源与环境经济学（A020106） | 不限 | 否 |  | 1.近5年(2021年1月至报名首日)在CSSCI期刊（含扩展版）发表不少于2篇学术论文，其中至少1篇为第一作者（含导师一作且本人二作）；\n2.中共党员(含中共预备党员)。\n"
-    ],
-    "attachments": [
-      {
-        "label": "6年公开招聘专业技术人员岗位需求表.xls",
-        "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202601/W020260127600227666270.xls"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "0916a6bdd1ff6619803a1dc4ddf79ce3b82cf8b75c37565f601bd8a1b5d5519f",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-38cfd171af2e56",
-    "sourceId": "gd-hrss",
-    "institution": "单位详见原公告",
-    "region": "广东",
-    "city": "",
-    "type": "综合招聘平台",
-    "kind": "faculty",
-    "title": "广东食品药品职业学院2026年公开招聘博士研究生公告",
-    "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-12-07T16:51:49+08:00",
-    "lastSeenAt": "2026-12-16T03:48:50+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "1.应聘人员在招聘公告规定的时间内登录广东省人力资源和社会保障厅网站（https://hrss.gd.gov.cn/）或单位网站（https://www.gdyzy.edu.cn/web/loadWebPage.do?4401401_440113662_0_4&lmid=44015908）详细了解招聘岗位及有关条件，每人限报一个岗位，否则报名无效。",
-      "4.国内普通高校应届毕业生须在2026年12月31日前取得相应的毕业证书、学位证书；其他人员须于报名首日时间前取得相应的毕业证书、学位证书；国（境）外留学回国人员须于报名首日时间前取得教育部中国留学服务中心境外学历、学位认证书。"
-    ],
-    "attachments": [
-      {
-        "label": "1.广东食品药品职业学院2026年公开招聘博士研究生岗位表",
-        "url": "https://hrss.gd.gov.cn/attachment/0/631/631901/4990272.xls"
-      }
-    ],
-    "verificationIssues": [
-      "岗位附件未解析：Unsupported format, or corrupt file: Expected BOF record; found b'<?xml ve'"
-    ],
-    "contentHash": "12ba3f7e55eaddc0e67deecf385fbae4cbf153435fa5e2164738ebef99533e5d",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-a89a97f483e2bc",
-    "sourceId": "gd-hrss",
-    "institution": "单位详见原公告",
-    "region": "广东",
-    "city": "",
-    "type": "综合招聘平台",
-    "kind": "faculty",
-    "title": "广东实验中学2026年公开招聘工作人员（第二批）公告",
-    "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4989075.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-12-04T09:25:29+08:00",
-    "lastSeenAt": "2026-12-16T03:48:54+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "2 | A02 | 教学部 | 中学数学教师 | 从事中学数学学科教学相关工作。 | 专业技术岗位十一级以上 | 5 | 应届毕业生 | 研究生 | 硕士以上 | (A020208)统计学（部分）,(A020213)应用统计硕士（专业硕士）,(A040102)课程与教学论,(A040113)学科教学硕士（专业硕士）,(A0701)数学,(A0714)统计学 | 38周岁以下 | 准入类专业技术职业资格：教师资格； 其他条件：1.本科专业要求：数学类（B0701）、统计学类（B0711）； 2.本科和研究生阶段所学专业须同时符合“专业要求”； 3.研究生阶段所学专业为“课程与教学论（A040102）”或“学科教学硕士（专业硕士A040113）”的，其研究的方向或领域也应符合所报招聘岗位的专业方向。 | 笔试+面试 | 100%",
-      "3 | A03 | 教学部 | 中学英语教师 | 从事中学英语学科教学相关工作。 | 专业技术岗位十一级以上 | 5 | 应届毕业生 | 研究生 | 硕士以上 | (A040102)课程与教学论,(A040113)学科教学硕士（专业硕士）,(A0502)外国语言文学 | 38周岁以下 | 准入类专业技术职业资格：教师资格； 外语水平：英语专业八级； 其他条件：1.本科专业要求：英语（B050201）、翻译（B050261）、商务英语（B050262）； 2.本科和研究生阶段所学专业须同时符合“专业要求”； 3.研究生阶段所学专业为“课程与教学论（A040102）”或“学科教学硕士（专业硕士A040113）”的，其研究的方向或领域也应符合所报招聘岗位的专业方向。 | 笔试+面试 | 100%",
-      "4 | A04 | 教学部 | 中学政治教师 | 从事中学政治学科教学相关工作。 | 专业技术岗位十一级以上 | 1 | 应届毕业生 | 研究生 | 硕士以上 | (A01)哲学,(A0201)理论经济学,(A0301)法学,(A0302)政治学,(A0303)社会学,(A0305)马克思主义理论,(A040102)课程与教学论,(A040113)学科教学硕士（专业硕士） | 38周岁以下 | 准入类专业技术职业资格：教师资格； 其他条件：1.本科专业要求：哲学类（B0101）、法学类（B0301）、政治学类（B0302）、社会学类（B0303）、马克思主义理论类（B0305）； 2.本科和研究生阶段所学专业须同时符合“专业要求”； 3.研究生阶段所学专业为“课程与教学论（A040102）”或“学科教学硕士（专业硕士A040113）”的，其研究的方向或领域也应符合所报招聘岗位的专业方向。 | 笔试+面试 | 100%",
-      "11 | B02 | 小学部 | 小学数学教师 | 从事小学数学学科教学相关工作。 | 专业技术岗位十二级以上 | 4 | 应届毕业生 | 本科以上 | 学士以上 | 研究生：(A020208)统计学（部分）,(A020213)应用统计硕士（专业硕士）,(A040102)课程与教学论,(A040113)学科教学硕士（专业硕士）,(A040115)小学教育硕士（专业硕士）,(A0701)数学,(A0714)统计学；本科：(B0401)教育学类,(B0701)数学类,(B0711)统计学类 | 38周岁以下 | 准入类专业技术职业资格：教师资格； 其他条件：1.本科或研究生阶段所学专业须符合“专业要求”； 2.研究生阶段所学专业为“课程与教学论（A040102）”或“学科教学硕士（专业硕士A040113）”的，其研究的方向或领域也应符合所报招聘岗位的专业方向。 | 笔试+面试 | 100%"
-    ],
-    "attachments": [
-      {
-        "label": "附件：广东实验中学2026年公开招聘工作人员（第二批）岗位表",
-        "url": "https://hrss.gd.gov.cn/attachment/0/631/631648/4989075.xls"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "50e4eded64617a92313d30006c45762eafd2f058bf800d74b1070ed384e59b07",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-c9a123e1860f49",
-    "sourceId": "gd-gdaas",
-    "institution": "广东省农业科学院",
-    "region": "广东",
-    "city": "广州",
-    "type": "政府科研院所",
-    "kind": "faculty",
-    "title": "广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘公告",
-    "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1346256.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-12-11T23:41:23+08:00",
-    "lastSeenAt": "2026-12-16T03:49:03+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "7.0 | 2026070040 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种工作。 | 专业技术岗位十级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 中级以上 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求二”招聘条件。 | 直接业务考核",
-      "11.0 | 2026070045 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种研究工作。 | 专业技术岗位十一级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 不限 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求一”招聘条件。 | 直接业务考核"
-    ],
-    "attachments": [
-      {
-        "label": "1.广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘岗位表.xls",
-        "url": "http://www.gdaas.cn/attachment/0/16/16196/1346256.xls"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -639,6 +451,226 @@
     "alternateUrls": []
   },
   {
+    "id": "auto-7b53db43ebf005",
+    "sourceId": "gd-gdufs",
+    "institution": "广东外语外贸大学",
+    "region": "广东",
+    "city": "广州",
+    "type": "普通高校",
+    "kind": "postdoc",
+    "title": "广东外语外贸大学2026年招聘师资博士后研究...",
+    "url": "https://rsc.gdufs.edu.cn/info/1083/12549.htm",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-29T12:15:07+08:00",
+    "lastSeenAt": "2026-12-16T03:49:35+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "我校获批设有外国语言文学博士后科研流动站、应用经济学博士后科研流动站和法学博士后科研流动站。学校现有33个外语语种，是华南地区外语语种最多的学校；2020年我校外国语言文学博士后科研流动站在全国博士后综合评估工作中被人社部评为“优秀”等次。学校应用经济学学科为广东省攀峰重点学科、广东省“冲补强”提升计划重点学科。法学专业被省教育厅批准为广东省优势重点学科，于2019年入选首批国家级一流本科专业建设点。",
+      "外国语言文学、应用语言学、翻译学、法学、国别与区域研究、比较文化研究、应用经济学、全球经济治理、金融学等。（具体招收单位详见附件1）"
+    ],
+    "attachments": [],
+    "verificationIssues": [],
+    "contentHash": "953842bb1225e7927b9433caee0285eac7bfc5ebb977d12b2bfd254e6d30c33a",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-57db2f6addea78",
+    "sourceId": "gd-gz-party",
+    "institution": "中共广州市委党校",
+    "region": "广东",
+    "city": "广州",
+    "type": "党校",
+    "kind": "faculty",
+    "title": "中共广州市委党校（广州行政学院）2026年公开招聘专业技术人员公告",
+    "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202601/t20260127_10520.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-29T12:13:46+08:00",
+    "lastSeenAt": "2026-12-16T19:54:32+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      " | 公共管理教研部 | 1-2 | 教学科研岗 | 从事人口学领域相关专业教学、科研、决策咨询工作 | 专业技术岗 | 十级 | 1.0 | 研究生博士 | 人口学（A030302）；人口、资源与环境经济学（A020106） | 不限 | 否 |  | 1.近5年(2021年1月至报名首日)在CSSCI期刊（含扩展版）发表不少于2篇学术论文，其中至少1篇为第一作者（含导师一作且本人二作）；\n2.中共党员(含中共预备党员)。\n"
+    ],
+    "attachments": [
+      {
+        "label": "6年公开招聘专业技术人员岗位需求表.xls",
+        "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202601/W020260127600227666270.xls"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "0916a6bdd1ff6619803a1dc4ddf79ce3b82cf8b75c37565f601bd8a1b5d5519f",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-24a1b6125089d1",
+    "sourceId": "gd-party-45",
+    "institution": "中山市委党校",
+    "region": "广东",
+    "city": "中山",
+    "type": "党校",
+    "kind": "faculty",
+    "title": "中共中山市委党校2026年公开招聘事业单位人员公告“”",
+    "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2569079.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-29T12:14:24+08:00",
+    "lastSeenAt": "2026-12-16T19:54:48+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "从事经济学或中共党史方",
+      "十一级 2 不限 中共党员（含预备党员） 研究生 博士 经济学(A02)中共党史（含：党的学说"
+    ],
+    "attachments": [
+      {
+        "label": "附件1：中共中山市委党校2026年公开招聘事业单位人员岗位表 - 公告附件.pdf",
+        "url": "http://hrss.zs.gov.cn/attachment/0/553/553894/2569079.pdf"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "54d0aa282fed2f11799dd74b14b16c49176155b2a757f35d450463df4c181f45",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-c9a123e1860f49",
+    "sourceId": "gd-gdaas",
+    "institution": "广东省农业科学院",
+    "region": "广东",
+    "city": "广州",
+    "type": "政府科研院所",
+    "kind": "faculty",
+    "title": "广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘公告",
+    "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1346256.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-11T23:41:23+08:00",
+    "lastSeenAt": "2026-12-16T19:54:57+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "7.0 | 2026070040 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种工作。 | 专业技术岗位十级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 中级以上 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求二”招聘条件。 | 直接业务考核",
+      "11.0 | 2026070045 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种研究工作。 | 专业技术岗位十一级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 不限 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求一”招聘条件。 | 直接业务考核"
+    ],
+    "attachments": [
+      {
+        "label": "1.广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘岗位表.xls",
+        "url": "http://www.gdaas.cn/attachment/0/16/16196/1346256.xls"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-38cfd171af2e56",
+    "sourceId": "gd-hrss",
+    "institution": "单位详见原公告",
+    "region": "广东",
+    "city": "",
+    "type": "综合招聘平台",
+    "kind": "faculty",
+    "title": "广东食品药品职业学院2026年公开招聘博士研究生公告",
+    "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-07T16:51:49+08:00",
+    "lastSeenAt": "2026-12-16T19:54:53+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "1.应聘人员在招聘公告规定的时间内登录广东省人力资源和社会保障厅网站（https://hrss.gd.gov.cn/）或单位网站（https://www.gdyzy.edu.cn/web/loadWebPage.do?4401401_440113662_0_4&lmid=44015908）详细了解招聘岗位及有关条件，每人限报一个岗位，否则报名无效。",
+      "4.国内普通高校应届毕业生须在2026年12月31日前取得相应的毕业证书、学位证书；其他人员须于报名首日时间前取得相应的毕业证书、学位证书；国（境）外留学回国人员须于报名首日时间前取得教育部中国留学服务中心境外学历、学位认证书。"
+    ],
+    "attachments": [
+      {
+        "label": "1.广东食品药品职业学院2026年公开招聘博士研究生岗位表",
+        "url": "https://hrss.gd.gov.cn/attachment/0/631/631901/4990272.xls"
+      }
+    ],
+    "verificationIssues": [
+      "岗位附件未解析：Unsupported format, or corrupt file: Expected BOF record; found b'<?xml ve'"
+    ],
+    "contentHash": "12ba3f7e55eaddc0e67deecf385fbae4cbf153435fa5e2164738ebef99533e5d",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-a89a97f483e2bc",
+    "sourceId": "gd-hrss",
+    "institution": "单位详见原公告",
+    "region": "广东",
+    "city": "",
+    "type": "综合招聘平台",
+    "kind": "faculty",
+    "title": "广东实验中学2026年公开招聘工作人员（第二批）公告",
+    "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4989075.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-04T09:25:29+08:00",
+    "lastSeenAt": "2026-12-16T19:54:57+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "2 | A02 | 教学部 | 中学数学教师 | 从事中学数学学科教学相关工作。 | 专业技术岗位十一级以上 | 5 | 应届毕业生 | 研究生 | 硕士以上 | (A020208)统计学（部分）,(A020213)应用统计硕士（专业硕士）,(A040102)课程与教学论,(A040113)学科教学硕士（专业硕士）,(A0701)数学,(A0714)统计学 | 38周岁以下 | 准入类专业技术职业资格：教师资格； 其他条件：1.本科专业要求：数学类（B0701）、统计学类（B0711）； 2.本科和研究生阶段所学专业须同时符合“专业要求”； 3.研究生阶段所学专业为“课程与教学论（A040102）”或“学科教学硕士（专业硕士A040113）”的，其研究的方向或领域也应符合所报招聘岗位的专业方向。 | 笔试+面试 | 100%",
+      "3 | A03 | 教学部 | 中学英语教师 | 从事中学英语学科教学相关工作。 | 专业技术岗位十一级以上 | 5 | 应届毕业生 | 研究生 | 硕士以上 | (A040102)课程与教学论,(A040113)学科教学硕士（专业硕士）,(A0502)外国语言文学 | 38周岁以下 | 准入类专业技术职业资格：教师资格； 外语水平：英语专业八级； 其他条件：1.本科专业要求：英语（B050201）、翻译（B050261）、商务英语（B050262）； 2.本科和研究生阶段所学专业须同时符合“专业要求”； 3.研究生阶段所学专业为“课程与教学论（A040102）”或“学科教学硕士（专业硕士A040113）”的，其研究的方向或领域也应符合所报招聘岗位的专业方向。 | 笔试+面试 | 100%",
+      "4 | A04 | 教学部 | 中学政治教师 | 从事中学政治学科教学相关工作。 | 专业技术岗位十一级以上 | 1 | 应届毕业生 | 研究生 | 硕士以上 | (A01)哲学,(A0201)理论经济学,(A0301)法学,(A0302)政治学,(A0303)社会学,(A0305)马克思主义理论,(A040102)课程与教学论,(A040113)学科教学硕士（专业硕士） | 38周岁以下 | 准入类专业技术职业资格：教师资格； 其他条件：1.本科专业要求：哲学类（B0101）、法学类（B0301）、政治学类（B0302）、社会学类（B0303）、马克思主义理论类（B0305）； 2.本科和研究生阶段所学专业须同时符合“专业要求”； 3.研究生阶段所学专业为“课程与教学论（A040102）”或“学科教学硕士（专业硕士A040113）”的，其研究的方向或领域也应符合所报招聘岗位的专业方向。 | 笔试+面试 | 100%",
+      "11 | B02 | 小学部 | 小学数学教师 | 从事小学数学学科教学相关工作。 | 专业技术岗位十二级以上 | 4 | 应届毕业生 | 本科以上 | 学士以上 | 研究生：(A020208)统计学（部分）,(A020213)应用统计硕士（专业硕士）,(A040102)课程与教学论,(A040113)学科教学硕士（专业硕士）,(A040115)小学教育硕士（专业硕士）,(A0701)数学,(A0714)统计学；本科：(B0401)教育学类,(B0701)数学类,(B0711)统计学类 | 38周岁以下 | 准入类专业技术职业资格：教师资格； 其他条件：1.本科或研究生阶段所学专业须符合“专业要求”； 2.研究生阶段所学专业为“课程与教学论（A040102）”或“学科教学硕士（专业硕士A040113）”的，其研究的方向或领域也应符合所报招聘岗位的专业方向。 | 笔试+面试 | 100%"
+    ],
+    "attachments": [
+      {
+        "label": "附件：广东实验中学2026年公开招聘工作人员（第二批）岗位表",
+        "url": "https://hrss.gd.gov.cn/attachment/0/631/631648/4989075.xls"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "50e4eded64617a92313d30006c45762eafd2f058bf800d74b1070ed384e59b07",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
     "id": "auto-9223f2bbb9f845",
     "sourceId": "gd-szpu",
     "institution": "深圳职业技术大学",
@@ -656,7 +688,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:56+08:00",
-    "lastSeenAt": "2026-12-16T03:49:17+08:00",
+    "lastSeenAt": "2026-12-16T19:55:12+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -687,7 +719,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:26:02+08:00",
-    "lastSeenAt": "2026-12-16T03:49:19+08:00",
+    "lastSeenAt": "2026-12-16T19:55:14+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -718,7 +750,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:21:53+08:00",
-    "lastSeenAt": "2026-12-16T03:49:21+08:00",
+    "lastSeenAt": "2026-12-16T19:55:16+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -752,7 +784,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-10T22:49:32+08:00",
-    "lastSeenAt": "2026-12-16T03:49:12+08:00",
+    "lastSeenAt": "2026-12-16T19:55:09+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -791,7 +823,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-09T15:06:45+08:00",
-    "lastSeenAt": "2026-12-16T03:49:23+08:00",
+    "lastSeenAt": "2026-12-16T19:55:25+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -834,7 +866,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:43+08:00",
-    "lastSeenAt": "2026-12-16T03:49:27+08:00",
+    "lastSeenAt": "2026-12-16T19:55:29+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -853,15 +885,46 @@
     "alternateUrls": []
   },
   {
-    "id": "auto-7b53db43ebf005",
+    "id": "auto-2767edd4710014",
+    "sourceId": "gd-gdufs",
+    "institution": "广东外语外贸大学",
+    "region": "广东",
+    "city": "广州",
+    "type": "普通高校",
+    "kind": "faculty",
+    "title": "广东外语外贸大学2027年招聘青年副研究员（...",
+    "url": "https://rsc.gdufs.edu.cn/info/1083/13929.htm",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-16T19:55:27+08:00",
+    "lastSeenAt": "2026-12-16T19:55:27+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "聘用于青年副研究员岗位的人员进入学校博士后科研流动站工作。我校获批设有外国语言文学博士后科研流动站、应用经济学博士后科研流动站和法学博士后科研流动站。学校现有33个外语语种，是华南地区外语语种最多的学校；2020年我校外国语言文学博士后科研流动站在全国博士后综合评估工作中被人社部评为“优秀”等次。学校应用经济学学科为广东省攀峰重点学科、广东省“冲补强”提升计划重点学科。法学专业被省教育厅批准为广东省优势重点学科，于2019年入选首批国家级一流本科专业建设点。",
+      "外国语言文学、应用语言学、翻译学、法学、国别与区域研究、比较文化研究、应用经济学、全球经济治理、金融学、中国文化国际传播等。（具体招收单位详见附件1）"
+    ],
+    "attachments": [],
+    "verificationIssues": [],
+    "contentHash": "3dcf3a84822484bfc2f3603a4de6b6d2af27c5638b1614d9b7e93f09cc58b291",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实"
+  },
+  {
+    "id": "auto-a1b3538551b4a6",
     "sourceId": "gd-gdufs",
     "institution": "广东外语外贸大学",
     "region": "广东",
     "city": "广州",
     "type": "普通高校",
     "kind": "postdoc",
-    "title": "广东外语外贸大学2026年招聘师资博士后研究...",
-    "url": "https://rsc.gdufs.edu.cn/info/1083/12549.htm",
+    "title": "广东外语外贸大学2027年招聘青年副研究员（博士后）简章",
+    "url": "https://rsc.gdufs.edu.cn/info/1017/13949.htm",
     "publishedAt": null,
     "deadline": null,
     "rolling": false,
@@ -869,63 +932,19 @@
     "majors": [],
     "verifiedLevel": "lead",
     "verifiedAt": null,
-    "firstSeenAt": "2026-10-29T12:15:07+08:00",
-    "lastSeenAt": "2026-12-16T03:49:35+08:00",
+    "firstSeenAt": "2026-12-16T19:55:31+08:00",
+    "lastSeenAt": "2026-12-16T19:55:31+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
-      "我校获批设有外国语言文学博士后科研流动站、应用经济学博士后科研流动站和法学博士后科研流动站。学校现有33个外语语种，是华南地区外语语种最多的学校；2020年我校外国语言文学博士后科研流动站在全国博士后综合评估工作中被人社部评为“优秀”等次。学校应用经济学学科为广东省攀峰重点学科、广东省“冲补强”提升计划重点学科。法学专业被省教育厅批准为广东省优势重点学科，于2019年入选首批国家级一流本科专业建设点。",
-      "外国语言文学、应用语言学、翻译学、法学、国别与区域研究、比较文化研究、应用经济学、全球经济治理、金融学等。（具体招收单位详见附件1）"
+      "聘用于青年副研究员岗位的人员进入学校博士后科研流动站工作。我校获批设有外国语言文学博士后科研流动站、应用经济学博士后科研流动站和法学博士后科研流动站。学校现有33个外语语种，是华南地区外语语种最多的学校；2020年我校外国语言文学博士后科研流动站在全国博士后综合评估工作中被人社部评为“优秀”等次。学校应用经济学学科为广东省攀峰重点学科、广东省“冲补强”提升计划重点学科。法学专业被省教育厅批准为广东省优势重点学科，于2019年入选首批国家级一流本科专业建设点。",
+      "外国语言文学、应用语言学、翻译学、法学、国别与区域研究、比较文化研究、应用经济学、全球经济治理、金融学、中国文化国际传播等。（具体招收单位详见附件1）"
     ],
     "attachments": [],
     "verificationIssues": [],
-    "contentHash": "953842bb1225e7927b9433caee0285eac7bfc5ebb977d12b2bfd254e6d30c33a",
+    "contentHash": "9219c38e8caa450eebf52f0f8130cdd87566ab6736483b112b5163a73547ef90",
     "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-9f624b80133da4",
-    "sourceId": "gd-scnu",
-    "institution": "华南师范大学",
-    "region": "广东",
-    "city": "广州",
-    "type": "普通高校",
-    "kind": "faculty",
-    "title": "华南师范大学2026年公开招聘工作人员公告",
-    "url": "https://rsc.scnu.edu.cn/a/20260408/1015.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-30T14:22:22+08:00",
-    "lastSeenAt": "2026-12-16T03:49:46+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "1.应聘人员在招聘公告规定的时间内登录广东省人力资源和社会保障厅网站（https://hrss.gd.gov.cn/）或单位网站（http://rsc.scnu.edu.cn）详细了解招聘岗位及有关条件，每人限报一个岗位，否则报名无效。",
-      "4.国内普通高校2026年应届毕业生须在2026年7月31日前取得相应的毕业证书、学位证书；2026年应届港澳学习、留学回国人员须于报名截止日前取得相应的学位证书和教育部中国留学服务中心境外学历、学位认证书；其他人员须在报名截止日前取得相应的毕业证书、学位证书，其中有境外留学经历的还须取得相应的教育部学历学位认证书。",
-      "招聘岗位考试方式为笔试+面试的应聘人员在笔试前应确认是否参加笔试。报名确认的时间等相关事宜通过本单位门户网站另行发布，未按要求进行确认的应聘人员报名不成功。",
-      "报名成功的应聘人员请登录报名系统，自行下载打印准考证。准考证打印时间通过本单位门户网站另行发布。",
-      "笔试主要测评基本能力和岗位所需的专业素质。笔试时间通过本单位门户网站另行发布。本次笔试计划在广州市和北京市设立考点，具体实施视报名情况而定。笔试包括综合能力测试和申论两个科目，每个科目满分均为100分，笔试成绩按照综合能力测试、申论成绩各占50%的比例合成。",
-      "（二）应聘人员年龄及工作经历计算至报名截止日。"
-    ],
-    "attachments": [
-      {
-        "label": "华南师范大学2026年公开招聘工作人员岗位表.xls",
-        "url": "https://statics.scnu.edu.cn/pics/rsc/2026/0408/1775615392306060.xls"
-      }
-    ],
-    "verificationIssues": [
-      "岗位附件未解析：robots.txt disallows this URL"
-    ],
-    "contentHash": "7e7861f90b45f43ad803a2408afe65517282ceab3b18fadbbb7cb52c2a81740a",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
+    "remainingVacancies": "未核实"
   },
   {
     "id": "auto-645258f892a3f1",
@@ -945,7 +964,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:22:19+08:00",
-    "lastSeenAt": "2026-12-16T03:49:44+08:00",
+    "lastSeenAt": "2026-12-16T19:55:36+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -971,6 +990,49 @@
     "alternateUrls": []
   },
   {
+    "id": "auto-9f624b80133da4",
+    "sourceId": "gd-scnu",
+    "institution": "华南师范大学",
+    "region": "广东",
+    "city": "广州",
+    "type": "普通高校",
+    "kind": "faculty",
+    "title": "华南师范大学2026年公开招聘工作人员公告",
+    "url": "https://rsc.scnu.edu.cn/a/20260408/1015.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-30T14:22:22+08:00",
+    "lastSeenAt": "2026-12-16T19:55:47+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "1.应聘人员在招聘公告规定的时间内登录广东省人力资源和社会保障厅网站（https://hrss.gd.gov.cn/）或单位网站（http://rsc.scnu.edu.cn）详细了解招聘岗位及有关条件，每人限报一个岗位，否则报名无效。",
+      "4.国内普通高校2026年应届毕业生须在2026年7月31日前取得相应的毕业证书、学位证书；2026年应届港澳学习、留学回国人员须于报名截止日前取得相应的学位证书和教育部中国留学服务中心境外学历、学位认证书；其他人员须在报名截止日前取得相应的毕业证书、学位证书，其中有境外留学经历的还须取得相应的教育部学历学位认证书。",
+      "招聘岗位考试方式为笔试+面试的应聘人员在笔试前应确认是否参加笔试。报名确认的时间等相关事宜通过本单位门户网站另行发布，未按要求进行确认的应聘人员报名不成功。",
+      "报名成功的应聘人员请登录报名系统，自行下载打印准考证。准考证打印时间通过本单位门户网站另行发布。",
+      "笔试主要测评基本能力和岗位所需的专业素质。笔试时间通过本单位门户网站另行发布。本次笔试计划在广州市和北京市设立考点，具体实施视报名情况而定。笔试包括综合能力测试和申论两个科目，每个科目满分均为100分，笔试成绩按照综合能力测试、申论成绩各占50%的比例合成。",
+      "（二）应聘人员年龄及工作经历计算至报名截止日。"
+    ],
+    "attachments": [
+      {
+        "label": "华南师范大学2026年公开招聘工作人员岗位表.xls",
+        "url": "https://statics.scnu.edu.cn/pics/rsc/2026/0408/1775615392306060.xls"
+      }
+    ],
+    "verificationIssues": [
+      "岗位附件未解析：robots.txt disallows this URL"
+    ],
+    "contentHash": "7e7861f90b45f43ad803a2408afe65517282ceab3b18fadbbb7cb52c2a81740a",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
     "id": "auto-6ad92b402d7ca0",
     "sourceId": "js-nj-ass",
     "institution": "南京市社会科学院",
@@ -988,7 +1050,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:43+08:00",
-    "lastSeenAt": "2026-12-16T03:49:47+08:00",
+    "lastSeenAt": "2026-12-16T19:55:50+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1020,7 +1082,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:58+08:00",
-    "lastSeenAt": "2026-12-16T03:49:56+08:00",
+    "lastSeenAt": "2026-12-16T19:55:53+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1053,7 +1115,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-07T14:31:45+08:00",
-    "lastSeenAt": "2026-12-16T03:50:01+08:00",
+    "lastSeenAt": "2026-12-16T19:55:58+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1085,7 +1147,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-23T16:07:59+08:00",
-    "lastSeenAt": "2026-12-16T03:50:02+08:00",
+    "lastSeenAt": "2026-12-16T19:56:07+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1124,7 +1186,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:19+08:00",
-    "lastSeenAt": "2026-12-16T03:50:09+08:00",
+    "lastSeenAt": "2026-12-16T19:56:14+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1163,7 +1225,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-16T03:50:11+08:00",
+    "lastSeenAt": "2026-12-16T19:56:17+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1202,7 +1264,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:42+08:00",
-    "lastSeenAt": "2026-12-16T03:50:15+08:00",
+    "lastSeenAt": "2026-12-16T19:56:23+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1241,7 +1303,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-16T03:50:12+08:00",
+    "lastSeenAt": "2026-12-16T19:56:26+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1275,7 +1337,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:41+08:00",
-    "lastSeenAt": "2026-12-16T03:50:15+08:00",
+    "lastSeenAt": "2026-12-16T19:56:32+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
