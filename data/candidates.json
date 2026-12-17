@@ -500,7 +500,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:13:46+08:00",
-    "lastSeenAt": "2026-12-16T19:54:32+08:00",
+    "lastSeenAt": "2026-12-17T14:29:34+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -536,7 +536,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:24+08:00",
-    "lastSeenAt": "2026-12-16T19:54:48+08:00",
+    "lastSeenAt": "2026-12-17T14:29:53+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -551,43 +551,6 @@
     ],
     "verificationIssues": [],
     "contentHash": "54d0aa282fed2f11799dd74b14b16c49176155b2a757f35d450463df4c181f45",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-c9a123e1860f49",
-    "sourceId": "gd-gdaas",
-    "institution": "广东省农业科学院",
-    "region": "广东",
-    "city": "广州",
-    "type": "政府科研院所",
-    "kind": "faculty",
-    "title": "广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘公告",
-    "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1346256.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-12-11T23:41:23+08:00",
-    "lastSeenAt": "2026-12-16T19:54:57+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "7.0 | 2026070040 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种工作。 | 专业技术岗位十级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 中级以上 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求二”招聘条件。 | 直接业务考核",
-      "11.0 | 2026070045 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种研究工作。 | 专业技术岗位十一级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 不限 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求一”招聘条件。 | 直接业务考核"
-    ],
-    "attachments": [
-      {
-        "label": "1.广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘岗位表.xls",
-        "url": "http://www.gdaas.cn/attachment/0/16/16196/1346256.xls"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -610,7 +573,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-07T16:51:49+08:00",
-    "lastSeenAt": "2026-12-16T19:54:53+08:00",
+    "lastSeenAt": "2026-12-17T14:29:59+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -649,7 +612,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:29+08:00",
-    "lastSeenAt": "2026-12-16T19:54:57+08:00",
+    "lastSeenAt": "2026-12-17T14:30:04+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -666,6 +629,43 @@
     ],
     "verificationIssues": [],
     "contentHash": "50e4eded64617a92313d30006c45762eafd2f058bf800d74b1070ed384e59b07",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-c9a123e1860f49",
+    "sourceId": "gd-gdaas",
+    "institution": "广东省农业科学院",
+    "region": "广东",
+    "city": "广州",
+    "type": "政府科研院所",
+    "kind": "faculty",
+    "title": "广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘公告",
+    "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1346256.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-11T23:41:23+08:00",
+    "lastSeenAt": "2026-12-17T14:30:01+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "7.0 | 2026070040 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种工作。 | 专业技术岗位十级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 中级以上 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求二”招聘条件。 | 直接业务考核",
+      "11.0 | 2026070045 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种研究工作。 | 专业技术岗位十一级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 不限 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求一”招聘条件。 | 直接业务考核"
+    ],
+    "attachments": [
+      {
+        "label": "1.广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘岗位表.xls",
+        "url": "http://www.gdaas.cn/attachment/0/16/16196/1346256.xls"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -688,7 +688,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:56+08:00",
-    "lastSeenAt": "2026-12-16T19:55:12+08:00",
+    "lastSeenAt": "2026-12-17T14:30:12+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -719,7 +719,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:26:02+08:00",
-    "lastSeenAt": "2026-12-16T19:55:14+08:00",
+    "lastSeenAt": "2026-12-17T14:30:15+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -750,7 +750,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:21:53+08:00",
-    "lastSeenAt": "2026-12-16T19:55:16+08:00",
+    "lastSeenAt": "2026-12-17T14:30:17+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -784,7 +784,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-10T22:49:32+08:00",
-    "lastSeenAt": "2026-12-16T19:55:09+08:00",
+    "lastSeenAt": "2026-12-17T14:30:09+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -823,7 +823,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-09T15:06:45+08:00",
-    "lastSeenAt": "2026-12-16T19:55:25+08:00",
+    "lastSeenAt": "2026-12-17T14:30:22+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -866,7 +866,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:43+08:00",
-    "lastSeenAt": "2026-12-16T19:55:29+08:00",
+    "lastSeenAt": "2026-12-17T14:30:26+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -902,7 +902,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-16T19:55:27+08:00",
-    "lastSeenAt": "2026-12-16T19:55:27+08:00",
+    "lastSeenAt": "2026-12-17T14:30:30+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -913,7 +913,8 @@
     "verificationIssues": [],
     "contentHash": "3dcf3a84822484bfc2f3603a4de6b6d2af27c5638b1614d9b7e93f09cc58b291",
     "sourceAuthority": "official",
-    "remainingVacancies": "未核实"
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
   },
   {
     "id": "auto-a1b3538551b4a6",
@@ -933,7 +934,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-16T19:55:31+08:00",
-    "lastSeenAt": "2026-12-16T19:55:31+08:00",
+    "lastSeenAt": "2026-12-17T14:30:34+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -943,48 +944,6 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "9219c38e8caa450eebf52f0f8130cdd87566ab6736483b112b5163a73547ef90",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实"
-  },
-  {
-    "id": "auto-645258f892a3f1",
-    "sourceId": "gd-gdufe",
-    "institution": "广东财经大学",
-    "region": "广东",
-    "city": "广州 / 佛山",
-    "type": "普通高校",
-    "kind": "faculty",
-    "title": "广东财经大学2026年公开招聘辅导员...",
-    "url": "https://rsc.gdufe.edu.cn/2026/0605/c7208a239988/page.htm",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-30T14:22:19+08:00",
-    "lastSeenAt": "2026-12-16T19:55:36+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "广东财经大学创建于1983年5月，为博士学位授予单位，是广东省本科高校“新文科”建设指导委员会主任委员单位和广东省大学生创新创业教育示范校。学校以经济学、管理学、法学为主体，文学、理学、工学、艺术学、教育学等多学科协同发展，大力发展新文科、交叉学科。共有24个教学科研单位、62个本科招生专业，其中包括18个国家一流本科专业建设点、16个省级一流本科专业建设点；有2个博士学位授权一级学科点。学校有广州和佛山两个校区，总占地面积2275亩，广州校区毗邻广州国际会展中心，佛山校区位于佛山市三水区云东海旅游经济区。因学校事",
-      "（一）报名时间",
-      "本次招聘实行网络报名，不设现场报名。请在报名时间内登录网上报名系统（https://rsc.gdufe.edu.cn/zpwz），按系统提示完成报名，每人限报一个岗位，否则报名无效。",
-      "3.中共党员（中共预备党员）证明材料：由现党组织关系所在的党委或党总支（党支部）出具并盖章，开具时间离报名截止日不超过6个月；",
-      "应聘人员请于2026年6月18日9:00至2026年6月19日17:00登录https://rsc.gdufe.edu.cn/zpwz确认是否参加笔试。未按规定时间进行确认的应聘人员报名不成功。",
-      "报名成功的应聘人员请登录报名系统，自行下载打印准考证。准考证打印时间将在广东财经大学人力资源部网站另行公告。准考证是参加本次公开招聘的重要证件，请应聘人员妥善保管。",
-      "1.应聘人员不得报考所学专业代码与招考岗位专业代码不一致的岗位。所学专业未列入专业目录（没有专业代码）的，可选择招聘专业中相近专业报考，所学专业必修课程须与报考岗位要求的专业主要课程基本一致，并在报名时提供毕业证书、所学专业课程成绩单（须毕业院校教务处盖章）、院校出具的课程对比情况说明（须毕业院校教务处或研究生处盖章）及毕业院校设置专业的依据等材料。对含有两个以上培养方向的专业，如招考岗位已明确具体培养方向的，应聘人员须符合具体培养方向方可报考。如专业目录中的“企业管理”（含财务管理、市场营销、人力资源管理）(A1",
-      "（一）应聘人员工作经历计算至报名截止日。"
-    ],
-    "attachments": [
-      {
-        "label": "附件1：广东财经大学2026年公开招聘事业编制辅导员岗位表.pdf",
-        "url": "https://rsc.gdufe.edu.cn/_upload/article/files/af/a4/16e527e94fcc8548818555e5d668/899ac3a5-0069-450d-b367-40d0735381b2.pdf"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "e9335e37b0a6fb9503e6475ff66298f96e14c0e8c02e91dfa095767c0065fe8c",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -1007,7 +966,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:22:22+08:00",
-    "lastSeenAt": "2026-12-16T19:55:47+08:00",
+    "lastSeenAt": "2026-12-17T14:30:46+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1033,6 +992,49 @@
     "alternateUrls": []
   },
   {
+    "id": "auto-645258f892a3f1",
+    "sourceId": "gd-gdufe",
+    "institution": "广东财经大学",
+    "region": "广东",
+    "city": "广州 / 佛山",
+    "type": "普通高校",
+    "kind": "faculty",
+    "title": "广东财经大学2026年公开招聘辅导员...",
+    "url": "https://rsc.gdufe.edu.cn/2026/0605/c7208a239988/page.htm",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-30T14:22:19+08:00",
+    "lastSeenAt": "2026-12-17T14:30:47+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "广东财经大学创建于1983年5月，为博士学位授予单位，是广东省本科高校“新文科”建设指导委员会主任委员单位和广东省大学生创新创业教育示范校。学校以经济学、管理学、法学为主体，文学、理学、工学、艺术学、教育学等多学科协同发展，大力发展新文科、交叉学科。共有24个教学科研单位、62个本科招生专业，其中包括18个国家一流本科专业建设点、16个省级一流本科专业建设点；有2个博士学位授权一级学科点。学校有广州和佛山两个校区，总占地面积2275亩，广州校区毗邻广州国际会展中心，佛山校区位于佛山市三水区云东海旅游经济区。因学校事",
+      "（一）报名时间",
+      "本次招聘实行网络报名，不设现场报名。请在报名时间内登录网上报名系统（https://rsc.gdufe.edu.cn/zpwz），按系统提示完成报名，每人限报一个岗位，否则报名无效。",
+      "3.中共党员（中共预备党员）证明材料：由现党组织关系所在的党委或党总支（党支部）出具并盖章，开具时间离报名截止日不超过6个月；",
+      "应聘人员请于2026年6月18日9:00至2026年6月19日17:00登录https://rsc.gdufe.edu.cn/zpwz确认是否参加笔试。未按规定时间进行确认的应聘人员报名不成功。",
+      "报名成功的应聘人员请登录报名系统，自行下载打印准考证。准考证打印时间将在广东财经大学人力资源部网站另行公告。准考证是参加本次公开招聘的重要证件，请应聘人员妥善保管。",
+      "1.应聘人员不得报考所学专业代码与招考岗位专业代码不一致的岗位。所学专业未列入专业目录（没有专业代码）的，可选择招聘专业中相近专业报考，所学专业必修课程须与报考岗位要求的专业主要课程基本一致，并在报名时提供毕业证书、所学专业课程成绩单（须毕业院校教务处盖章）、院校出具的课程对比情况说明（须毕业院校教务处或研究生处盖章）及毕业院校设置专业的依据等材料。对含有两个以上培养方向的专业，如招考岗位已明确具体培养方向的，应聘人员须符合具体培养方向方可报考。如专业目录中的“企业管理”（含财务管理、市场营销、人力资源管理）(A1",
+      "（一）应聘人员工作经历计算至报名截止日。"
+    ],
+    "attachments": [
+      {
+        "label": "附件1：广东财经大学2026年公开招聘事业编制辅导员岗位表.pdf",
+        "url": "https://rsc.gdufe.edu.cn/_upload/article/files/af/a4/16e527e94fcc8548818555e5d668/899ac3a5-0069-450d-b367-40d0735381b2.pdf"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "e9335e37b0a6fb9503e6475ff66298f96e14c0e8c02e91dfa095767c0065fe8c",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
     "id": "auto-6ad92b402d7ca0",
     "sourceId": "js-nj-ass",
     "institution": "南京市社会科学院",
@@ -1050,7 +1052,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:43+08:00",
-    "lastSeenAt": "2026-12-16T19:55:50+08:00",
+    "lastSeenAt": "2026-12-17T14:30:49+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1082,7 +1084,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:58+08:00",
-    "lastSeenAt": "2026-12-16T19:55:53+08:00",
+    "lastSeenAt": "2026-12-17T14:30:55+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1115,7 +1117,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-07T14:31:45+08:00",
-    "lastSeenAt": "2026-12-16T19:55:58+08:00",
+    "lastSeenAt": "2026-12-17T14:31:04+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1147,7 +1149,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-23T16:07:59+08:00",
-    "lastSeenAt": "2026-12-16T19:56:07+08:00",
+    "lastSeenAt": "2026-12-17T14:31:07+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1186,7 +1188,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:19+08:00",
-    "lastSeenAt": "2026-12-16T19:56:14+08:00",
+    "lastSeenAt": "2026-12-17T14:31:14+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1225,7 +1227,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-16T19:56:17+08:00",
+    "lastSeenAt": "2026-12-17T14:31:17+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1264,7 +1266,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:42+08:00",
-    "lastSeenAt": "2026-12-16T19:56:23+08:00",
+    "lastSeenAt": "2026-12-17T14:31:24+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1303,7 +1305,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-16T19:56:26+08:00",
+    "lastSeenAt": "2026-12-17T14:31:22+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1337,7 +1339,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:41+08:00",
-    "lastSeenAt": "2026-12-16T19:56:32+08:00",
+    "lastSeenAt": "2026-12-17T14:31:28+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
