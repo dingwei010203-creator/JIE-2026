@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerifiedAt": "2026-12-17T09:09:30+08:00",
+  "lastVerifiedAt": "2026-12-18T09:58:15+08:00",
   "reviewPolicy": "具体岗位依据正文和岗位表；只读到综合计划或转载线索的不提升为已核验具体岗位。",
   "jobs": [
     {
@@ -9026,6 +9026,106 @@
         }
       ],
       "summary": "广东政府部门所属研究机构新线索：经济金融研究岗博士优先，助理允许应届，初中级须3年研究经验；转载1月10日截止，官方本批及附件未定位，人数和认证待核。"
+    },
+    {
+      "id": "tsinghua-pbc-research59-20261215",
+      "institution": "清华大学五道口金融学院",
+      "region": "北京",
+      "city": "北京",
+      "type": "普通高校",
+      "kind": "faculty",
+      "title": "研究岗59 · 货币政策、宏观经济与公共政策研究",
+      "positionCode": "研究岗59",
+      "url": "https://jobs.tsinghua.edu.cn/project/qhdx/pages/recruit_new/#/post/detail/E1FCBEC7337549F49C78E4845B95A2AB",
+      "alternateUrls": [
+        "https://www.gaoxiaojob.com/announcement/detail/453739.html"
+      ],
+      "publishedAt": "2026-12-15",
+      "startDate": null,
+      "deadline": "2026-12-24",
+      "rolling": false,
+      "headcount": 1,
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-18T09:58:15+08:00",
+      "firstSeenAt": "2026-12-18T09:58:15+08:00",
+      "sourceAuthority": "official",
+      "majors": [
+        "官方所需专业不限；研究能力明确为货币政策、宏观经济、公共政策等"
+      ],
+      "requirements": {
+        "education": "学历要求博士，工作年限不限；另要求职称资质符合学校相关岗位系列要求，具体职称等级及应届适用须核",
+        "freshGraduate": "未限定毕业届别，尚未取得博士学位是否可先报及最晚获证节点待确认",
+        "ageText": "具体岗位正文未列年龄限制，待确认",
+        "partyText": "具体岗位正文未列必须党员，具体审核待确认",
+        "overseas": "港澳及境外学历认证材料与提交时限未列，待确认",
+        "research": "须具备货币政策、宏观经济、公共政策等学术与政策研究能力；论坛常设机构搭建、年度月度会议举办、学术运营（内参、发表、刊物、专家库）经验，或项目管理、课题主持经验优先，未列量化论文门槛",
+        "employment": "参与中心研究项目和报告、清华五道口首席经济学家论坛报告及研讨会；岗位系列、合同性质、事业编制未在具体正文明确，不推定终身教职或有编",
+        "application": "官方系统申请，12月24日截止，未列具体时刻；本次只读公开岗位未登录、未申请"
+      },
+      "remainingVacancies": "官方具体岗位原计划1人；当前剩余名额未确认",
+      "evidence": [
+        {
+          "note": "12月18日通过浏览器实读清华官方动态岗位详情及条件全文，明确研究岗59、五道口金融学院、原计划1人、12月15日发布和12月24日截止；专业不限、博士、工作年限不限及政策研究能力和优先经验如实记录。不是仅据转载升级。",
+          "url": "https://jobs.tsinghua.edu.cn/project/qhdx/pages/recruit_new/#/post/detail/E1FCBEC7337549F49C78E4845B95A2AB"
+        },
+        {
+          "note": "公开检索工具对官方SPA只返回启用JavaScript提示，故读取浏览器渲染正文；未见独立岗位附件。定向补查未确认延期、更正或招满，不保证完整覆盖，现存空额及未列资格待确认。",
+          "url": "https://jobs.tsinghua.edu.cn/project/qhdx/pages/recruit_new/#/post/detail/E1FCBEC7337549F49C78E4845B95A2AB"
+        }
+      ],
+      "summary": "新增已核验政策研究具体岗：博士、专业不限，须货币政策/宏观经济/公共政策研究能力，原计划1人，12月24日截止；职称资质、年龄、认证和当前空额仍待确认。"
+    },
+    {
+      "id": "wku-cucesi-young-2027-lead",
+      "institution": "温州肯恩大学",
+      "region": "浙江",
+      "city": "温州",
+      "type": "普通高校",
+      "kind": "faculty",
+      "title": "中美人文与经济研究院 · 青年骨干（2027转载待核）",
+      "url": "https://m.gaoxiaojob.com/job/detail/2435874.html",
+      "alternateUrls": [
+        "https://www.wku.edu.cn/zh-hans/node/5399"
+      ],
+      "publishedAt": null,
+      "startDate": null,
+      "deadline": null,
+      "rolling": false,
+      "headcount": null,
+      "verifiedLevel": "lead",
+      "verifiedAt": "2026-12-18T09:58:15+08:00",
+      "firstSeenAt": "2026-12-18T09:58:15+08:00",
+      "sourceAuthority": "repost",
+      "affiliation": "大学内设研究院，按普通高校归类，不归政府科研院所",
+      "majors": [
+        "转载经济学、管理学相关学科，中美经贸合作、企业出海等"
+      ],
+      "requirements": {
+        "education": "新转载青年骨干具有博士学位；2027正式公告原文尚未定位，不从2025官网旧公告推定本批资格",
+        "freshGraduate": "未确认具体毕业届别和获证时限；标题2027不等于仅限2027届，也不认定2026届均符合",
+        "ageText": "新转载青年骨干原则不超过38周岁；正式原文及计算日待核",
+        "partyText": "未核到本批必须党员条件，待确认",
+        "overseas": "境外及港澳学历认证、专业和各阶段学历条件待本批官方确认",
+        "research": "转载原则3篇及以上代表成果，具有高水平论文、智库/高校研究所工作、咨政写作或课题申请经历优先；须匹配中美经贸及企业出海，不推断申请人研究匹配",
+        "employment": "高校内研究岗位，具体合同、编制和职责待官方确认",
+        "application": "转载要求完整简历、3—5篇代表论著、研究陈述和教学理念；2025官网旧公告则要求对美领域研究理念，材料口径不同，不混用。无明确本批截止或滚动条款"
+      },
+      "remainingVacancies": "转载若干，官方本批人数与现存空额未确认，headcount=null",
+      "evidence": [
+        {
+          "note": "12月18日实读12月17日平台具体职位正文而非自动FAQ：2027招聘、青年骨干博士/38岁/原则3篇代表成果及经济学研究方向；官方本批原文未定位，保持lead。",
+          "url": "https://m.gaoxiaojob.com/job/detail/2435874.html"
+        },
+        {
+          "note": "实读官方完整公告及当前高层次人才列表，官网原文明确日期2025年9月17日，只列学术带头人/学术骨干，博士或职称口径也与新转载不同，未列青年骨干。旧文不是2027新批正式依据；旧文仍展示不等于确认本批开放、延期或空额。",
+          "url": "https://www.wku.edu.cn/zh-hans/node/5399"
+        },
+        {
+          "note": "官方人才列表仍将所链接原文标2025年9月17日，未定位2027新批更正或岗位表；不采用平台12月17日作为官方发布日期，不据列表存在标rolling。",
+          "url": "https://www.wku.edu.cn/zh-hans/gaocengcirencaigangwei"
+        }
+      ],
+      "summary": "新转载青年骨干线索，经济学/管理学研究中美经贸和企业出海，博士、原则38岁及3篇代表成果。官网对应文实际2025旧批且条件不同，2027正式依据、截止及名额待核，不升具体岗位。"
     }
   ]
 }
