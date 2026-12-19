@@ -338,40 +338,6 @@
     "alternateUrls": []
   },
   {
-    "id": "auto-d9dcfdb8283ef7",
-    "sourceId": "gd-szpu",
-    "institution": "深圳职业技术大学",
-    "region": "广东",
-    "city": "深圳",
-    "type": "职业院校",
-    "kind": "faculty",
-    "title": "09.28 百万英才汇南粤┃深圳职业技术大学2026年第二批滚动招聘公告",
-    "url": "https://www.szpu.edu.cn/info/1046/23715.htm",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-29T12:14:40+08:00",
-    "lastSeenAt": "2026-12-06T16:04:40+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "（2）报名时间：",
-      "本次招聘岗位为学校2026年度第二批滚动招聘计划，报名时间为2026年10月9日9:00至2026年10月19日17:00。",
-      "（二）招聘相关年龄、资格、工作经历等时间的计算，均截至2026年10月9日。岗位要求取得相关证书的，必须在2026年10月9日之前通过考试、认定或评审，且必须在报名时上传岗位要求的证书（只是通过考试、认定或评审但至报名截止时尚未取得证书的，视为不符合要求），且所取得的证书类别必须与岗位要求相一致。",
-      "经济学院"
-    ],
-    "attachments": [],
-    "verificationIssues": [],
-    "contentHash": "b7179d8bd75542afdb8ef7efce951bb81037b621ddefdf079c0a014d3740a2ba",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
     "id": "auto-880042515c8e1f",
     "sourceId": "gd-hrss",
     "institution": "单位详见原公告",
@@ -575,7 +541,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:13:46+08:00",
-    "lastSeenAt": "2026-12-18T13:50:07+08:00",
+    "lastSeenAt": "2026-12-19T13:40:30+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -611,7 +577,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:24+08:00",
-    "lastSeenAt": "2026-12-18T13:50:20+08:00",
+    "lastSeenAt": "2026-12-19T13:40:36+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -626,45 +592,6 @@
     ],
     "verificationIssues": [],
     "contentHash": "54d0aa282fed2f11799dd74b14b16c49176155b2a757f35d450463df4c181f45",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-38cfd171af2e56",
-    "sourceId": "gd-hrss",
-    "institution": "单位详见原公告",
-    "region": "广东",
-    "city": "",
-    "type": "综合招聘平台",
-    "kind": "faculty",
-    "title": "广东食品药品职业学院2026年公开招聘博士研究生公告",
-    "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-12-07T16:51:49+08:00",
-    "lastSeenAt": "2026-12-18T13:50:32+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "1.应聘人员在招聘公告规定的时间内登录广东省人力资源和社会保障厅网站（https://hrss.gd.gov.cn/）或单位网站（https://www.gdyzy.edu.cn/web/loadWebPage.do?4401401_440113662_0_4&lmid=44015908）详细了解招聘岗位及有关条件，每人限报一个岗位，否则报名无效。",
-      "4.国内普通高校应届毕业生须在2026年12月31日前取得相应的毕业证书、学位证书；其他人员须于报名首日时间前取得相应的毕业证书、学位证书；国（境）外留学回国人员须于报名首日时间前取得教育部中国留学服务中心境外学历、学位认证书。"
-    ],
-    "attachments": [
-      {
-        "label": "1.广东食品药品职业学院2026年公开招聘博士研究生岗位表",
-        "url": "https://hrss.gd.gov.cn/attachment/0/631/631901/4990272.xls"
-      }
-    ],
-    "verificationIssues": [
-      "岗位附件未解析：Unsupported format, or corrupt file: Expected BOF record; found b'<?xml ve'"
-    ],
-    "contentHash": "12ba3f7e55eaddc0e67deecf385fbae4cbf153435fa5e2164738ebef99533e5d",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -687,7 +614,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-11T23:41:23+08:00",
-    "lastSeenAt": "2026-12-18T13:50:34+08:00",
+    "lastSeenAt": "2026-12-19T13:40:50+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -702,6 +629,45 @@
     ],
     "verificationIssues": [],
     "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-38cfd171af2e56",
+    "sourceId": "gd-hrss",
+    "institution": "单位详见原公告",
+    "region": "广东",
+    "city": "",
+    "type": "综合招聘平台",
+    "kind": "faculty",
+    "title": "广东食品药品职业学院2026年公开招聘博士研究生公告",
+    "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-07T16:51:49+08:00",
+    "lastSeenAt": "2026-12-19T13:41:00+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "1.应聘人员在招聘公告规定的时间内登录广东省人力资源和社会保障厅网站（https://hrss.gd.gov.cn/）或单位网站（https://www.gdyzy.edu.cn/web/loadWebPage.do?4401401_440113662_0_4&lmid=44015908）详细了解招聘岗位及有关条件，每人限报一个岗位，否则报名无效。",
+      "4.国内普通高校应届毕业生须在2026年12月31日前取得相应的毕业证书、学位证书；其他人员须于报名首日时间前取得相应的毕业证书、学位证书；国（境）外留学回国人员须于报名首日时间前取得教育部中国留学服务中心境外学历、学位认证书。"
+    ],
+    "attachments": [
+      {
+        "label": "1.广东食品药品职业学院2026年公开招聘博士研究生岗位表",
+        "url": "https://hrss.gd.gov.cn/attachment/0/631/631901/4990272.xls"
+      }
+    ],
+    "verificationIssues": [
+      "岗位附件未解析：Unsupported format, or corrupt file: Expected BOF record; found b'<?xml ve'"
+    ],
+    "contentHash": "12ba3f7e55eaddc0e67deecf385fbae4cbf153435fa5e2164738ebef99533e5d",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -724,7 +690,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-10T22:49:32+08:00",
-    "lastSeenAt": "2026-12-18T13:50:40+08:00",
+    "lastSeenAt": "2026-12-19T13:40:58+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -763,7 +729,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-09T15:06:45+08:00",
-    "lastSeenAt": "2026-12-18T13:50:52+08:00",
+    "lastSeenAt": "2026-12-19T13:41:09+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -806,7 +772,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:56+08:00",
-    "lastSeenAt": "2026-12-18T13:50:49+08:00",
+    "lastSeenAt": "2026-12-19T13:41:05+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -814,7 +780,41 @@
     ],
     "attachments": [],
     "verificationIssues": [],
-    "contentHash": "1381e2b3b1a43eda0ae6c6bf2695e42c441e17887fdd025ad10b447eab623e42",
+    "contentHash": "ceb5dd34f2b04b817ecd1cb4d58dd4bfddca99471b0ad0b3b4ae6c1de4ce8f8e",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-d9dcfdb8283ef7",
+    "sourceId": "gd-szpu",
+    "institution": "深圳职业技术大学",
+    "region": "广东",
+    "city": "深圳",
+    "type": "职业院校",
+    "kind": "faculty",
+    "title": "09.28 百万英才汇南粤┃深圳职业技术大学2026年第二批滚动招聘公告",
+    "url": "https://www.szpu.edu.cn/info/1046/23715.htm",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-29T12:14:40+08:00",
+    "lastSeenAt": "2026-12-19T13:41:07+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "（2）报名时间：",
+      "本次招聘岗位为学校2026年度第二批滚动招聘计划，报名时间为2026年10月9日9:00至2026年10月19日17:00。",
+      "（二）招聘相关年龄、资格、工作经历等时间的计算，均截至2026年10月9日。岗位要求取得相关证书的，必须在2026年10月9日之前通过考试、认定或评审，且必须在报名时上传岗位要求的证书（只是通过考试、认定或评审但至报名截止时尚未取得证书的，视为不符合要求），且所取得的证书类别必须与岗位要求相一致。",
+      "经济学院"
+    ],
+    "attachments": [],
+    "verificationIssues": [],
+    "contentHash": "b7179d8bd75542afdb8ef7efce951bb81037b621ddefdf079c0a014d3740a2ba",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -837,7 +837,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:26:02+08:00",
-    "lastSeenAt": "2026-12-18T13:50:51+08:00",
+    "lastSeenAt": "2026-12-19T13:41:09+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -868,7 +868,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:21:53+08:00",
-    "lastSeenAt": "2026-12-18T13:50:54+08:00",
+    "lastSeenAt": "2026-12-19T13:41:12+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -880,92 +880,6 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "e5ae1174b0bdf6d89f34eb32bc70ea2df4a4e549e5c1e1314c76a51a4bfbefc5",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-9f624b80133da4",
-    "sourceId": "gd-scnu",
-    "institution": "华南师范大学",
-    "region": "广东",
-    "city": "广州",
-    "type": "普通高校",
-    "kind": "faculty",
-    "title": "华南师范大学2026年公开招聘工作人员公告",
-    "url": "https://rsc.scnu.edu.cn/a/20260408/1015.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-30T14:22:22+08:00",
-    "lastSeenAt": "2026-12-18T13:51:16+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "1.应聘人员在招聘公告规定的时间内登录广东省人力资源和社会保障厅网站（https://hrss.gd.gov.cn/）或单位网站（http://rsc.scnu.edu.cn）详细了解招聘岗位及有关条件，每人限报一个岗位，否则报名无效。",
-      "4.国内普通高校2026年应届毕业生须在2026年7月31日前取得相应的毕业证书、学位证书；2026年应届港澳学习、留学回国人员须于报名截止日前取得相应的学位证书和教育部中国留学服务中心境外学历、学位认证书；其他人员须在报名截止日前取得相应的毕业证书、学位证书，其中有境外留学经历的还须取得相应的教育部学历学位认证书。",
-      "招聘岗位考试方式为笔试+面试的应聘人员在笔试前应确认是否参加笔试。报名确认的时间等相关事宜通过本单位门户网站另行发布，未按要求进行确认的应聘人员报名不成功。",
-      "报名成功的应聘人员请登录报名系统，自行下载打印准考证。准考证打印时间通过本单位门户网站另行发布。",
-      "笔试主要测评基本能力和岗位所需的专业素质。笔试时间通过本单位门户网站另行发布。本次笔试计划在广州市和北京市设立考点，具体实施视报名情况而定。笔试包括综合能力测试和申论两个科目，每个科目满分均为100分，笔试成绩按照综合能力测试、申论成绩各占50%的比例合成。",
-      "（二）应聘人员年龄及工作经历计算至报名截止日。"
-    ],
-    "attachments": [
-      {
-        "label": "华南师范大学2026年公开招聘工作人员岗位表.xls",
-        "url": "https://statics.scnu.edu.cn/pics/rsc/2026/0408/1775615392306060.xls"
-      }
-    ],
-    "verificationIssues": [
-      "岗位附件未解析：robots.txt disallows this URL"
-    ],
-    "contentHash": "7e7861f90b45f43ad803a2408afe65517282ceab3b18fadbbb7cb52c2a81740a",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-645258f892a3f1",
-    "sourceId": "gd-gdufe",
-    "institution": "广东财经大学",
-    "region": "广东",
-    "city": "广州 / 佛山",
-    "type": "普通高校",
-    "kind": "faculty",
-    "title": "广东财经大学2026年公开招聘辅导员...",
-    "url": "https://rsc.gdufe.edu.cn/2026/0605/c7208a239988/page.htm",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-30T14:22:19+08:00",
-    "lastSeenAt": "2026-12-18T13:51:15+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "广东财经大学创建于1983年5月，为博士学位授予单位，是广东省本科高校“新文科”建设指导委员会主任委员单位和广东省大学生创新创业教育示范校。学校以经济学、管理学、法学为主体，文学、理学、工学、艺术学、教育学等多学科协同发展，大力发展新文科、交叉学科。共有24个教学科研单位、62个本科招生专业，其中包括18个国家一流本科专业建设点、16个省级一流本科专业建设点；有2个博士学位授权一级学科点。学校有广州和佛山两个校区，总占地面积2275亩，广州校区毗邻广州国际会展中心，佛山校区位于佛山市三水区云东海旅游经济区。因学校事",
-      "（一）报名时间",
-      "本次招聘实行网络报名，不设现场报名。请在报名时间内登录网上报名系统（https://rsc.gdufe.edu.cn/zpwz），按系统提示完成报名，每人限报一个岗位，否则报名无效。",
-      "3.中共党员（中共预备党员）证明材料：由现党组织关系所在的党委或党总支（党支部）出具并盖章，开具时间离报名截止日不超过6个月；",
-      "应聘人员请于2026年6月18日9:00至2026年6月19日17:00登录https://rsc.gdufe.edu.cn/zpwz确认是否参加笔试。未按规定时间进行确认的应聘人员报名不成功。",
-      "报名成功的应聘人员请登录报名系统，自行下载打印准考证。准考证打印时间将在广东财经大学人力资源部网站另行公告。准考证是参加本次公开招聘的重要证件，请应聘人员妥善保管。",
-      "1.应聘人员不得报考所学专业代码与招考岗位专业代码不一致的岗位。所学专业未列入专业目录（没有专业代码）的，可选择招聘专业中相近专业报考，所学专业必修课程须与报考岗位要求的专业主要课程基本一致，并在报名时提供毕业证书、所学专业课程成绩单（须毕业院校教务处盖章）、院校出具的课程对比情况说明（须毕业院校教务处或研究生处盖章）及毕业院校设置专业的依据等材料。对含有两个以上培养方向的专业，如招考岗位已明确具体培养方向的，应聘人员须符合具体培养方向方可报考。如专业目录中的“企业管理”（含财务管理、市场营销、人力资源管理）(A1",
-      "（一）应聘人员工作经历计算至报名截止日。"
-    ],
-    "attachments": [
-      {
-        "label": "附件1：广东财经大学2026年公开招聘事业编制辅导员岗位表.pdf",
-        "url": "https://rsc.gdufe.edu.cn/_upload/article/files/af/a4/16e527e94fcc8548818555e5d668/899ac3a5-0069-450d-b367-40d0735381b2.pdf"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "e9335e37b0a6fb9503e6475ff66298f96e14c0e8c02e91dfa095767c0065fe8c",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -988,7 +902,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-16T19:55:27+08:00",
-    "lastSeenAt": "2026-12-18T13:51:06+08:00",
+    "lastSeenAt": "2026-12-19T13:41:16+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1020,7 +934,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-16T19:55:31+08:00",
-    "lastSeenAt": "2026-12-18T13:51:15+08:00",
+    "lastSeenAt": "2026-12-19T13:41:23+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1030,6 +944,92 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "9219c38e8caa450eebf52f0f8130cdd87566ab6736483b112b5163a73547ef90",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-645258f892a3f1",
+    "sourceId": "gd-gdufe",
+    "institution": "广东财经大学",
+    "region": "广东",
+    "city": "广州 / 佛山",
+    "type": "普通高校",
+    "kind": "faculty",
+    "title": "广东财经大学2026年公开招聘辅导员...",
+    "url": "https://rsc.gdufe.edu.cn/2026/0605/c7208a239988/page.htm",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-30T14:22:19+08:00",
+    "lastSeenAt": "2026-12-19T13:41:26+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "广东财经大学创建于1983年5月，为博士学位授予单位，是广东省本科高校“新文科”建设指导委员会主任委员单位和广东省大学生创新创业教育示范校。学校以经济学、管理学、法学为主体，文学、理学、工学、艺术学、教育学等多学科协同发展，大力发展新文科、交叉学科。共有24个教学科研单位、62个本科招生专业，其中包括18个国家一流本科专业建设点、16个省级一流本科专业建设点；有2个博士学位授权一级学科点。学校有广州和佛山两个校区，总占地面积2275亩，广州校区毗邻广州国际会展中心，佛山校区位于佛山市三水区云东海旅游经济区。因学校事",
+      "（一）报名时间",
+      "本次招聘实行网络报名，不设现场报名。请在报名时间内登录网上报名系统（https://rsc.gdufe.edu.cn/zpwz），按系统提示完成报名，每人限报一个岗位，否则报名无效。",
+      "3.中共党员（中共预备党员）证明材料：由现党组织关系所在的党委或党总支（党支部）出具并盖章，开具时间离报名截止日不超过6个月；",
+      "应聘人员请于2026年6月18日9:00至2026年6月19日17:00登录https://rsc.gdufe.edu.cn/zpwz确认是否参加笔试。未按规定时间进行确认的应聘人员报名不成功。",
+      "报名成功的应聘人员请登录报名系统，自行下载打印准考证。准考证打印时间将在广东财经大学人力资源部网站另行公告。准考证是参加本次公开招聘的重要证件，请应聘人员妥善保管。",
+      "1.应聘人员不得报考所学专业代码与招考岗位专业代码不一致的岗位。所学专业未列入专业目录（没有专业代码）的，可选择招聘专业中相近专业报考，所学专业必修课程须与报考岗位要求的专业主要课程基本一致，并在报名时提供毕业证书、所学专业课程成绩单（须毕业院校教务处盖章）、院校出具的课程对比情况说明（须毕业院校教务处或研究生处盖章）及毕业院校设置专业的依据等材料。对含有两个以上培养方向的专业，如招考岗位已明确具体培养方向的，应聘人员须符合具体培养方向方可报考。如专业目录中的“企业管理”（含财务管理、市场营销、人力资源管理）(A1",
+      "（一）应聘人员工作经历计算至报名截止日。"
+    ],
+    "attachments": [
+      {
+        "label": "附件1：广东财经大学2026年公开招聘事业编制辅导员岗位表.pdf",
+        "url": "https://rsc.gdufe.edu.cn/_upload/article/files/af/a4/16e527e94fcc8548818555e5d668/899ac3a5-0069-450d-b367-40d0735381b2.pdf"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "e9335e37b0a6fb9503e6475ff66298f96e14c0e8c02e91dfa095767c0065fe8c",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-9f624b80133da4",
+    "sourceId": "gd-scnu",
+    "institution": "华南师范大学",
+    "region": "广东",
+    "city": "广州",
+    "type": "普通高校",
+    "kind": "faculty",
+    "title": "华南师范大学2026年公开招聘工作人员公告",
+    "url": "https://rsc.scnu.edu.cn/a/20260408/1015.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-30T14:22:22+08:00",
+    "lastSeenAt": "2026-12-19T13:41:31+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "1.应聘人员在招聘公告规定的时间内登录广东省人力资源和社会保障厅网站（https://hrss.gd.gov.cn/）或单位网站（http://rsc.scnu.edu.cn）详细了解招聘岗位及有关条件，每人限报一个岗位，否则报名无效。",
+      "4.国内普通高校2026年应届毕业生须在2026年7月31日前取得相应的毕业证书、学位证书；2026年应届港澳学习、留学回国人员须于报名截止日前取得相应的学位证书和教育部中国留学服务中心境外学历、学位认证书；其他人员须在报名截止日前取得相应的毕业证书、学位证书，其中有境外留学经历的还须取得相应的教育部学历学位认证书。",
+      "招聘岗位考试方式为笔试+面试的应聘人员在笔试前应确认是否参加笔试。报名确认的时间等相关事宜通过本单位门户网站另行发布，未按要求进行确认的应聘人员报名不成功。",
+      "报名成功的应聘人员请登录报名系统，自行下载打印准考证。准考证打印时间通过本单位门户网站另行发布。",
+      "笔试主要测评基本能力和岗位所需的专业素质。笔试时间通过本单位门户网站另行发布。本次笔试计划在广州市和北京市设立考点，具体实施视报名情况而定。笔试包括综合能力测试和申论两个科目，每个科目满分均为100分，笔试成绩按照综合能力测试、申论成绩各占50%的比例合成。",
+      "（二）应聘人员年龄及工作经历计算至报名截止日。"
+    ],
+    "attachments": [
+      {
+        "label": "华南师范大学2026年公开招聘工作人员岗位表.xls",
+        "url": "https://statics.scnu.edu.cn/pics/rsc/2026/0408/1775615392306060.xls"
+      }
+    ],
+    "verificationIssues": [
+      "岗位附件未解析：robots.txt disallows this URL"
+    ],
+    "contentHash": "7e7861f90b45f43ad803a2408afe65517282ceab3b18fadbbb7cb52c2a81740a",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -1052,7 +1052,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:43+08:00",
-    "lastSeenAt": "2026-12-18T13:51:19+08:00",
+    "lastSeenAt": "2026-12-19T13:41:34+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1084,7 +1084,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:58+08:00",
-    "lastSeenAt": "2026-12-18T13:51:26+08:00",
+    "lastSeenAt": "2026-12-19T13:41:39+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1117,7 +1117,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-07T14:31:45+08:00",
-    "lastSeenAt": "2026-12-18T13:51:33+08:00",
+    "lastSeenAt": "2026-12-19T13:41:42+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1149,7 +1149,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-23T16:07:59+08:00",
-    "lastSeenAt": "2026-12-18T13:51:38+08:00",
+    "lastSeenAt": "2026-12-19T13:41:47+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1188,7 +1188,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:19+08:00",
-    "lastSeenAt": "2026-12-18T13:51:45+08:00",
+    "lastSeenAt": "2026-12-19T13:41:55+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1227,7 +1227,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-18T13:51:48+08:00",
+    "lastSeenAt": "2026-12-19T13:41:58+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1266,7 +1266,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:42+08:00",
-    "lastSeenAt": "2026-12-18T13:51:51+08:00",
+    "lastSeenAt": "2026-12-19T13:42:02+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1305,7 +1305,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-18T13:51:47+08:00",
+    "lastSeenAt": "2026-12-19T13:41:58+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1339,7 +1339,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:41+08:00",
-    "lastSeenAt": "2026-12-18T13:51:51+08:00",
+    "lastSeenAt": "2026-12-19T13:42:01+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
