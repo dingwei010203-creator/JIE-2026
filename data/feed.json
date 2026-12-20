@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T13:43:24+08:00",
+  "generatedAt": "2026-12-20T09:44:27+08:00",
   "lastScanStartedAt": "2026-12-19T13:40:23+08:00",
   "lastScanCompletedAt": "2026-12-19T13:43:21+08:00",
-  "lastVerifiedAt": "2026-12-19T09:47:55+08:00",
+  "lastVerifiedAt": "2026-12-20T09:43:44+08:00",
   "scanMode": "offline-rebuild",
   "scanSummary": {
     "configured": 79,
@@ -9274,6 +9274,324 @@
         }
       ],
       "summary": "补录待核线索：应用经济学、金融科技与财务等方向，转载博士、40岁及应用经济学等专业；须核具体方向限制和引才成果标准。官方具体岗位表、认证、空额及截止未确认，不以12月18日平台刷新认定新批次。"
+    },
+    {
+      "headcount": 1,
+      "rolling": false,
+      "verifiedAt": "2026-12-20T09:43:44+08:00",
+      "firstSeenAt": "2026-12-20T09:43:44+08:00",
+      "remainingVacancies": "当前剩余名额及是否仍接收申请待确认",
+      "id": "tsinghua-sppm-xuelan-ai-postdoc-20261123",
+      "institution": "清华大学公共管理学院",
+      "region": "北京",
+      "city": "北京",
+      "type": "普通高校",
+      "kind": "postdoc",
+      "title": "薛澜团队博士后 · 人工智能治理、产业与劳动力转型",
+      "positionCode": "公共管理流动站／薛澜（岗位详情209193654D0240219A81BD4938699EE3）",
+      "url": "https://jobs.tsinghua.edu.cn/project/qhdx/pages/recruit_new/#/post/detail/209193654D0240219A81BD4938699EE3",
+      "publishedAt": "2026-11-23",
+      "deadline": "2026-12-20",
+      "verifiedLevel": "position",
+      "sourceAuthority": "official",
+      "affiliation": "清华大学所属学院及公共管理博士后流动站，按普通高校归类",
+      "majors": [
+        "经济学（产业经济、劳动经济等）",
+        "哲学（技术哲学、科技伦理等）",
+        "教育学",
+        "管理学",
+        "公共管理学"
+      ],
+      "requirements": {
+        "education": "博士学位；任职正文接受经济学（产业经济、劳动经济等）及其他列明学科。页面概览所需专业写行政管理，须一并核对，不将标题替代任职正文",
+        "freshGraduate": "正文写预期于2027年6月之前取得博士学位，获得博士学位年限一般不超过3年；并非只招2027届，具体进站日期待审核",
+        "ageText": "35周岁以下；具体年龄计算时点未列，待确认",
+        "overseas": "未单列港澳及境外学历认证材料、认证完成时限，待确认",
+        "partyText": "该岗位正文未单列党员身份条件",
+        "research": "对人工智能伦理治理、产业生态、人机协同与劳动力转型、赋能教育或价值对齐等方向有专门研究；高水平期刊发表者优先，提供不超过2篇代表作，公开论文或工作论文均可",
+        "employment": "须专职全时从事博士后研究，独立科研能力较强；单列博士后，不计正式教研岗",
+        "application": "官方岗位页明确2026年12月20日截止，未列具体时分及独立报名开始日；2027年6月获学位节点不是报名截止"
+      },
+      "evidence": [
+        {
+          "note": "12月20日实读清华官方动态岗位完整正文：公共管理学院、薛澜、原计划1人；概览行政管理而任职正文明确经济学（产业经济、劳动经济等），并核对年龄、研究方向、工作论文和获学位节点。",
+          "url": "https://jobs.tsinghua.edu.cn/project/qhdx/pages/recruit_new/#/post/detail/209193654D0240219A81BD4938699EE3"
+        },
+        {
+          "note": "官方页发布日期2026年11月23日、报名截止12月20日；补查未确认延期或招满。保留原计划与当前空额的区别，不以转载11月25日作为原始发布日。",
+          "url": "https://jobs.tsinghua.edu.cn/project/qhdx/pages/recruit_new/#/post/detail/209193654D0240219A81BD4938699EE3"
+        }
+      ],
+      "summary": "12月20日截止的博士后原计划1名，接受产业经济、劳动经济等博士；须人工智能治理相关专门研究、35岁以下，获博士一般不超过3年。境外认证与空额待确认。"
+    },
+    {
+      "headcount": 2,
+      "rolling": false,
+      "verifiedAt": "2026-12-20T09:43:44+08:00",
+      "firstSeenAt": "2026-12-20T09:43:44+08:00",
+      "remainingVacancies": "原计划2人为公告三个方向共享，不是各方向2人；当前空额、接收进展未确认",
+      "id": "tsinghua-pbc-zhouzhen-postdoc-20261216",
+      "institution": "清华大学五道口金融学院",
+      "region": "北京",
+      "city": "北京",
+      "type": "普通高校",
+      "kind": "postdoc",
+      "title": "周臻团队博士后 · 金融风险防范与化解研究中心",
+      "positionCode": "应用经济学流动站／周臻／2026年12月16日公告",
+      "url": "https://www.pbcsf.tsinghua.edu.cn/info/1413/10819.htm",
+      "alternateUrls": [
+        "https://m.gaoxiaojob.com/job/detail/2437898.html"
+      ],
+      "publishedAt": "2026-12-16",
+      "deadline": null,
+      "verifiedLevel": "position",
+      "sourceAuthority": "official",
+      "affiliation": "清华大学五道口金融学院下设研究中心，非政府直属科研院所",
+      "majors": [
+        "经济学",
+        "金融学",
+        "管理科学与工程",
+        "数学",
+        "统计学",
+        "数据科学",
+        "计算机科学与技术",
+        "人工智能等相关专业"
+      ],
+      "requirements": {
+        "education": "具有境内外高校博士学位，获得博士学位一般不超过3年",
+        "freshGraduate": "未单列毕业届别或未获博士者的获证宽限；具体可申请与进站时间待确认",
+        "ageText": "页面概览35周岁以下，正文为一般35周岁以下；计算日期及例外待确认",
+        "overseas": "接受境内外博士，港澳及境外学历认证材料、完成时限未列，待确认",
+        "partyText": "正文未单列党员条件",
+        "research": "银行/金融监管/金融稳定，博弈论与信息经济学金融应用，人工智能与机器学习金融风险管理三个方向；须独立学术或政策研究能力及较强中英文写作；相关积累、高水平成果、项目或政策成果优先",
+        "employment": "全职在站，一般2年；博士后单列，不计正式岗位",
+        "application": "提交简历、代表成果、推荐信等，初选后面试。完整公告未列报名开始、截止或招满即止条款，deadline=null、rolling=false"
+      },
+      "evidence": [
+        {
+          "note": "12月20日实读12月16日15:11官方完整公告，经济学等具体专业、周臻、原计划2名、三个研究方向、境内外博士及年龄和学位年限均有正文依据。",
+          "url": "https://www.pbcsf.tsinghua.edu.cn/info/1413/10819.htm"
+        },
+        {
+          "note": "实读学院博士后招聘列表，最新条目链接12月16日公告；另有同名旧公告，按本次公告记录，不把12月18日平台刷新认作官方发布日期。完整正文无截止或滚动条款，补查未确认延期/招满。",
+          "url": "https://www.pbcsf.tsinghua.edu.cn/szdw/jszp/bsh.htm"
+        }
+      ],
+      "summary": "12月16日官方博士后公告，周臻、原计划跨三个方向共2人；经济学等博士、一般35岁以下及获博士3年内。截止与空额不明，不按滚动在招统计。"
+    },
+    {
+      "headcount": null,
+      "rolling": false,
+      "verifiedAt": "2026-12-20T09:43:44+08:00",
+      "firstSeenAt": "2026-12-20T09:43:44+08:00",
+      "remainingVacancies": "转载原计划1—2人且原文未核，headcount=null；当前空额待确认",
+      "id": "zju-liangqiao-postdoc-202612-lead",
+      "institution": "浙江大学公共管理学院",
+      "region": "浙江",
+      "city": "杭州",
+      "type": "普通高校",
+      "kind": "postdoc",
+      "title": "梁巧团队博士后 · 农业产业与经营主体（官方原文待核）",
+      "positionCode": "梁巧团队／农业产业发展、农业经营主体与制度安排",
+      "url": "https://m.gaoxiaojob.com/announcement/detail/454332.html",
+      "alternateUrls": [
+        "https://mp.weixin.qq.com/s/ICm-X5mqAXm5AeVkIqAQbQ"
+      ],
+      "publishedAt": null,
+      "deadline": null,
+      "verifiedLevel": "lead",
+      "sourceAuthority": "repost",
+      "affiliation": "浙江大学所属学院及中国农村发展研究院研究基地，按普通高校归类，非政府科研院所",
+      "majors": [
+        "农业经济",
+        "经济学",
+        "管理学等相关专业（转载）"
+      ],
+      "requirements": {
+        "education": "转载称已获或即将获相关专业博士学位；本批微信原文未能读取，正式进站资格待核",
+        "freshGraduate": "转载允许即将获得博士，未列具体毕业届别及最晚获证时间，待核",
+        "ageText": "转载为35周岁以下，正式计算时点及例外待核",
+        "overseas": "转载称有海外学习经历者优先；港澳及境外学历认证材料、认证时限未列，待确认",
+        "partyText": "转载正文未单列党员条件，正式条件待核",
+        "research": "转载研究方向为农业产业发展、农业经营主体与制度安排；须相关学术期刊发表成果、定量研究方法及较强英语读写能力",
+        "employment": "转载为脱产全职博士后、在站2—4年；单列博士后",
+        "application": "转载要求简历、博士论文摘要、代表性论文；正文未列真实截止或滚动条款，不采用粉笔页面12月24日展示区间作为报名截止"
+      },
+      "evidence": [
+        {
+          "note": "12月20日实读高才网12月19日转载全文，包含农业经济/经济学、博士、35岁以下、成果与定量方法及2—4年全职要求。官方微信来源无法通过本次公开读取工具打开，保持lead，不伪作岗位核验成功。",
+          "url": "https://m.gaoxiaojob.com/announcement/detail/454332.html"
+        },
+        {
+          "note": "转载所指本批来源链接未能实读，无法确认发文账号、原始日期及后续更正；不以平台刷新日期填publishedAt，不从无截止推定滚动。",
+          "url": "https://mp.weixin.qq.com/s/ICm-X5mqAXm5AeVkIqAQbQ"
+        }
+      ],
+      "summary": "经济学相关博士后待核线索：农业产业与经营主体，转载要求35岁以下、已获或即将获博士、相关成果和定量方法。官方本批微信原文未读，人数/截止/空额未确认。"
+    },
+    {
+      "headcount": null,
+      "rolling": false,
+      "verifiedAt": "2026-12-20T09:43:44+08:00",
+      "firstSeenAt": "2026-12-20T09:43:44+08:00",
+      "remainingVacancies": "转载计划1名未核官方本批原文，headcount=null；当前空额待确认",
+      "id": "sysu-ndi-research-assistant-20261218-lead",
+      "institution": "中山大学国家发展研究院",
+      "region": "广东",
+      "city": "广州",
+      "type": "普通高校",
+      "kind": "faculty",
+      "title": "科研助理 · 硕士及以上、第三方劳务派遣（原文待核）",
+      "positionCode": "12月18日转载／科研助理",
+      "url": "https://m.gaoxiaojob.com/announcement/detail/454194.html",
+      "alternateUrls": [
+        "https://mp.weixin.qq.com/s/eR_YP9wZm3zSVBRODWkbog"
+      ],
+      "publishedAt": null,
+      "startDate": "2026-12-18",
+      "deadline": "2027-01-07",
+      "verifiedLevel": "lead",
+      "sourceAuthority": "repost",
+      "affiliation": "中山大学所属研究院，非政府直属科研院所；科研支持岗为第三方劳务派遣，并非博士专岗",
+      "majors": [
+        "经济学",
+        "管理学等相关专业（转载）"
+      ],
+      "requirements": {
+        "education": "转载为全日制大学硕士及以上学历，经济学、管理学等相关专业；不是博士专门招聘，正式资格待核",
+        "freshGraduate": "未明确应届届别和未获证可否申请，不推定2026届符合",
+        "ageText": "转载正文未列年龄上限，不能据此视作不限年龄",
+        "partyText": "转载未单列党员条件；官方具体要求待核",
+        "overseas": "未列港澳及境外学历认证、专业比对与材料时限，待确认",
+        "research": "专职协助教师学术研究：文献、数据、实地调研、研究及政策咨询报告；须学术写作、研究方法和数据工具（Stata/SPSS/Python/R等）、英文阅读翻译能力，数据处理经验优先",
+        "employment": "转载明确第三方劳务派遣，工作地点中山大学南校园；不视作事业编、博士专任教师或独立科研编制岗",
+        "application": "转载正文明确2026年12月18日至2027年1月7日邮件报名，提交简历、身份证、学历学位证等；原文待核，不把认证或获证时限推作报名截止"
+      },
+      "evidence": [
+        {
+          "note": "12月20日实读12月18日平台转载全文，核对经济学/管理学硕士及以上、科研支持职责、劳务派遣及正文报名12月18日至1月7日；官方微信原文未能读取，保持lead。",
+          "url": "https://m.gaoxiaojob.com/announcement/detail/454194.html"
+        },
+        {
+          "note": "转载所指微信本批来源无法读取，原始发布日、具体资格与空额待核。学院人才招聘列表另有9月10日旧批2名科研助理，不与12月转载1名混为一批或用旧文替代新核验。",
+          "url": "https://mp.weixin.qq.com/s/eR_YP9wZm3zSVBRODWkbog"
+        },
+        {
+          "note": "实读学院人才招聘列表，目前对应国发院助理入口标9月10日，未在该列表定位12月本批；不把列表访问成功当本批岗位核验。",
+          "url": "https://lingnan.sysu.edu.cn/Recruitment"
+        }
+      ],
+      "summary": "补充科研支持待核线索：经济学/管理学硕士及以上，第三方劳务派遣、非博士专岗。转载正文报名12月18日至1月7日；官方本批原文、资格与空额未核。"
+    },
+    {
+      "headcount": null,
+      "rolling": false,
+      "verifiedAt": "2026-12-20T09:43:44+08:00",
+      "firstSeenAt": "2026-12-20T09:43:44+08:00",
+      "remainingVacancies": "转载原计划1名，官方本批未读，headcount=null；当前空额待确认",
+      "id": "pku-saas-zhujiong-postdoc-202612-lead",
+      "institution": "北京大学现代农学院",
+      "region": "北京",
+      "city": "北京",
+      "type": "普通高校",
+      "kind": "postdoc",
+      "title": "朱炯团队全职博士后 · 农业、发展与区域经济（原文待核）",
+      "positionCode": "朱炯团队／12月21日截止批次",
+      "url": "https://m.gaoxiaojob.com/announcement/detail/453095.html",
+      "alternateUrls": [
+        "https://mp.weixin.qq.com/s/rEqDee7Lolz0iVe1iSpYDg"
+      ],
+      "publishedAt": null,
+      "deadline": "2026-12-21",
+      "verifiedLevel": "lead",
+      "sourceAuthority": "repost",
+      "affiliation": "北京大学所属教学科研学院及中国农业政策研究中心，按普通高校归类",
+      "majors": [
+        "农林经济",
+        "应用经济",
+        "理论经济",
+        "管理学类等相关专业（转载）"
+      ],
+      "requirements": {
+        "education": "转载为获博士3年内或即将获博士；未获博士但符合答辩要求者可申报，取得博士后方可正式进站，原文待核",
+        "freshGraduate": "未限定2026或2027届；未来职业规划从事教学科研工作",
+        "ageText": "转载为35周岁以下，不含35岁；正式计算时点待核",
+        "overseas": "港澳及境外学历认证要求、完成时限未列，待确认",
+        "partyText": "转载未单列党员条件，正式要求待核",
+        "research": "农业与资源经济、发展经济、区域经济、消费者理论、经济史等研究；代表成果可为未发表工作论文，须两封专家推荐信",
+        "employment": "全职博士后；博雅及学院博士后奖学金另行申请，不承诺获资助，不计正式岗位",
+        "application": "转载正文明确12月21日申请截止；发送简历、代表成果，两封推荐信直接发送；微信原文未读，报名开始日、具体截止时分待核"
+      },
+      "evidence": [
+        {
+          "note": "12月20日实读12月15日转载具体公告全文，核对12月21日申请截止、经济学专业范围、博士3年内或即将获得、35岁以下和工作论文材料要求；本批官方微信来源未能打开，保持lead。",
+          "url": "https://m.gaoxiaojob.com/announcement/detail/453095.html"
+        },
+        {
+          "note": "本批转载真正来源为此微信链接，读取失败。转载另链北大2026年博雅博士后资助总公告，那不是朱炯本批招聘原文，不能据资助公告升级岗位核验。",
+          "url": "https://mp.weixin.qq.com/s/rEqDee7Lolz0iVe1iSpYDg"
+        }
+      ],
+      "summary": "12月21日临近截止的经济学相关博士后线索；转载要求35岁以下、获博士3年内或即将获博士，工作论文可作代表成果。官方本批原文、名额及认证时限待核。"
+    },
+    {
+      "headcount": 1,
+      "rolling": false,
+      "verifiedAt": "2026-12-20T09:43:44+08:00",
+      "firstSeenAt": "2026-12-20T09:43:44+08:00",
+      "remainingVacancies": "本行跨列明专业共享原计划1名，不是当前空额；11月有计划调整及面试通知线索，尚未实读官方后续完整公告，保留reviewNeeded，不推断招满或剩余人数",
+      "id": "gcac-batch2-accounting-row2-20261028",
+      "institution": "广州民航职业技术学院",
+      "region": "广东",
+      "city": "广州",
+      "type": "职业院校",
+      "kind": "faculty",
+      "title": "第二批 · 大数据与会计专业教师（已截止，后续进展待核）",
+      "positionCode": "附件1序号2／民航经营管理学院",
+      "url": "https://hr.gcac.edu.cn/recruit_site/campus_notice/view.do?campusNoticeId=d38b3f2a-0a14-4430-9778-6beeff4f16f6",
+      "alternateUrls": [
+        "https://m.gaoxiaojob.com/announcement/detail/441551.html"
+      ],
+      "publishedAt": "2026-10-28",
+      "startDate": "2026-10-28",
+      "deadline": "2026-12-18",
+      "closed": true,
+      "reviewNeeded": true,
+      "verifiedLevel": "position",
+      "sourceAuthority": "official",
+      "affiliation": "中国民用航空局直属职业院校；本批公告为非事业编，签劳动合同、待遇参照同类同级事业编，不承诺入编",
+      "majors": [
+        "财政学（含税收学）（A020203）",
+        "金融学（含保险学）（A020204）",
+        "计算机科学与技术（A0812）",
+        "管理科学与工程（A1201）",
+        "工商管理（A1202）"
+      ],
+      "requirements": {
+        "education": "研究生学历、博士学位；须匹配具体专业代码，不能将财政学/金融学外推为所有应用经济学",
+        "freshGraduate": "面向2026应届毕业生和社会上具有国家承认学历人员；须2026年12月31日前取得研究生毕业证和博士学位证，该日期不是报名截止",
+        "ageText": "不超过38周岁，原文1987年10月1日以后出生；具教学、研究、工程、经济、会计、实验系列中级职称可放宽40岁",
+        "partyText": "要求中国国籍、拥护党的领导和社会主义制度；岗位表该行及通用正文未单列必须党员",
+        "overseas": "有留学经历者须提供各阶段国家教育部学历认证；境外专业相近但不在目录需中外文成绩单及国内课程比较，由单位审查。港澳适用细节和认证完成时点未单列",
+        "research": "无统一论文篇数门槛，报名需提交代表性成果；同等条件持会计师或注册会计师证优先，职称不限",
+        "employment": "专业技术中级岗位，签劳动合同，非事业编；不把参照事业编待遇写作有编",
+        "application": "10月28日发布起至12月18日邮件报名，按月分批考试不等于无截止滚动；报名已结束，补查未确认延期"
+      },
+      "evidence": [
+        {
+          "note": "12月20日经常规公开HTTP实读官网完整公告，原始10月28日、报名12月18日截止及12月31日获证要求分别核对。页面有效期显示2027年12月23日，仅为展示元数据，不是报名截止或延期。",
+          "url": "https://hr.gcac.edu.cn/recruit_site/campus_notice/view.do?campusNoticeId=d38b3f2a-0a14-4430-9778-6beeff4f16f6"
+        },
+        {
+          "note": "下载并解析官方附件1 XLSX全部9行，序号2为大数据与会计教师、研究生/博士、原计划1人，明确财政学A020203、金融学A020204等五类专业及会计师优先。全校29人不计经济学人数。",
+          "url": "https://hr.gcac.edu.cn/recruit/info/__common/upload/document.do?documentDown=&guid=ab4e9f2b-2f55-4412-bd5a-e1f9af318d30"
+        },
+        {
+          "note": "补查实读11月23日计划调整和面试通知的转载，列三项其他专业调减，不能据此认定本行空额或录用。官网动态列表未返回可核的后续完整内容，保留reviewNeeded；本条按已核实报名截止标closed。",
+          "url": "https://gd.huatu.com/jsks/2026/1125/10741702.html"
+        }
+      ],
+      "summary": "补录已截止具体岗：财政学/金融学等共享原计划1名，10月28日至12月18日报名、12月31日前获证；非事业编劳动合同，38岁及条件放宽40岁。后续进展待复核，不表示招满。"
     },
     {
       "id": "auto-1dc3b0c952a3ac",
