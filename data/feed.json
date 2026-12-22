@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:15:00+08:00",
+  "generatedAt": "2026-12-22T09:56:26+08:00",
   "lastScanStartedAt": "2026-12-21T14:09:52+08:00",
   "lastScanCompletedAt": "2026-12-21T14:14:59+08:00",
-  "lastVerifiedAt": "2026-12-21T09:24:01+08:00",
+  "lastVerifiedAt": "2026-12-22T09:55:38+08:00",
   "scanMode": "offline-rebuild",
   "scanSummary": {
     "configured": 79,
@@ -9503,7 +9503,7 @@
     {
       "headcount": null,
       "rolling": false,
-      "verifiedAt": "2026-12-20T09:43:44+08:00",
+      "verifiedAt": "2026-12-22T09:55:38+08:00",
       "firstSeenAt": "2026-12-20T09:43:44+08:00",
       "remainingVacancies": "转载原计划1名，官方本批未读，headcount=null；当前空额待确认",
       "id": "pku-saas-zhujiong-postdoc-202612-lead",
@@ -9547,9 +9547,15 @@
         {
           "note": "本批转载真正来源为此微信链接，读取失败。转载另链北大2026年博雅博士后资助总公告，那不是朱炯本批招聘原文，不能据资助公告升级岗位核验。",
           "url": "https://mp.weixin.qq.com/s/rEqDee7Lolz0iVe1iSpYDg"
+        },
+        {
+          "note": "12月22日实读转载具体公告全文，报名截止仍明确12月21日；补查未确认延期。微信原文依旧无法读取，维持lead、人数null、reviewNeeded，仅据已读报名期限标closed，不把资助总公告当本批原文。",
+          "url": "https://m.gaoxiaojob.com/announcement/detail/453095.html"
         }
       ],
-      "summary": "12月21日临近截止的经济学相关博士后线索；转载要求35岁以下、获博士3年内或即将获博士，工作论文可作代表成果。官方本批原文、名额及认证时限待核。"
+      "summary": "转载所列报名已于2026年12月21日截止；12月22日复读转载全文并补查未确认延期，标closed。官方微信原文仍未读，保持lead、人数null及资格/认证待核，不表示招满。",
+      "closed": true,
+      "reviewNeeded": true
     },
     {
       "headcount": 1,
@@ -9609,6 +9615,112 @@
         }
       ],
       "summary": "补录已截止具体岗：财政学/金融学等共享原计划1名，10月28日至12月18日报名、12月31日前获证；非事业编劳动合同，38岁及条件放宽40岁。后续进展待复核，不表示招满。"
+    },
+    {
+      "id": "hiic-senior-macro-20261221-lead",
+      "institution": "深圳国家高技术产业创新中心（深圳发展改革研究院）",
+      "region": "广东",
+      "city": "深圳",
+      "type": "政府科研院所",
+      "kind": "faculty",
+      "title": "资深宏观经济研究员 · 12月21日批次（官方岗位附件待核）",
+      "positionCode": "12月21日公开招聘岗位表序号1（转载附件）",
+      "url": "https://fgw.sz.gov.cn/zwgk/qt/tzgg/content/post_13117697.html",
+      "alternateUrls": [
+        "https://sz.bendibao.com/job/20261221/1016981.shtm"
+      ],
+      "publishedAt": "2026-12-21",
+      "startDate": null,
+      "deadline": null,
+      "rolling": false,
+      "headcount": null,
+      "verifiedLevel": "lead",
+      "verifiedAt": "2026-12-22T09:55:38+08:00",
+      "firstSeenAt": "2026-12-22T09:55:38+08:00",
+      "sourceAuthority": "official",
+      "reviewNeeded": true,
+      "affiliation": "国家发展改革委与深圳市政府共同举办、市发展改革委主管，实行企业化管理的事业单位、政府综合智库；分类依据主管部门正式公告，非高校下属研究院",
+      "majors": [
+        "经济学或相关专业（转载附件）"
+      ],
+      "requirements": {
+        "education": "转载附件要求经济学或相关专业博士优先，特别优秀可放宽硕士；正式岗位附件尚未读到，非应届博士专岗",
+        "freshGraduate": "未列应届届别，转载要求10年以上相关工作经验，不能凭毕业年度推定符合",
+        "experience": "转载附件明确10年以上宏观经济研究或政策研究经验；知名智库、头部金融机构研究部门、政府经济部门或知名高校经历优先",
+        "ageText": "已读公告及转载该行未列明确年龄上限；正式条件待核，不推定不限年龄",
+        "partyText": "转载附件该行政治面貌不限；官方岗位行未读，正式适用口径待核",
+        "overseas": "港澳及境外学历认证要求、专业对应和提交时限未列，待确认",
+        "research": "牵头宏观经济研究体系、团队及年度计划，主持研究报告/内参/白皮书与紧急专题；要求宏观理论、文字及团队管理能力，负责人经历、有影响力成果、大数据/AI应用经验优先",
+        "employment": "企业化管理事业单位的政策研究岗；公告未承诺事业编，合同类型和待遇待确认",
+        "application": "官网要求邮件投简历，初筛后通知面试；未明确报名开始、截止或招满即止，不采纳本地宝“应该是招满即止”的推测，deadline=null、rolling=false"
+      },
+      "remainingVacancies": "转载该行原计划1人，但官方附件403未核，headcount=null；全公告5岗不算经济学5人，当前空额待确认",
+      "evidence": [
+        {
+          "note": "12月22日实读深圳市发改委12月21日正式公告全文，确认单位举办/主管关系及宏观政策研究招聘、邮件申请方式；正文未列固定截止或招满条款。",
+          "url": "https://fgw.sz.gov.cn/zwgk/qt/tzgg/content/post_13117697.html"
+        },
+        {
+          "note": "官方公开岗位表普通下载返回403，未实读，不能升为position或确认人数。",
+          "url": "https://fgw.sz.gov.cn/attachment/1/1780/1780694/13117697.xls"
+        },
+        {
+          "note": "下载解析本地宝转载XLS全部5行，序号1资深宏观经济研究员为经济学博士优先、硕士可条件放宽、10年以上宏观/政策研究经验；其余4行为数智技术类。原始附件未核，所有具体资格以待核线索表述，与11月秋季招聘会预告保留为不同公告。",
+          "url": "https://imgbdb3.bendibao.com/szbdb/202612/21/20261221193007_59824.xls"
+        }
+      ],
+      "summary": "新批待核线索：资深宏观经济研究员，转载要求10年以上研究经验、经济学博士优先。正式公告已读、官方岗位表403；截止和空额不明，不按滚动在招统计，不与11月招聘会预告合并。"
+    },
+    {
+      "id": "gdufs-young-associate-postdoc-2027-announcement",
+      "institution": "广东外语外贸大学",
+      "region": "广东",
+      "city": "广州（具体单位校区待核）",
+      "type": "普通高校",
+      "kind": "postdoc",
+      "title": "2027青年副研究员（博士后）· 应用经济学、金融与全球经济治理（单位附件待核）",
+      "url": "https://rsc.gdufs.edu.cn/info/1083/13929.htm",
+      "alternateUrls": [
+        "https://rsc.gdufs.edu.cn/info/1017/13949.htm"
+      ],
+      "publishedAt": "2026-12-16",
+      "startDate": null,
+      "deadline": null,
+      "rolling": true,
+      "headcount": null,
+      "verifiedLevel": "announcement",
+      "verifiedAt": "2026-12-22T09:55:38+08:00",
+      "firstSeenAt": "2026-12-22T09:55:38+08:00",
+      "sourceAuthority": "official",
+      "reviewNeeded": true,
+      "affiliation": "高校博士后科研流动站聘用，青年副研究员是博士后岗位名称，不作为政府科研院所或正式教职",
+      "majors": [
+        "应用经济学",
+        "金融学",
+        "全球经济治理等（具体招收单位及导师待核）"
+      ],
+      "requirements": {
+        "education": "B类须在海内外著名高校或研究机构获得博士学位，著名认定待单位审核；不能据此推定特定毕业院校符合",
+        "freshGraduate": "正文未限定2027届，标题年份不等于毕业年份；未获学位申请和最晚获证节点待核",
+        "ageText": "原则上不超过35周岁，获博士学位不超过3年；具体计算时点待确认",
+        "partyText": "正文要求政治素质、道德修养及身心健康，未单列必须党员；单位具体条件待核",
+        "overseas": "A类学校排名通道明确相应学位证书应获教育部认证；B类港澳及境外认证材料和最晚时限未具体列明，待确认",
+        "research": "B类要求良好学术基础、潜力与团队精神。A类在B类基础上满足两类条件之一：（1）独立/一作一类论文1篇，或二类2篇，或三类2篇且至少1篇国内中文（该三类通道仅限非英语类外语学科）；（2）本硕博均为国内985或世界前100高校，或博士为世界前100高校，同时经专家评议。排名按获博士年份QS/THE/U.S.News/ARWU认定。论文分类及个人是否符合待审核。",
+        "employment": "须全职在校、进入博士后流动站；出站合格可由单位协商推荐普通教研选聘，需另行程序，不承诺转教职或事业编",
+        "application": "官网明确常年接受进站申请，按A/B类表格发送至招收单位、单位审核及学校审核；无固定截止，不采用平台12月23日元数据"
+      },
+      "remainingVacancies": "无已核实经济学具体岗位人数；附件1招收单位清单未能读到，headcount=null、空额待确认",
+      "evidence": [
+        {
+          "note": "12月22日实读12月16日官方完整简章，明确应用经济学/金融学/全球经济治理、A/B类条件、全职入站及常年申请；未列12月23日截止，不以2027标题推定仅2027届。",
+          "url": "https://rsc.gdufs.edu.cn/info/1083/13929.htm"
+        },
+        {
+          "note": "官方附件1招收单位与联系方式下载页要求验证码，未绕过且未读到具体单位表；普通读取另返回503。保留综合公告级、人数null及reviewNeeded，不将学校流动站/总方向当具体学院岗位核验。",
+          "url": "https://rsc.gdufs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1715419121&wbfileid=A7A5728B2FBDC323B8C99EF1EF6CAAEB"
+        }
+      ],
+      "summary": "2027青年副研究员实际为博士后，官网明确常年申请；原则35岁以内、获博士3年内、海内外著名高校/机构博士，A类另有论文或学历排名通道。具体经济学招收单位附件未读，保留综合公告、空额待核，单列博士后。"
     },
     {
       "id": "auto-1dc3b0c952a3ac",
@@ -10534,70 +10646,6 @@
       ],
       "verificationIssues": [],
       "contentHash": "e9335e37b0a6fb9503e6475ff66298f96e14c0e8c02e91dfa095767c0065fe8c",
-      "sourceAuthority": "official",
-      "remainingVacancies": "未核实",
-      "alternateUrls": []
-    },
-    {
-      "id": "auto-2767edd4710014",
-      "sourceId": "gd-gdufs",
-      "institution": "广东外语外贸大学",
-      "region": "广东",
-      "city": "广州",
-      "type": "普通高校",
-      "kind": "faculty",
-      "title": "广东外语外贸大学2027年招聘青年副研究员（...",
-      "url": "https://rsc.gdufs.edu.cn/info/1083/13929.htm",
-      "publishedAt": null,
-      "deadline": null,
-      "rolling": false,
-      "headcount": null,
-      "majors": [],
-      "verifiedLevel": "lead",
-      "verifiedAt": null,
-      "firstSeenAt": "2026-12-16T19:55:27+08:00",
-      "lastSeenAt": "2026-12-21T14:11:01+08:00",
-      "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-      "requirements": {},
-      "evidenceHints": [
-        "聘用于青年副研究员岗位的人员进入学校博士后科研流动站工作。我校获批设有外国语言文学博士后科研流动站、应用经济学博士后科研流动站和法学博士后科研流动站。学校现有33个外语语种，是华南地区外语语种最多的学校；2020年我校外国语言文学博士后科研流动站在全国博士后综合评估工作中被人力资源和社会保障部评为“优秀”等次。学校应用经济学学科为广东省攀峰重点学科、广东省“冲补强”提升计划重点学科。法学专业被省教育厅批准为广东省优势重点学科，于2019年入选首批国家级一流本科专业建设点。",
-        "外国语言文学、应用语言学、翻译学、法学、国别与区域研究、比较文化研究、应用经济学、全球经济治理、金融学、中国文化国际传播等。（具体招收单位详见附件1）"
-      ],
-      "attachments": [],
-      "verificationIssues": [],
-      "contentHash": "772e646ee4866f946d251e90f3a0052dbaaddf0ae5205848a915802ec884616f",
-      "sourceAuthority": "official",
-      "remainingVacancies": "未核实",
-      "alternateUrls": []
-    },
-    {
-      "id": "auto-a1b3538551b4a6",
-      "sourceId": "gd-gdufs",
-      "institution": "广东外语外贸大学",
-      "region": "广东",
-      "city": "广州",
-      "type": "普通高校",
-      "kind": "postdoc",
-      "title": "广东外语外贸大学2027年招聘青年副研究员（博士后）简章",
-      "url": "https://rsc.gdufs.edu.cn/info/1017/13949.htm",
-      "publishedAt": null,
-      "deadline": null,
-      "rolling": false,
-      "headcount": null,
-      "majors": [],
-      "verifiedLevel": "lead",
-      "verifiedAt": null,
-      "firstSeenAt": "2026-12-16T19:55:31+08:00",
-      "lastSeenAt": "2026-12-21T14:11:09+08:00",
-      "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-      "requirements": {},
-      "evidenceHints": [
-        "聘用于青年副研究员岗位的人员进入学校博士后科研流动站工作。我校获批设有外国语言文学博士后科研流动站、应用经济学博士后科研流动站和法学博士后科研流动站。学校现有33个外语语种，是华南地区外语语种最多的学校；2020年我校外国语言文学博士后科研流动站在全国博士后综合评估工作中被人社部评为“优秀”等次。学校应用经济学学科为广东省攀峰重点学科、广东省“冲补强”提升计划重点学科。法学专业被省教育厅批准为广东省优势重点学科，于2019年入选首批国家级一流本科专业建设点。",
-        "外国语言文学、应用语言学、翻译学、法学、国别与区域研究、比较文化研究、应用经济学、全球经济治理、金融学、中国文化国际传播等。（具体招收单位详见附件1）"
-      ],
-      "attachments": [],
-      "verificationIssues": [],
-      "contentHash": "9219c38e8caa450eebf52f0f8130cdd87566ab6736483b112b5163a73547ef90",
       "sourceAuthority": "official",
       "remainingVacancies": "未核实",
       "alternateUrls": []
