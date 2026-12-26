@@ -577,6 +577,37 @@
     "alternateUrls": []
   },
   {
+    "id": "auto-80b44ad0fd583d",
+    "sourceId": "gd-szpu",
+    "institution": "深圳职业技术大学",
+    "region": "广东",
+    "city": "深圳",
+    "type": "职业院校",
+    "kind": "postdoc",
+    "title": "05.21 深圳职业技术大学博士后招聘公告（长期招聘）",
+    "url": "https://www.szpu.edu.cn/info/1046/22745.htm",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-29T12:14:44+08:00",
+    "lastSeenAt": "2026-12-25T14:54:07+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "经济学院"
+    ],
+    "attachments": [],
+    "verificationIssues": [],
+    "contentHash": "df7804306bbcdbb12324a5653adc10a1a84886769c6108a75961f3704bfe3f82",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
     "id": "auto-57db2f6addea78",
     "sourceId": "gd-gz-party",
     "institution": "中共广州市委党校",
@@ -594,7 +625,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:13:46+08:00",
-    "lastSeenAt": "2026-12-25T14:53:32+08:00",
+    "lastSeenAt": "2026-12-26T14:32:40+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -608,43 +639,6 @@
     ],
     "verificationIssues": [],
     "contentHash": "0916a6bdd1ff6619803a1dc4ddf79ce3b82cf8b75c37565f601bd8a1b5d5519f",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-c9a123e1860f49",
-    "sourceId": "gd-gdaas",
-    "institution": "广东省农业科学院",
-    "region": "广东",
-    "city": "广州",
-    "type": "政府科研院所",
-    "kind": "faculty",
-    "title": "广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘公告",
-    "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1346256.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-12-11T23:41:23+08:00",
-    "lastSeenAt": "2026-12-25T14:53:46+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "7.0 | 2026070040 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种工作。 | 专业技术岗位十级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 中级以上 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求二”招聘条件。 | 直接业务考核",
-      "11.0 | 2026070045 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种研究工作。 | 专业技术岗位十一级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 不限 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求一”招聘条件。 | 直接业务考核"
-    ],
-    "attachments": [
-      {
-        "label": "1.广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘岗位表.xls",
-        "url": "http://www.gdaas.cn/attachment/0/16/16196/1346256.xls"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -667,7 +661,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-07T16:51:49+08:00",
-    "lastSeenAt": "2026-12-25T14:53:42+08:00",
+    "lastSeenAt": "2026-12-26T14:32:55+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -706,7 +700,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:29+08:00",
-    "lastSeenAt": "2026-12-25T14:53:47+08:00",
+    "lastSeenAt": "2026-12-26T14:33:00+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -728,15 +722,15 @@
     "alternateUrls": []
   },
   {
-    "id": "auto-40d53af2a050b7",
-    "sourceId": "gd-gdcvi",
-    "institution": "广东建设职业技术学院",
+    "id": "auto-c9a123e1860f49",
+    "sourceId": "gd-gdaas",
+    "institution": "广东省农业科学院",
     "region": "广东",
-    "city": "清远 / 广州",
-    "type": "职业院校",
+    "city": "广州",
+    "type": "政府科研院所",
     "kind": "faculty",
-    "title": "2026-12-10 广东建设职业技术学院2026年项目制（非事业编制）实践教师助理招聘公告",
-    "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/7dfc839da8c74edeaa5c9f4286803253.htm",
+    "title": "广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘公告",
+    "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1346256.html",
     "publishedAt": null,
     "deadline": null,
     "rolling": false,
@@ -744,24 +738,22 @@
     "majors": [],
     "verifiedLevel": "lead",
     "verifiedAt": null,
-    "firstSeenAt": "2026-12-10T22:49:32+08:00",
-    "lastSeenAt": "2026-12-25T14:53:55+08:00",
+    "firstSeenAt": "2026-12-11T23:41:23+08:00",
+    "lastSeenAt": "2026-12-26T14:33:14+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
-      "4 | 城市运营学院 | ZL04 | 实践教师助理 | 3 | 本科及以上 | 学士及以上 | B0809计算机类\nB0807电子信息类\nB1201管理科学与工程类\nB0811土木类\nB050306网络与新媒体 | A0808电气工程\nA0814土木工程\nA0810信息与通信工程\nA0201理论经济学\nA0812计算机科学与技术 | 1.年龄35周岁及以下，具有中级职称年龄可放宽至40周岁,具有副高职称年龄可放宽至45周岁；\n2.需在清远校区工作。 |  |  |  |  |  |  | ",
-      "5 | 城市运营学院 | ZL05 | 实践教师助理 | 1 | 本科及以上 | 学士及以上 | B0401教育学类\nB080904信息安全\nB071102应用统计学\nB1202工商管理类\nB080906数字媒体技术 | A0202应用经济学\nA0811控制科学与工程\nA0714统计学\nA1201管理科学与工程\nA1405智能科学与技术 | 1.年龄35周岁及以下，具有中级职称年龄可放宽至40周岁,具有副高职称年龄可放宽至45周岁；\n2.需在清远校区工作。 |  |  |  |  |  |  | ",
-      "7 | 智能装备学院 | ZL07 | 实践教师助理 | 2 | 本科及以上 | 学士及以上 | B0809计算机类\nB0807电子信息类\nB0806电气类\nB0203金融学类\nB1303戏剧与影视学类 | A0812计算机科学与技术\nA0835软件工程\nA0809电子科学与技术\nA0810信息与通信工程\nA0401教育学 | 1.年龄35周岁及以下，具有中级职称年龄可放宽至40周岁,具有副高职称年龄可放宽至45周岁；\n2.熟悉办公软件、公文写作；\n3.需在清远校区工作。 |  |  |  |  |  |  | ",
-      "10 | 未来智能学院 | ZL10 | 实践教师助理 | 2 | 本科及以上 | 无 | B1305设计学类\nB0701数学类\nB0702物理学类\nB0704天文学类\nB0807电子信息类 | A0810信息与通信工程\nA0811控制科学与工程\nA0201理论经济学\nA0202应用经济学 | 1.年龄35周岁及以下，具有中级职称年龄可放宽至40周岁,具有副高职称年龄可放宽至45周岁；\n2.熟悉办公软件；\n3.需在清远校区工作。 |  |  |  |  |  |  | "
+      "7.0 | 2026070040 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种工作。 | 专业技术岗位十级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 中级以上 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求二”招聘条件。 | 直接业务考核",
+      "11.0 | 2026070045 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种研究工作。 | 专业技术岗位十一级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 不限 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求一”招聘条件。 | 直接业务考核"
     ],
     "attachments": [
       {
-        "label": "广东建设职业技术学院2026年项目制（非事业编制）实践教师助理招聘岗位表",
-        "url": "https://www.gdcvi.edu.cn/docs/2026-12/c636ed892111483fbf5b85d6b69bbf61.xlsx"
+        "label": "1.广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘岗位表.xls",
+        "url": "http://www.gdaas.cn/attachment/0/16/16196/1346256.xls"
       }
     ],
     "verificationIssues": [],
-    "contentHash": "80f24eeb14b33afd022e34e39a9198cfef6924d25ba14bc3ebdcf5a7a57e7b01",
+    "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -784,7 +776,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:56+08:00",
-    "lastSeenAt": "2026-12-25T14:54:03+08:00",
+    "lastSeenAt": "2026-12-26T14:33:26+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -815,7 +807,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:40+08:00",
-    "lastSeenAt": "2026-12-25T14:54:05+08:00",
+    "lastSeenAt": "2026-12-26T14:33:29+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -827,37 +819,6 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "b7179d8bd75542afdb8ef7efce951bb81037b621ddefdf079c0a014d3740a2ba",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-80b44ad0fd583d",
-    "sourceId": "gd-szpu",
-    "institution": "深圳职业技术大学",
-    "region": "广东",
-    "city": "深圳",
-    "type": "职业院校",
-    "kind": "postdoc",
-    "title": "05.21 深圳职业技术大学博士后招聘公告（长期招聘）",
-    "url": "https://www.szpu.edu.cn/info/1046/22745.htm",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-29T12:14:44+08:00",
-    "lastSeenAt": "2026-12-25T14:54:07+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "经济学院"
-    ],
-    "attachments": [],
-    "verificationIssues": [],
-    "contentHash": "df7804306bbcdbb12324a5653adc10a1a84886769c6108a75961f3704bfe3f82",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -880,7 +841,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:26:02+08:00",
-    "lastSeenAt": "2026-12-25T14:54:09+08:00",
+    "lastSeenAt": "2026-12-26T14:33:31+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -888,7 +849,7 @@
     ],
     "attachments": [],
     "verificationIssues": [],
-    "contentHash": "688ad6cbd5f36b3be786f9f104477a59dec3269ddcf8fa058c8df95c8968f530",
+    "contentHash": "3656bca5907a3159fe94893dffdd0d43aaa3173e754054ae6330aaaadd8b89d5",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -911,7 +872,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:21:53+08:00",
-    "lastSeenAt": "2026-12-25T14:54:12+08:00",
+    "lastSeenAt": "2026-12-26T14:33:33+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -923,6 +884,45 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "e5ae1174b0bdf6d89f34eb32bc70ea2df4a4e549e5c1e1314c76a51a4bfbefc5",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-40d53af2a050b7",
+    "sourceId": "gd-gdcvi",
+    "institution": "广东建设职业技术学院",
+    "region": "广东",
+    "city": "清远 / 广州",
+    "type": "职业院校",
+    "kind": "faculty",
+    "title": "2026-12-10 广东建设职业技术学院2026年项目制（非事业编制）实践教师助理招聘公告",
+    "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/7dfc839da8c74edeaa5c9f4286803253.htm",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-10T22:49:32+08:00",
+    "lastSeenAt": "2026-12-26T14:33:26+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "4 | 城市运营学院 | ZL04 | 实践教师助理 | 3 | 本科及以上 | 学士及以上 | B0809计算机类\nB0807电子信息类\nB1201管理科学与工程类\nB0811土木类\nB050306网络与新媒体 | A0808电气工程\nA0814土木工程\nA0810信息与通信工程\nA0201理论经济学\nA0812计算机科学与技术 | 1.年龄35周岁及以下，具有中级职称年龄可放宽至40周岁,具有副高职称年龄可放宽至45周岁；\n2.需在清远校区工作。 |  |  |  |  |  |  | ",
+      "5 | 城市运营学院 | ZL05 | 实践教师助理 | 1 | 本科及以上 | 学士及以上 | B0401教育学类\nB080904信息安全\nB071102应用统计学\nB1202工商管理类\nB080906数字媒体技术 | A0202应用经济学\nA0811控制科学与工程\nA0714统计学\nA1201管理科学与工程\nA1405智能科学与技术 | 1.年龄35周岁及以下，具有中级职称年龄可放宽至40周岁,具有副高职称年龄可放宽至45周岁；\n2.需在清远校区工作。 |  |  |  |  |  |  | ",
+      "7 | 智能装备学院 | ZL07 | 实践教师助理 | 2 | 本科及以上 | 学士及以上 | B0809计算机类\nB0807电子信息类\nB0806电气类\nB0203金融学类\nB1303戏剧与影视学类 | A0812计算机科学与技术\nA0835软件工程\nA0809电子科学与技术\nA0810信息与通信工程\nA0401教育学 | 1.年龄35周岁及以下，具有中级职称年龄可放宽至40周岁,具有副高职称年龄可放宽至45周岁；\n2.熟悉办公软件、公文写作；\n3.需在清远校区工作。 |  |  |  |  |  |  | ",
+      "10 | 未来智能学院 | ZL10 | 实践教师助理 | 2 | 本科及以上 | 无 | B1305设计学类\nB0701数学类\nB0702物理学类\nB0704天文学类\nB0807电子信息类 | A0810信息与通信工程\nA0811控制科学与工程\nA0201理论经济学\nA0202应用经济学 | 1.年龄35周岁及以下，具有中级职称年龄可放宽至40周岁,具有副高职称年龄可放宽至45周岁；\n2.熟悉办公软件；\n3.需在清远校区工作。 |  |  |  |  |  |  | "
+    ],
+    "attachments": [
+      {
+        "label": "广东建设职业技术学院2026年项目制（非事业编制）实践教师助理招聘岗位表",
+        "url": "https://www.gdcvi.edu.cn/docs/2026-12/c636ed892111483fbf5b85d6b69bbf61.xlsx"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "80f24eeb14b33afd022e34e39a9198cfef6924d25ba14bc3ebdcf5a7a57e7b01",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -945,7 +945,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:22:19+08:00",
-    "lastSeenAt": "2026-12-25T14:54:18+08:00",
+    "lastSeenAt": "2026-12-26T14:33:56+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -971,38 +971,6 @@
     "alternateUrls": []
   },
   {
-    "id": "auto-6ad92b402d7ca0",
-    "sourceId": "js-nj-ass",
-    "institution": "南京市社会科学院",
-    "region": "江苏",
-    "city": "南京",
-    "type": "社科院",
-    "kind": "faculty",
-    "title": "南京市社会科学院及所属事业单位2026年公开招聘高层次人才公告",
-    "url": "https://ass.nanjing.gov.cn/ggtz/202606/t20260630_5868206.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-10-29T12:15:43+08:00",
-    "lastSeenAt": "2026-12-25T14:54:27+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "1．报名时间：自本公告发布之日起，至2026年7月7日16：00，工作日和周末均接受报名，逾期不再受理。",
-      "苏公网安备 32010202010947号"
-    ],
-    "attachments": [],
-    "verificationIssues": [],
-    "contentHash": "724b6eafee5c348c9fbf789e86bd06544179168e6f1674864910096d9dfb1ad0",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
     "id": "auto-7c6a9b66399db6",
     "sourceId": "gd-scnu",
     "institution": "华南师范大学",
@@ -1020,7 +988,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-22T14:59:58+08:00",
-    "lastSeenAt": "2026-12-25T14:54:26+08:00",
+    "lastSeenAt": "2026-12-26T14:33:51+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1043,6 +1011,38 @@
     "alternateUrls": []
   },
   {
+    "id": "auto-6ad92b402d7ca0",
+    "sourceId": "js-nj-ass",
+    "institution": "南京市社会科学院",
+    "region": "江苏",
+    "city": "南京",
+    "type": "社科院",
+    "kind": "faculty",
+    "title": "南京市社会科学院及所属事业单位2026年公开招聘高层次人才公告",
+    "url": "https://ass.nanjing.gov.cn/ggtz/202606/t20260630_5868206.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-10-29T12:15:43+08:00",
+    "lastSeenAt": "2026-12-26T14:34:04+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "1．报名时间：自本公告发布之日起，至2026年7月7日16：00，工作日和周末均接受报名，逾期不再受理。",
+      "苏公网安备 32010202010947号"
+    ],
+    "attachments": [],
+    "verificationIssues": [],
+    "contentHash": "724b6eafee5c348c9fbf789e86bd06544179168e6f1674864910096d9dfb1ad0",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
     "id": "auto-cbabdedc61f24c",
     "sourceId": "bj-amr",
     "institution": "中国宏观经济研究院",
@@ -1060,7 +1060,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:58+08:00",
-    "lastSeenAt": "2026-12-25T14:54:37+08:00",
+    "lastSeenAt": "2026-12-26T14:34:10+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1093,7 +1093,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-07T14:31:45+08:00",
-    "lastSeenAt": "2026-12-25T14:54:55+08:00",
+    "lastSeenAt": "2026-12-26T14:34:18+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1125,7 +1125,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-25T14:54:55+08:00",
+    "lastSeenAt": "2026-12-26T14:34:30+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1159,7 +1159,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:41+08:00",
-    "lastSeenAt": "2026-12-25T14:54:58+08:00",
+    "lastSeenAt": "2026-12-26T14:34:34+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1191,7 +1191,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-23T16:07:59+08:00",
-    "lastSeenAt": "2026-12-25T14:54:42+08:00",
+    "lastSeenAt": "2026-12-26T14:34:26+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1230,7 +1230,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:19+08:00",
-    "lastSeenAt": "2026-12-25T14:54:51+08:00",
+    "lastSeenAt": "2026-12-26T14:34:35+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1269,7 +1269,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-25T14:54:59+08:00",
+    "lastSeenAt": "2026-12-26T14:34:40+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1308,7 +1308,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:42+08:00",
-    "lastSeenAt": "2026-12-25T14:55:03+08:00",
+    "lastSeenAt": "2026-12-26T14:34:44+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
