@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerifiedAt": "2026-12-27T09:44:42+08:00",
+  "lastVerifiedAt": "2026-12-28T09:50:01+08:00",
   "reviewPolicy": "具体岗位依据正文和岗位表；只读到综合计划或转载线索的不提升为已核验具体岗位。",
   "jobs": [
     {
@@ -7860,24 +7860,30 @@
       "region": "浙江",
       "city": "杭州",
       "type": "普通高校",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/451101.html",
+      "url": "https://zjacc.zufe.edu.cn/info/1505/18538.htm",
       "alternateUrls": [
-        "https://mp.weixin.qq.com/s/ZQru8VHEXspErTO5KY9yxw"
+        "https://mp.weixin.qq.com/s/ZQru8VHEXspErTO5KY9yxw",
+        "https://www.gaoxiaojob.com/announcement/detail/451101.html"
       ],
-      "publishedAt": null,
+      "publishedAt": "2026-12-03",
       "startDate": null,
       "deadline": null,
       "rolling": false,
       "headcount": null,
-      "verifiedLevel": "lead",
-      "verifiedAt": "2026-12-08T09:38:13+08:00",
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-28T09:50:01+08:00",
       "firstSeenAt": "2026-12-08T09:38:13+08:00",
-      "sourceAuthority": "repost",
+      "sourceAuthority": "official",
       "affiliation": "高校会计学院下设实验室，不归政府科研院所",
       "majors": [
-        "转载正文明确含经济学、金融学及会计学、信息管理、管理科学与工程等；官方具体专业范围待核"
+        "经济学",
+        "金融学",
+        "会计学",
+        "信息管理",
+        "管理科学与工程",
+        "计算机科学、人工智能等相关领域"
       ],
-      "remainingVacancies": "仅转载称若干，具体原计划和当前空额均未核实",
+      "remainingVacancies": "具体岗位原计划人数及当前空额未列明；不使用学校年度151人总计划填充实验室名额",
       "evidence": [
         {
           "note": "12月8日实读高才网完整转载，平台发布日期12月7日，不等于官方发布日期；正文列专职教师及师资博士后两通道，经济学等博士可关注，未列报名截止。只能保留lead、人数null，不保证当前接收。",
@@ -7886,46 +7892,65 @@
         {
           "note": "转载来源为微信文章，本次官方原文不可访问；定向检索未找到该实验室本次完整校网公告，不能用学校年度总计划替代具体岗位核验。",
           "url": "https://mp.weixin.qq.com/s/ZQru8VHEXspErTO5KY9yxw"
+        },
+        {
+          "note": "12月28日实读学院12月3日13:58正式实验室招聘全文：明确经济学等博士、专任教师及A/B/C类文华师资博士后两通道。现用官方原文补足12月8日转载线索；不是12月28日新发布。未列具体人数、报名起止或滚动条款，保持null及rolling=false。",
+          "url": "https://zjacc.zufe.edu.cn/info/1505/18538.htm"
+        },
+        {
+          "note": "实读实验室所引3月13日人才引进政策全文：境外学历认证至少在拟聘公示前提供；全年招满即止针对学校年度计划，151为全校人数，不填作实验室人数。计划表附件显示验证码，未读取本实验室代码、年龄或层次条件，继续reviewNeeded。",
+          "url": "https://rsc.zufe.edu.cn/info/1073/3604.htm"
+        },
+        {
+          "note": "实读实验室人才引进列表，当前显示12月3日本次公告及1月27日旧公告；本次定向补查未确认实验室更正、延期或招满。空额和实际接收状态仍待确认，不保证全部后续信息覆盖。",
+          "url": "https://zjacc.zufe.edu.cn/kjkxznsys/rcyj.htm"
         }
       ],
       "id": "zufe-accounting-ai-faculty-20261207-lead",
       "kind": "faculty",
-      "title": "会计科学智能实验室 · 专职教师（转载线索）",
+      "title": "会计科学智能实验室 · 专任教师",
       "requirements": {
-        "education": "转载面向海内外应届博士、中青年学者或领军人才，经济学等经管及计算机、人工智能方向；官方专业认定待核",
-        "freshGraduate": "转载未限定毕业届别，具体获证节点待官方核实",
-        "ageText": "转载未列年龄，不能推定不限",
-        "partyText": "转载未单列党员，须核正式公告",
-        "overseas": "港澳及境外学历认证材料与时限均待确认",
-        "research": "转载要求扎实理论功底、创新能力及团队协作，递交简历和代表成果；具体论文数量、作者身份和层次门槛待官方文件确认",
-        "employment": "转载列专职教师年薪制或结构工资制，引用学校人才引进总政策；是否事业编及预聘条件未核，不能直接承诺",
-        "application": "转载称邮箱投递简历和代表成果；未列起止日期，无足够证据置rolling=true"
+        "education": "学院正式公告面向海内外应届博士、中青年学者或领军人才，明确含经济学、金融学等经管及计算机、人工智能领域博士。",
+        "freshGraduate": "未限定2026届或2027届；具体岗位获证节点待确认，不能用公告年份判断毕业届别。",
+        "ageText": "实验室正文及所引人才公告未单列本实验室年龄；年度岗位表附件需验证码，未读取，年龄和人才层次适用条件待核。",
+        "partyText": "实验室具体公告未单列必须党员条件，后续资格审查要求待确认。",
+        "overseas": "所引2026年人才引进公告要求境外学历学位认证最迟在拟聘公示前提供；本实验室具体申报通道及材料适用仍需核对。",
+        "research": "须扎实理论功底、突出创新能力及良好团队协作，提交个人简历和代表成果。具体人才层次、量化成果门槛及岗位代码待核，不能因学校团队论文介绍推定应聘发表要求。",
+        "employment": "专任教师分年薪制与结构工资制；年薪制参照文华百人计划，结构工资制按学校事业单位薪酬体系。具体编制、预聘及合同约定待确认。",
+        "application": "发送简历及代表成果至ai4as@zufe.edu.cn，主题“应聘实验室-姓名”。本实验室公告未列报名起止、人数或长期/招满即止条款，deadline=null、rolling=false；所引学校全年计划不代替实验室具体报名期。"
       },
-      "summary": "12月7日平台新转载的经济学等博士教师线索，官方微信原文不可访问；截止、人数、年龄及认证条件待核，不升级为具体岗位。"
+      "summary": "12月28日读到12月3日学院正式具体公告，升级position，保留历史转载证据及稳定id；经济学等博士专任教师。年龄、具体人才层次与编制条件待核，人数和截止不明，不按滚动在招统计。",
+      "reviewNeeded": true
     },
     {
       "institution": "浙江财经大学会计科学智能实验室与会计学院",
       "region": "浙江",
       "city": "杭州",
       "type": "普通高校",
-      "url": "https://www.gaoxiaojob.com/announcement/detail/451101.html",
+      "url": "https://zjacc.zufe.edu.cn/info/1505/18538.htm",
       "alternateUrls": [
-        "https://mp.weixin.qq.com/s/ZQru8VHEXspErTO5KY9yxw"
+        "https://mp.weixin.qq.com/s/ZQru8VHEXspErTO5KY9yxw",
+        "https://www.gaoxiaojob.com/announcement/detail/451101.html"
       ],
-      "publishedAt": null,
+      "publishedAt": "2026-12-03",
       "startDate": null,
       "deadline": null,
       "rolling": false,
       "headcount": null,
-      "verifiedLevel": "lead",
-      "verifiedAt": "2026-12-08T09:38:13+08:00",
+      "verifiedLevel": "position",
+      "verifiedAt": "2026-12-28T09:50:01+08:00",
       "firstSeenAt": "2026-12-08T09:38:13+08:00",
-      "sourceAuthority": "repost",
+      "sourceAuthority": "official",
       "affiliation": "高校会计学院下设实验室，不归政府科研院所",
       "majors": [
-        "转载正文明确含经济学、金融学及会计学、信息管理、管理科学与工程等；官方具体专业范围待核"
+        "经济学",
+        "金融学",
+        "会计学",
+        "信息管理",
+        "管理科学与工程",
+        "计算机科学、人工智能等相关领域"
       ],
-      "remainingVacancies": "仅转载称若干，具体原计划和当前空额均未核实",
+      "remainingVacancies": "具体岗位原计划人数及当前空额未列明；不使用学校年度151人总计划填充实验室名额",
       "evidence": [
         {
           "note": "12月8日实读高才网完整转载，平台发布日期12月7日，不等于官方发布日期；正文列专职教师及师资博士后两通道，经济学等博士可关注，未列报名截止。只能保留lead、人数null，不保证当前接收。",
@@ -7934,22 +7959,35 @@
         {
           "note": "转载来源为微信文章，本次官方原文不可访问；定向检索未找到该实验室本次完整校网公告，不能用学校年度总计划替代具体岗位核验。",
           "url": "https://mp.weixin.qq.com/s/ZQru8VHEXspErTO5KY9yxw"
+        },
+        {
+          "note": "12月28日实读学院12月3日13:58正式实验室招聘全文：明确经济学等博士、专任教师及A/B/C类文华师资博士后两通道。现用官方原文补足12月8日转载线索；不是12月28日新发布。未列具体人数、报名起止或滚动条款，保持null及rolling=false。",
+          "url": "https://zjacc.zufe.edu.cn/info/1505/18538.htm"
+        },
+        {
+          "note": "实读实验室所引人事处4月20日博士后政策全文：文华师资博士后全职、年龄不超过32岁、近3年获博士；试讲或专题报告考核，留校以进站约定条件为前提。A/B/C各档门槛、境外认证时限未展开，继续reviewNeeded。",
+          "url": "https://rsc.zufe.edu.cn/info/1073/3738.htm"
+        },
+        {
+          "note": "实读实验室人才引进列表，当前显示12月3日本次公告及1月27日旧公告；本次定向补查未确认实验室更正、延期或招满。空额和实际接收状态仍待确认，不保证全部后续信息覆盖。",
+          "url": "https://zjacc.zufe.edu.cn/kjkxznsys/rcyj.htm"
         }
       ],
       "id": "zufe-accounting-ai-postdoc-20261207-lead",
       "kind": "postdoc",
-      "title": "会计科学智能实验室 · 文华师资博士后（转载线索）",
+      "title": "会计科学智能实验室 · A/B/C类文华师资博士后",
       "requirements": {
-        "education": "转载面向经济学等相关领域博士，招A/B/C类文华师资博士后；具体进站资格须核官方政策",
-        "freshGraduate": "应届可关注，但学位取得和进站时限未核",
-        "ageText": "转载未列博士后年龄，不能套用专职教师或其他单位要求",
-        "partyText": "党员条件待正式文件核实",
-        "overseas": "港澳及境外学历认证材料与时限待确认",
-        "research": "具体分档成果和考核要求待官方博士后条件核验，不能仅凭学校通用政策判断符合",
-        "employment": "师资博士后单列，不计正式教师人数，留校条件未核",
-        "application": "转载称邮箱投递，未列固定截止或滚动明文；deadline=null、rolling=false仅表示未确认滚动"
+        "education": "学院正式公告面向海内外应届博士、中青年学者或领军人才，明确含经济学、金融学等经管及计算机、人工智能领域博士。",
+        "freshGraduate": "实验室接收应届博士方向人才；所引人事处政策要求近3年内获得博士学位，未获证者预申请及最晚进站节点待确认。",
+        "ageText": "实验室所引2026年博士后政策：文华师资博士后年龄不超过32周岁、近3年内获得博士学位；不套用联培博士后的35岁条件。",
+        "partyText": "实验室具体公告未单列必须党员条件，后续资格审查要求待确认。",
+        "overseas": "接受海内外博士；港澳及境外学历认证材料及完成时限未在已读师资博士后正文明确，待确认。",
+        "research": "须扎实理论功底、突出创新能力及良好团队协作，提交个人简历和代表成果。A/B/C类分别的量化成果门槛及进站约定未在已读正文展开，待确认。",
+        "employment": "文华师资博士后全职在校科研、作为后备师资培养；达到进站约定留校条件方可出站后留校任教，不承诺自动留校，单列且不计正式岗位。",
+        "application": "发送简历及代表成果至ai4as@zufe.edu.cn，主题“应聘实验室-姓名”。本实验室公告未列报名起止、人数或长期/招满即止条款，deadline=null、rolling=false；所引学校全年计划不代替实验室具体报名期。"
       },
-      "summary": "与专职教师分开的师资博士后转载线索，官方原文不可访问，A/B/C类实际条件及空额待核，截止不明。"
+      "summary": "12月28日读到12月3日学院正式具体公告，升级position；经济学等博士可关注A/B/C类文华师资博士后，所引政策明确不超过32岁、获博士3年内及全职。分档成果、认证、截止和空额仍待核，不计正式岗位。",
+      "reviewNeeded": true
     },
     {
       "id": "gd-transport-planning-economic-analysis-20261201-lead",
