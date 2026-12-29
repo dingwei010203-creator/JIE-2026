@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:21:29+08:00",
+  "generatedAt": "2026-12-29T09:17:16+08:00",
   "lastScanStartedAt": "2026-12-28T15:17:44+08:00",
   "lastScanCompletedAt": "2026-12-28T15:21:28+08:00",
-  "lastVerifiedAt": "2026-12-28T09:50:01+08:00",
+  "lastVerifiedAt": "2026-12-29T09:16:38+08:00",
   "scanMode": "offline-rebuild",
   "scanSummary": {
     "configured": 79,
@@ -2834,9 +2834,14 @@
         {
           "note": "11月12日针对变更标记实读官方岗位资格、职责、合同及申请材料正文，经济学相关博士、三篇成果和两封推荐信、首期最长2年及常年随到随审额满即止均未见实质变化；不将页面点击等变化解释为新增空额。",
           "url": "https://hr.szu.edu.cn/info/1016/25391.htm"
+        },
+        {
+          "note": "12月29日尝试读取本官方岗位原文，网页工具失败，普通公开HTTP返回404；仅搜索索引仍有旧正文，未实读当前原文，不刷新verifiedAt，不凭页面失效推定招满或撤销。新增reviewNeeded提示当前接收状态待重新核验，保留历史资格及滚动证据。",
+          "url": "https://hr.szu.edu.cn/info/1016/25391.htm"
         }
       ],
-      "summary": "11月9日新发经济学等博士专职科研岗，数字经济、人机协同与AI治理方向；须相关研究基础、3篇成果和2封推荐信。常年随到随审、额满即止，人数及年龄政策待确认；首期合同最长2年。"
+      "summary": "11月9日新发经济学等博士专职科研岗，数字经济、人机协同与AI治理方向；须相关研究基础、3篇成果和2封推荐信。常年随到随审、额满即止，人数及年龄政策待确认；首期合同最长2年。 12月29日官方原文返回404，现有空额及是否继续接收须复核，保留历史记录。",
+      "reviewNeeded": true
     },
     {
       "institution": "深圳大学",
@@ -10417,7 +10422,7 @@
       "rolling": true,
       "headcount": null,
       "verifiedLevel": "lead",
-      "verifiedAt": "2026-12-27T09:44:42+08:00",
+      "verifiedAt": "2026-12-29T09:16:38+08:00",
       "firstSeenAt": "2026-12-27T09:44:42+08:00",
       "sourceAuthority": "repost",
       "reviewNeeded": true,
@@ -10434,7 +10439,7 @@
         "partyText": "正式通用正文有政治素质等一般条件；具体本岗党员及其他资格栏未核，不推定免党员。",
         "research": "转载本岗职责为主要承担数学课程教学科研，不能只因平台列金融学就当作经济学教研专岗。官方附加成果、证书等条件待表核；正式正文要求报名填写岗位表规定的科研成果与资格。",
         "employment": "正式正文为省属事业单位招聘、聘用合同，最低服务3年；当前岗位空额未核。",
-        "application": "正式报名及照片上传截止为12月28日16:00；12月29日为资格初审，12月31日为申辩异议处理及获证节点。公告明文长期招聘、招满即止，一人一岗；专任教师岗试讲及面试各50%、单项70分合格。本岗当前是否招满、仍接收报名及具体代码待核。"
+        "application": "正式报名及照片上传截止为12月28日16:00；12月29日为资格初审，12月31日为申辩异议处理及获证节点。公告明文长期招聘、招满即止，一人一岗；专任教师岗试讲及面试各50%、单项70分合格。本岗当前是否招满、仍接收报名及具体代码待核。 12月29日复读正式公告，已过12月28日16:00报名截止；12月29日初审不是报名延期，本次未确认延期，标closed。"
       },
       "remainingVacancies": "未读到官方具体行；转载本岗所列2人及全校18人均不作为已核实名额，headcount=null，当前空额待确认。",
       "attachments": [
@@ -10455,9 +10460,60 @@
         {
           "note": "从正式公告附件链接尝试读取岗位表，网页工具不可读、普通公开HTTP返回403，未绕过限制。维持lead、人数null与reviewNeeded；本次定向补查未确认延期或本岗拟聘/招满，单位后续覆盖不完整。",
           "url": "https://jshrss.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=0c4a21ef71724eccaa37577c3e7910da.xlsx"
+        },
+        {
+          "note": "12月29日重新实读省人社正式公告正文：报名仍为12月28日16:00截止，12月29日是资格初审、12月31日为异议处理及获证认证节点，不能当成报名延长。本次补查未确认延期，依据已过报名期标closed；未重读具体官方岗位表，维持lead、headcount=null、reviewNeeded，不推定招满。",
+          "url": "https://jshrss.jiangsu.gov.cn/art/2026/7/2/art_78506_11798128.html"
         }
       ],
-      "summary": "新收录7月旧公告的待核线索：基础教学部专任教师1主要教数学，平台列金融学一级学科但官方具体专业表403，保持lead、人数null。正式报名12月28日16:00截止、招满即止；38岁、12月31日境外认证等，当前空额及是否符合待核。"
+      "summary": "报名已于2026年12月28日16:00截止，12月29日复读正式公告并补查未确认延期，标closed保留。基础教学部该岗主要教数学，金融学具体范围及官方岗位表仍待核，保持lead、人数null与reviewNeeded，不表示招满。",
+      "closed": true
+    },
+    {
+      "id": "szu-econ-100talents-assistant-2027-lead",
+      "institution": "深圳大学经济学院",
+      "region": "广东",
+      "city": "深圳",
+      "type": "普通高校",
+      "kind": "faculty",
+      "title": "2027年百人计划 · 助理教授（转载线索）",
+      "positionCode": "百人计划助理教授（官方代码待核）",
+      "url": "https://m.gaoxiaojob.com/announcement/detail/435286.html",
+      "alternateUrls": [
+        "http://zp.szu.edu.cn"
+      ],
+      "publishedAt": null,
+      "startDate": null,
+      "deadline": null,
+      "rolling": false,
+      "headcount": null,
+      "verifiedLevel": "lead",
+      "verifiedAt": "2026-12-29T09:16:38+08:00",
+      "firstSeenAt": "2026-12-29T09:16:38+08:00",
+      "sourceAuthority": "repost",
+      "reviewNeeded": true,
+      "majors": [
+        "转载标题涵盖经济学、国际贸易、供应链、会计、统计、金融等；正式岗位范围待核"
+      ],
+      "affiliation": "深圳大学所属学院，普通高校",
+      "requirements": {
+        "education": "转载要求国内外知名高校或研究机构博士；不自行认定院校或个人符合。",
+        "freshGraduate": "未限定毕业届别，获证节点待核。",
+        "ageText": "转载一般不超过35岁，女性可放宽2岁；人文社科可适当放宽、原则上不超过40岁，适用口径待官方确认。",
+        "partyText": "转载未单列必须党员，正式条件待核。",
+        "overseas": "学历认证材料及完成时限待核。",
+        "research": "助理教授须较强科研能力及有影响力成果；具体成果标准待核。副教授另有2年以上科研经历，教授另有任职经历，不混用条件。",
+        "employment": "全职教师引才线索，具体合同、编制待核。",
+        "application": "转载指向学校平台普通教师招聘→百人计划；未列截止或滚动明文，不推定全年在招。"
+      },
+      "remainingVacancies": "原计划及当前空额不明，不由“百人计划”名称计算人数",
+      "evidence": [
+        {
+          "note": "12月29日实读高才网完整公告，含助理教授具体条件；平台公告页显示12月8日、职位列表刷新12月25日，两者均不当官方发布日期。校网定向搜索未定位本批完整原文，保留lead、人数和截止null及reviewNeeded，不宣称官方核验成功。",
+          "url": "https://m.gaoxiaojob.com/announcement/detail/435286.html"
+        }
+      ],
+      "summary": "新增经济学院2027年百人计划助理教授转载线索；年龄、成果及院校要求需逐项核对，官方原文、本批空额和截止待核，不计已核验在招岗位。"
     },
     {
       "id": "auto-1dc3b0c952a3ac",
