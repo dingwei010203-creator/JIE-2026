@@ -605,46 +605,6 @@
     "alternateUrls": []
   },
   {
-    "id": "auto-7c6a9b66399db6",
-    "sourceId": "gd-scnu",
-    "institution": "华南师范大学",
-    "region": "广东",
-    "city": "广州",
-    "type": "普通高校",
-    "kind": "faculty",
-    "title": "华南师范大学2026年公开招聘教辅人员公告（第二批）",
-    "url": "https://rsc.scnu.edu.cn/a/20261222/1035.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-12-22T14:59:58+08:00",
-    "lastSeenAt": "2026-12-29T15:38:16+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "1.报名时间：2026年12月25日(星期五)10:00至12月31日（星期四）17:00。",
-      "2.报名方式：请于报名时间内在报名系统（https://zp.scnu.edu.cn/#/job）进行报名。",
-      "学校各相关招聘单位（以下简称招聘单位）成立工作小组，对应聘人员进行资格初审。资格初审通过者，可进入考核环节；不符合招聘条件或提供报名材料不齐者，资格初审不通过。资格初审通过人员名单在招聘单位官方网站公示，公示期三天。如应聘人员对名单有异议，可在公示期内，以电子邮件方式向招聘单位提出，未在规定时间内提出的，视同无异议。"
-    ],
-    "attachments": [
-      {
-        "label": "附件1：华南师范大学2026年招聘预聘制人员岗位需求表（第二批）.xlsx",
-        "url": "https://statics.scnu.edu.cn/pics/rsc/2026/1222/1797908414701037.xlsx"
-      }
-    ],
-    "verificationIssues": [
-      "岗位附件未解析：robots.txt disallows this URL"
-    ],
-    "contentHash": "923100c29f9497f50ebc9262c7543bea680af8308b09d7dfd0c6676ea9531abc",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
     "id": "auto-57db2f6addea78",
     "sourceId": "gd-gz-party",
     "institution": "中共广州市委党校",
@@ -662,7 +622,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:13:46+08:00",
-    "lastSeenAt": "2026-12-30T15:07:22+08:00",
+    "lastSeenAt": "2026-12-31T15:10:48+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -698,7 +658,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:14:24+08:00",
-    "lastSeenAt": "2026-12-30T15:07:29+08:00",
+    "lastSeenAt": "2026-12-31T15:10:54+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -713,43 +673,6 @@
     ],
     "verificationIssues": [],
     "contentHash": "54d0aa282fed2f11799dd74b14b16c49176155b2a757f35d450463df4c181f45",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-c9a123e1860f49",
-    "sourceId": "gd-gdaas",
-    "institution": "广东省农业科学院",
-    "region": "广东",
-    "city": "广州",
-    "type": "政府科研院所",
-    "kind": "faculty",
-    "title": "广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘公告",
-    "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1346256.html",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-12-11T23:41:23+08:00",
-    "lastSeenAt": "2026-12-30T15:07:40+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "7.0 | 2026070040 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种工作。 | 专业技术岗位十级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 中级以上 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求二”招聘条件。 | 直接业务考核",
-      "11.0 | 2026070045 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种研究工作。 | 专业技术岗位十一级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 不限 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求一”招聘条件。 | 直接业务考核"
-    ],
-    "attachments": [
-      {
-        "label": "1.广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘岗位表.xls",
-        "url": "http://www.gdaas.cn/attachment/0/16/16196/1346256.xls"
-      }
-    ],
-    "verificationIssues": [],
-    "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -772,7 +695,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-07T16:51:49+08:00",
-    "lastSeenAt": "2026-12-30T15:07:34+08:00",
+    "lastSeenAt": "2026-12-31T15:10:57+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -811,7 +734,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:29+08:00",
-    "lastSeenAt": "2026-12-30T15:07:39+08:00",
+    "lastSeenAt": "2026-12-31T15:11:02+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -828,6 +751,43 @@
     ],
     "verificationIssues": [],
     "contentHash": "50e4eded64617a92313d30006c45762eafd2f058bf800d74b1070ed384e59b07",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-c9a123e1860f49",
+    "sourceId": "gd-gdaas",
+    "institution": "广东省农业科学院",
+    "region": "广东",
+    "city": "广州",
+    "type": "政府科研院所",
+    "kind": "faculty",
+    "title": "广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘公告",
+    "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1346256.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-11T23:41:23+08:00",
+    "lastSeenAt": "2026-12-31T15:11:07+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "7.0 | 2026070040 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种工作。 | 专业技术岗位十级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 中级以上 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求二”招聘条件。 | 直接业务考核",
+      "11.0 | 2026070045 | 蚕业与农产品加工研究所 | 桑树育种研究室科研人员 | 从事桑树种质创新及遗传育种研究工作。 | 专业技术岗位十一级以上 | 1 | 不限 | 研究生 | 博士 | (A090201)果树学,(A091004)特种经济动物饲养（含：蚕、蜂等） | 不限 | 38周岁以下 | 符合《广东省农业科学院公开招聘专业技术人员业绩要求》中“业绩要求一”招聘条件。 | 直接业务考核"
+    ],
+    "attachments": [
+      {
+        "label": "1.广东省农业科学院2026年第二批公开招聘专业技术人员滚动招聘岗位表.xls",
+        "url": "http://www.gdaas.cn/attachment/0/16/16196/1346256.xls"
+      }
+    ],
+    "verificationIssues": [],
+    "contentHash": "ff78d0c342d9ca2060ff48aa5290b7907c2aee991277f4fd02f9e11b14f0e0f0",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -850,7 +810,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-10T22:49:32+08:00",
-    "lastSeenAt": "2026-12-30T15:07:49+08:00",
+    "lastSeenAt": "2026-12-31T15:11:17+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -889,7 +849,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:25:56+08:00",
-    "lastSeenAt": "2026-12-30T15:07:55+08:00",
+    "lastSeenAt": "2026-12-31T15:11:23+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -920,7 +880,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-12-04T09:26:02+08:00",
-    "lastSeenAt": "2026-12-30T15:07:57+08:00",
+    "lastSeenAt": "2026-12-31T15:11:25+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -951,7 +911,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:21:53+08:00",
-    "lastSeenAt": "2026-12-30T15:08:00+08:00",
+    "lastSeenAt": "2026-12-31T15:11:28+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -963,6 +923,46 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "e5ae1174b0bdf6d89f34eb32bc70ea2df4a4e549e5c1e1314c76a51a4bfbefc5",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-7c6a9b66399db6",
+    "sourceId": "gd-scnu",
+    "institution": "华南师范大学",
+    "region": "广东",
+    "city": "广州",
+    "type": "普通高校",
+    "kind": "faculty",
+    "title": "华南师范大学2026年公开招聘教辅人员公告（第二批）",
+    "url": "https://rsc.scnu.edu.cn/a/20261222/1035.html",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-12-22T14:59:58+08:00",
+    "lastSeenAt": "2026-12-31T15:11:43+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "1.报名时间：2026年12月25日(星期五)10:00至12月31日（星期四）17:00。",
+      "2.报名方式：请于报名时间内在报名系统（https://zp.scnu.edu.cn/#/job）进行报名。",
+      "学校各相关招聘单位（以下简称招聘单位）成立工作小组，对应聘人员进行资格初审。资格初审通过者，可进入考核环节；不符合招聘条件或提供报名材料不齐者，资格初审不通过。资格初审通过人员名单在招聘单位官方网站公示，公示期三天。如应聘人员对名单有异议，可在公示期内，以电子邮件方式向招聘单位提出，未在规定时间内提出的，视同无异议。"
+    ],
+    "attachments": [
+      {
+        "label": "附件1：华南师范大学2026年招聘预聘制人员岗位需求表（第二批）.xlsx",
+        "url": "https://statics.scnu.edu.cn/pics/rsc/2026/1222/1797908414701037.xlsx"
+      }
+    ],
+    "verificationIssues": [
+      "岗位附件未解析：robots.txt disallows this URL"
+    ],
+    "contentHash": "923100c29f9497f50ebc9262c7543bea680af8308b09d7dfd0c6676ea9531abc",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -985,7 +985,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-30T14:22:19+08:00",
-    "lastSeenAt": "2026-12-30T15:08:15+08:00",
+    "lastSeenAt": "2026-12-31T15:11:46+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1028,7 +1028,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:43+08:00",
-    "lastSeenAt": "2026-12-30T15:08:28+08:00",
+    "lastSeenAt": "2026-12-31T15:11:50+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1038,38 +1038,6 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "724b6eafee5c348c9fbf789e86bd06544179168e6f1674864910096d9dfb1ad0",
-    "sourceAuthority": "official",
-    "remainingVacancies": "未核实",
-    "alternateUrls": []
-  },
-  {
-    "id": "auto-bee549e8932bd3",
-    "sourceId": "zj-ass",
-    "institution": "浙江省社会科学院",
-    "region": "浙江",
-    "city": "杭州",
-    "type": "社科院",
-    "kind": "faculty",
-    "title": "浙江省社会科学院2026年公开招聘人员公告 发布时间：2026-05-08 查看详情 >",
-    "url": "https://sky.zj.gov.cn/gbrs_show?id=19253",
-    "publishedAt": null,
-    "deadline": null,
-    "rolling": false,
-    "headcount": null,
-    "majors": [],
-    "verifiedLevel": "lead",
-    "verifiedAt": null,
-    "firstSeenAt": "2026-11-07T14:31:45+08:00",
-    "lastSeenAt": "2026-12-30T15:08:42+08:00",
-    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-    "requirements": {},
-    "evidenceHints": [
-      "3.具备博士研究生学历，取得博士学位；专业方向：马克思主义理论、党史党建、哲学、政治学、经济学、社会学、历史学、法学、文学、公共管理；",
-      "应聘人员应凭本人身份证，携带报名表（贴照片）、学历和学位证书（含就业推荐表或《留学回国人员证明》）等材料原件及复印件1份，按指定时间、地点参加资格复审。"
-    ],
-    "attachments": [],
-    "verificationIssues": [],
-    "contentHash": "20d251d65313424b4b1ddde3ee7e550e0b172b2f07650da3fe16628748578d21",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -1092,7 +1060,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:15:58+08:00",
-    "lastSeenAt": "2026-12-30T15:08:42+08:00",
+    "lastSeenAt": "2026-12-31T15:12:00+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1103,6 +1071,38 @@
     "attachments": [],
     "verificationIssues": [],
     "contentHash": "1ac9903d1f67563ddab569b46202fc3c6cc96e3c5bc9ae0b1d2ef876b4bd14e2",
+    "sourceAuthority": "official",
+    "remainingVacancies": "未核实",
+    "alternateUrls": []
+  },
+  {
+    "id": "auto-bee549e8932bd3",
+    "sourceId": "zj-ass",
+    "institution": "浙江省社会科学院",
+    "region": "浙江",
+    "city": "杭州",
+    "type": "社科院",
+    "kind": "faculty",
+    "title": "浙江省社会科学院2026年公开招聘人员公告 发布时间：2026-05-08 查看详情 >",
+    "url": "https://sky.zj.gov.cn/gbrs_show?id=19253",
+    "publishedAt": null,
+    "deadline": null,
+    "rolling": false,
+    "headcount": null,
+    "majors": [],
+    "verifiedLevel": "lead",
+    "verifiedAt": null,
+    "firstSeenAt": "2026-11-07T14:31:45+08:00",
+    "lastSeenAt": "2026-12-31T15:12:07+08:00",
+    "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+    "requirements": {},
+    "evidenceHints": [
+      "3.具备博士研究生学历，取得博士学位；专业方向：马克思主义理论、党史党建、哲学、政治学、经济学、社会学、历史学、法学、文学、公共管理；",
+      "应聘人员应凭本人身份证，携带报名表（贴照片）、学历和学位证书（含就业推荐表或《留学回国人员证明》）等材料原件及复印件1份，按指定时间、地点参加资格复审。"
+    ],
+    "attachments": [],
+    "verificationIssues": [],
+    "contentHash": "20d251d65313424b4b1ddde3ee7e550e0b172b2f07650da3fe16628748578d21",
     "sourceAuthority": "official",
     "remainingVacancies": "未核实",
     "alternateUrls": []
@@ -1125,7 +1125,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-11-23T16:07:59+08:00",
-    "lastSeenAt": "2026-12-30T15:08:47+08:00",
+    "lastSeenAt": "2026-12-31T15:12:12+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1164,7 +1164,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:19+08:00",
-    "lastSeenAt": "2026-12-30T15:08:56+08:00",
+    "lastSeenAt": "2026-12-31T15:12:20+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1203,7 +1203,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-30T15:08:59+08:00",
+    "lastSeenAt": "2026-12-31T15:12:23+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1242,7 +1242,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:42+08:00",
-    "lastSeenAt": "2026-12-30T15:09:02+08:00",
+    "lastSeenAt": "2026-12-31T15:12:27+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1281,7 +1281,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:32+08:00",
-    "lastSeenAt": "2026-12-30T15:09:00+08:00",
+    "lastSeenAt": "2026-12-31T15:12:22+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
@@ -1315,7 +1315,7 @@
     "verifiedLevel": "lead",
     "verifiedAt": null,
     "firstSeenAt": "2026-10-29T12:16:41+08:00",
-    "lastSeenAt": "2026-12-30T15:09:04+08:00",
+    "lastSeenAt": "2026-12-31T15:12:26+08:00",
     "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
     "requirements": {},
     "evidenceHints": [
