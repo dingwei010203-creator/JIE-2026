@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:58:46+08:00",
-  "lastScanStartedAt": "2026-12-31T15:10:37+08:00",
-  "lastScanCompletedAt": "2026-12-31T15:13:37+08:00",
+  "generatedAt": "2027-01-01T15:35:02+08:00",
+  "lastScanStartedAt": "2027-01-01T15:31:36+08:00",
+  "lastScanCompletedAt": "2027-01-01T15:35:02+08:00",
   "lastVerifiedAt": "2027-01-01T09:57:35+08:00",
   "scanMode": "offline-rebuild",
   "scanSummary": {
     "configured": 79,
     "attempted": 79,
-    "ok": 36,
+    "ok": 35,
     "partial": 6,
-    "failed": 37,
+    "failed": 38,
     "unattempted": 0
   },
   "coverageNote": "来源状态只反映本次已配置入口扫描；不代表四地所有单位或所有历史页已穷尽。自动线索不计入已核验岗位。",
@@ -9565,7 +9565,8 @@
           "url": "https://www.wku.edu.cn/zh-hans/gaocengcirencaigangwei"
         }
       ],
-      "summary": "新转载青年骨干线索，经济学/管理学研究中美经贸和企业出海，博士、原则38岁及3篇代表成果。官网对应文实际2025旧批且条件不同，2027正式依据、截止及名额待核，不升具体岗位。"
+      "summary": "新转载青年骨干线索，经济学/管理学研究中美经贸和企业出海，博士、原则38岁及3篇代表成果。官网对应文实际2025旧批且条件不同，2027正式依据、截止及名额待核，不升具体岗位。",
+      "reviewNeeded": true
     },
     {
       "id": "zjsru-A16-26-002-2026-lead",
@@ -10990,40 +10991,6 @@
       "alternateUrls": []
     },
     {
-      "id": "auto-d9dcfdb8283ef7",
-      "sourceId": "gd-szpu",
-      "institution": "深圳职业技术大学",
-      "region": "广东",
-      "city": "深圳",
-      "type": "职业院校",
-      "kind": "faculty",
-      "title": "09.28 百万英才汇南粤┃深圳职业技术大学2026年第二批滚动招聘公告",
-      "url": "https://www.szpu.edu.cn/info/1046/23715.htm",
-      "publishedAt": null,
-      "deadline": null,
-      "rolling": false,
-      "headcount": null,
-      "majors": [],
-      "verifiedLevel": "lead",
-      "verifiedAt": null,
-      "firstSeenAt": "2026-10-29T12:14:40+08:00",
-      "lastSeenAt": "2026-12-29T15:37:57+08:00",
-      "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
-      "requirements": {},
-      "evidenceHints": [
-        "（2）报名时间：",
-        "本次招聘岗位为学校2026年度第二批滚动招聘计划，报名时间为2026年10月9日9:00至2026年10月19日17:00。",
-        "（二）招聘相关年龄、资格、工作经历等时间的计算，均截至2026年10月9日。岗位要求取得相关证书的，必须在2026年10月9日之前通过考试、认定或评审，且必须在报名时上传岗位要求的证书（只是通过考试、认定或评审但至报名截止时尚未取得证书的，视为不符合要求），且所取得的证书类别必须与岗位要求相一致。",
-        "经济学院"
-      ],
-      "attachments": [],
-      "verificationIssues": [],
-      "contentHash": "b7179d8bd75542afdb8ef7efce951bb81037b621ddefdf079c0a014d3740a2ba",
-      "sourceAuthority": "official",
-      "remainingVacancies": "未核实",
-      "alternateUrls": []
-    },
-    {
       "id": "auto-c9a123e1860f49",
       "sourceId": "gd-gdaas",
       "institution": "广东省农业科学院",
@@ -11041,7 +11008,7 @@
       "verifiedLevel": "lead",
       "verifiedAt": null,
       "firstSeenAt": "2026-12-11T23:41:23+08:00",
-      "lastSeenAt": "2026-12-31T15:11:07+08:00",
+      "lastSeenAt": "2027-01-01T15:32:06+08:00",
       "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
       "requirements": {},
       "evidenceHints": [
@@ -11078,7 +11045,7 @@
       "verifiedLevel": "lead",
       "verifiedAt": null,
       "firstSeenAt": "2026-12-04T09:25:56+08:00",
-      "lastSeenAt": "2026-12-31T15:11:23+08:00",
+      "lastSeenAt": "2027-01-01T15:32:23+08:00",
       "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
       "requirements": {},
       "evidenceHints": [
@@ -11087,6 +11054,40 @@
       "attachments": [],
       "verificationIssues": [],
       "contentHash": "ceb5dd34f2b04b817ecd1cb4d58dd4bfddca99471b0ad0b3b4ae6c1de4ce8f8e",
+      "sourceAuthority": "official",
+      "remainingVacancies": "未核实",
+      "alternateUrls": []
+    },
+    {
+      "id": "auto-d9dcfdb8283ef7",
+      "sourceId": "gd-szpu",
+      "institution": "深圳职业技术大学",
+      "region": "广东",
+      "city": "深圳",
+      "type": "职业院校",
+      "kind": "faculty",
+      "title": "09.28 百万英才汇南粤┃深圳职业技术大学2026年第二批滚动招聘公告",
+      "url": "https://www.szpu.edu.cn/info/1046/23715.htm",
+      "publishedAt": null,
+      "deadline": null,
+      "rolling": false,
+      "headcount": null,
+      "majors": [],
+      "verifiedLevel": "lead",
+      "verifiedAt": null,
+      "firstSeenAt": "2026-10-29T12:14:40+08:00",
+      "lastSeenAt": "2027-01-01T15:32:25+08:00",
+      "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
+      "requirements": {},
+      "evidenceHints": [
+        "（2）报名时间：",
+        "本次招聘岗位为学校2026年度第二批滚动招聘计划，报名时间为2026年10月9日9:00至2026年10月19日17:00。",
+        "（二）招聘相关年龄、资格、工作经历等时间的计算，均截至2026年10月9日。岗位要求取得相关证书的，必须在2026年10月9日之前通过考试、认定或评审，且必须在报名时上传岗位要求的证书（只是通过考试、认定或评审但至报名截止时尚未取得证书的，视为不符合要求），且所取得的证书类别必须与岗位要求相一致。",
+        "经济学院"
+      ],
+      "attachments": [],
+      "verificationIssues": [],
+      "contentHash": "b7179d8bd75542afdb8ef7efce951bb81037b621ddefdf079c0a014d3740a2ba",
       "sourceAuthority": "official",
       "remainingVacancies": "未核实",
       "alternateUrls": []
@@ -11109,7 +11110,7 @@
       "verifiedLevel": "lead",
       "verifiedAt": null,
       "firstSeenAt": "2026-12-04T09:26:02+08:00",
-      "lastSeenAt": "2026-12-31T15:11:25+08:00",
+      "lastSeenAt": "2027-01-01T15:32:27+08:00",
       "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
       "requirements": {},
       "evidenceHints": [
@@ -11117,7 +11118,7 @@
       ],
       "attachments": [],
       "verificationIssues": [],
-      "contentHash": "3656bca5907a3159fe94893dffdd0d43aaa3173e754054ae6330aaaadd8b89d5",
+      "contentHash": "688ad6cbd5f36b3be786f9f104477a59dec3269ddcf8fa058c8df95c8968f530",
       "sourceAuthority": "official",
       "remainingVacancies": "未核实",
       "alternateUrls": []
@@ -11140,7 +11141,7 @@
       "verifiedLevel": "lead",
       "verifiedAt": null,
       "firstSeenAt": "2026-10-30T14:21:53+08:00",
-      "lastSeenAt": "2026-12-31T15:11:28+08:00",
+      "lastSeenAt": "2027-01-01T15:32:29+08:00",
       "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
       "requirements": {},
       "evidenceHints": [
@@ -11174,7 +11175,7 @@
       "verifiedLevel": "lead",
       "verifiedAt": null,
       "firstSeenAt": "2026-11-23T16:07:59+08:00",
-      "lastSeenAt": "2026-12-31T15:12:12+08:00",
+      "lastSeenAt": "2027-01-01T15:33:17+08:00",
       "summary": "官方公告已发现；经济学对应岗位、应届与港澳学历条件须逐项核验。",
       "requirements": {},
       "evidenceHints": [
@@ -11206,7 +11207,7 @@
       "url": "https://drc.sz.gov.cn/tzgg/",
       "priority": 100,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:10:37+08:00",
+      "checkedAt": "2027-01-01T15:31:36+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11224,7 +11225,7 @@
       "url": "https://www.gdass.org/Tzgg.shtml",
       "priority": 100,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:10:37+08:00",
+      "checkedAt": "2027-01-01T15:31:36+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11241,7 +11242,7 @@
       "url": "https://gdyjzx.gd.gov.cn/",
       "priority": 100,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:37+08:00",
+      "checkedAt": "2027-01-01T15:31:36+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11258,10 +11259,10 @@
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/",
       "priority": 100,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:10:37+08:00",
+      "checkedAt": "2027-01-01T15:31:36+08:00",
       "status": "ok",
       "announcementsRead": 2,
-      "leadsFound": 1,
+      "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://www.gzswdx.gov.cn/bszn/xyzp/",
       "scope": "访问1个入口，读取2则公告；入口扫描不代表该单位已穷尽"
@@ -11275,10 +11276,10 @@
       "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/",
       "priority": 100,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:10:37+08:00",
+      "checkedAt": "2027-01-01T15:31:36+08:00",
       "status": "ok",
       "announcementsRead": 6,
-      "leadsFound": 2,
+      "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/",
       "scope": "访问1个入口，读取6则公告；入口扫描不代表该单位已穷尽"
@@ -11292,7 +11293,7 @@
       "url": "https://www.gddx.gov.cn/",
       "priority": 100,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:37+08:00",
+      "checkedAt": "2027-01-01T15:31:36+08:00",
       "status": "partial",
       "announcementsRead": 3,
       "leadsFound": 1,
@@ -11312,7 +11313,7 @@
       "url": "https://www.gdaas.cn/iard/tzgg/index.html",
       "priority": 99,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:10:37+08:00",
+      "checkedAt": "2027-01-01T15:31:36+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11329,30 +11330,12 @@
       "url": "http://www.szps.gov.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:37+08:00",
+      "checkedAt": "2027-01-01T15:31:36+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
         "[Errno 104] Connection reset by peer"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
-    },
-    {
-      "id": "gd-party-40",
-      "institution": "韶关市委党校",
-      "region": "广东",
-      "city": "韶关",
-      "type": "党校",
-      "url": "http://www.sgdx.gov.cn/",
-      "priority": 99,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:40+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "<urlopen error [Errno -2] Name or service not known>"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -11365,7 +11348,7 @@
       "url": "http://www.mzsdx.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:40+08:00",
+      "checkedAt": "2027-01-01T15:31:42+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11383,12 +11366,12 @@
       "url": "http://www.zhswdx.cn",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:39+08:00",
+      "checkedAt": "2027-01-01T15:31:37+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
-        "robots.txt access restriction: HTTP 403"
+        "HTTP Error 403: Forbidden"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -11401,7 +11384,7 @@
       "url": "http://www.hzdx.gov.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:42+08:00",
+      "checkedAt": "2027-01-01T15:31:44+08:00",
       "status": "ok",
       "announcementsRead": 1,
       "leadsFound": 0,
@@ -11418,30 +11401,13 @@
       "url": "http://www.yjswdx.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:53+08:00",
+      "checkedAt": "2027-01-01T15:31:54+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [],
       "finalUrl": "http://www.yjswdx.cn/",
       "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
-    },
-    {
-      "id": "gd-party-45",
-      "institution": "中山市委党校",
-      "region": "广东",
-      "city": "中山",
-      "type": "党校",
-      "url": "http://www.zsswdx.gov.cn/",
-      "priority": 99,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:43+08:00",
-      "status": "ok",
-      "announcementsRead": 3,
-      "leadsFound": 1,
-      "errors": [],
-      "finalUrl": "http://www.zsswdx.gov.cn/",
-      "scope": "访问2个入口，读取3则公告；入口扫描不代表该单位已穷尽"
     },
     {
       "id": "gd-party-46",
@@ -11452,13 +11418,30 @@
       "url": "https://jmdx.jiangmen.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:48+08:00",
+      "checkedAt": "2027-01-01T15:31:49+08:00",
       "status": "ok",
       "announcementsRead": 1,
       "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://jmdx.jiangmen.cn/",
       "scope": "访问2个入口，读取1则公告；入口扫描不代表该单位已穷尽"
+    },
+    {
+      "id": "gd-party-45",
+      "institution": "中山市委党校",
+      "region": "广东",
+      "city": "中山",
+      "type": "党校",
+      "url": "http://www.zsswdx.gov.cn/",
+      "priority": 99,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:31:49+08:00",
+      "status": "ok",
+      "announcementsRead": 3,
+      "leadsFound": 0,
+      "errors": [],
+      "finalUrl": "http://www.zsswdx.gov.cn/",
+      "scope": "访问2个入口，读取3则公告；入口扫描不代表该单位已穷尽"
     },
     {
       "id": "gd-party-39",
@@ -11469,25 +11452,7 @@
       "url": "http://www.fsswdx.gov.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:40+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "<urlopen error [Errno -3] Temporary failure in name resolution>"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
-    },
-    {
-      "id": "gd-party-44",
-      "institution": "东莞市委党校",
-      "region": "广东",
-      "city": "东莞",
-      "type": "党校",
-      "url": "http://dx.dg.gov.cn/",
-      "priority": 99,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:43+08:00",
+      "checkedAt": "2027-01-01T15:31:39+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11505,7 +11470,7 @@
       "url": "http://stswdx.org.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:39+08:00",
+      "checkedAt": "2027-01-01T15:31:38+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11523,7 +11488,7 @@
       "url": "http://www.jieyang.gd.cn/jyswdx",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:59+08:00",
+      "checkedAt": "2027-01-01T15:31:58+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11540,13 +11505,31 @@
       "url": "https://gdswdx.gov.cn/p1/index.html",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:00+08:00",
+      "checkedAt": "2027-01-01T15:31:59+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://gdswdx.gov.cn/p1/index.html",
       "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
+    },
+    {
+      "id": "gd-party-44",
+      "institution": "东莞市委党校",
+      "region": "广东",
+      "city": "东莞",
+      "type": "党校",
+      "url": "http://dx.dg.gov.cn/",
+      "priority": 99,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:31:46+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
     },
     {
       "id": "gd-party-48",
@@ -11557,7 +11540,7 @@
       "url": "http://www.zjswdx.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:55+08:00",
+      "checkedAt": "2027-01-01T15:31:57+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11575,7 +11558,7 @@
       "url": "http://www.zgczswdx.net/website/index",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:57+08:00",
+      "checkedAt": "2027-01-01T15:31:57+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11593,7 +11576,25 @@
       "url": "http://ps.zhaoqing.gov.cn/",
       "priority": 99,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:10:56+08:00",
+      "checkedAt": "2027-01-01T15:31:57+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "<urlopen error timed out>"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
+    },
+    {
+      "id": "gd-party-40",
+      "institution": "韶关市委党校",
+      "region": "广东",
+      "city": "韶关",
+      "type": "党校",
+      "url": "http://www.sgdx.gov.cn/",
+      "priority": 99,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:31:41+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11611,7 +11612,7 @@
       "url": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/rsxx/zkzp/index.html",
       "priority": 98,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:01+08:00",
+      "checkedAt": "2027-01-01T15:32:01+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11629,31 +11630,13 @@
       "url": "https://www.gdaas.cn/tzggn/rczp/mindex.html",
       "priority": 98,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:02+08:00",
+      "checkedAt": "2027-01-01T15:32:02+08:00",
       "status": "ok",
       "announcementsRead": 2,
-      "leadsFound": 2,
+      "leadsFound": 1,
       "errors": [],
       "finalUrl": "https://www.gdaas.cn/tzggn/rczp/mindex.html",
       "scope": "访问1个入口，读取2则公告；入口扫描不代表该单位已穷尽"
-    },
-    {
-      "id": "gd-gzass",
-      "institution": "广州市社会科学院",
-      "region": "广东",
-      "city": "广州",
-      "type": "社科院",
-      "url": "https://www.gzass.gd.cn/",
-      "priority": 96,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:03+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "Empty page or client-rendered content"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
     },
     {
       "id": "gd-gm-recruit",
@@ -11664,12 +11647,30 @@
       "url": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/rsxx/zkzp/",
       "priority": 96,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:08+08:00",
+      "checkedAt": "2027-01-01T15:32:08+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
-        "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>"
+        "<urlopen error [Errno 104] Connection reset by peer>"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
+    },
+    {
+      "id": "gd-gzass",
+      "institution": "广州市社会科学院",
+      "region": "广东",
+      "city": "广州",
+      "type": "社科院",
+      "url": "https://www.gzass.gd.cn/",
+      "priority": 96,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:32:04+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "Empty page or client-rendered content"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -11682,7 +11683,7 @@
       "url": "https://www.gdis.org.cn/",
       "priority": 96,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:06+08:00",
+      "checkedAt": "2027-01-01T15:32:06+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11700,31 +11701,13 @@
       "url": "https://dx.nanjing.gov.cn/xwpd_0/tzgg_78621/",
       "priority": 84,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:09+08:00",
+      "checkedAt": "2027-01-01T15:32:09+08:00",
       "status": "ok",
       "announcementsRead": 2,
       "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://dx.nanjing.gov.cn/xwpd_0/tzgg_78621/",
       "scope": "访问1个入口，读取2则公告；入口扫描不代表该单位已穷尽"
-    },
-    {
-      "id": "gd-gdqy",
-      "institution": "广东轻工职业技术大学",
-      "region": "广东",
-      "city": "广州 / 佛山",
-      "type": "职业院校",
-      "url": "https://www.gdqy.edu.cn/",
-      "priority": 82,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:15+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
     },
     {
       "id": "gd-gdcvi",
@@ -11735,13 +11718,31 @@
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/index.htm",
       "priority": 82,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:10+08:00",
+      "checkedAt": "2027-01-01T15:32:10+08:00",
       "status": "ok",
       "announcementsRead": 3,
-      "leadsFound": 1,
+      "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://www.gdcvi.edu.cn/xyxx/tzgg/index.htm",
       "scope": "访问1个入口，读取3则公告；入口扫描不代表该单位已穷尽"
+    },
+    {
+      "id": "gd-gdqy",
+      "institution": "广东轻工职业技术大学",
+      "region": "广东",
+      "city": "广州 / 佛山",
+      "type": "职业院校",
+      "url": "https://www.gdqy.edu.cn/",
+      "priority": 82,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:32:16+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
     },
     {
       "id": "gd-szpu",
@@ -11752,13 +11753,13 @@
       "url": "https://www.szpu.edu.cn/",
       "priority": 82,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:15+08:00",
+      "checkedAt": "2027-01-01T15:32:17+08:00",
       "status": "ok",
-      "announcementsRead": 4,
-      "leadsFound": 4,
+      "announcementsRead": 5,
+      "leadsFound": 5,
       "errors": [],
       "finalUrl": "https://www.szpu.edu.cn/",
-      "scope": "访问2个入口，读取4则公告；入口扫描不代表该单位已穷尽"
+      "scope": "访问2个入口，读取5则公告；入口扫描不代表该单位已穷尽"
     },
     {
       "id": "gd-gdgm",
@@ -11769,7 +11770,7 @@
       "url": "https://www.gdgm.edu.cn/",
       "priority": 82,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:11+08:00",
+      "checkedAt": "2027-01-01T15:32:12+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11787,7 +11788,7 @@
       "url": "https://www.gdit.edu.cn/",
       "priority": 82,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:17+08:00",
+      "checkedAt": "2027-01-01T15:32:17+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11805,7 +11806,7 @@
       "url": "https://www.gdxzzy.edu.cn/",
       "priority": 82,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:18+08:00",
+      "checkedAt": "2027-01-01T15:32:18+08:00",
       "status": "ok",
       "announcementsRead": 5,
       "leadsFound": 0,
@@ -11822,7 +11823,7 @@
       "url": "https://www.gdcp.cn/",
       "priority": 82,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:17+08:00",
+      "checkedAt": "2027-01-01T15:32:18+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11840,7 +11841,7 @@
       "url": "https://sxdx.sx.gov.cn/col/col1483091/art/2026/art_2c28ecab43c34b0798f01e4ade2479e9.html",
       "priority": 81,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:21+08:00",
+      "checkedAt": "2027-01-01T15:32:18+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11857,7 +11858,7 @@
       "url": "https://rsc.jnu.edu.cn/",
       "priority": 78,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:30+08:00",
+      "checkedAt": "2027-01-01T15:32:32+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11875,7 +11876,7 @@
       "url": "https://rsc.gduf.edu.cn/",
       "priority": 78,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:23+08:00",
+      "checkedAt": "2027-01-01T15:32:26+08:00",
       "status": "ok",
       "announcementsRead": 2,
       "leadsFound": 0,
@@ -11892,7 +11893,7 @@
       "url": "https://rsc.wyu.edu.cn/",
       "priority": 78,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:32+08:00",
+      "checkedAt": "2027-01-01T15:32:37+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -11902,21 +11903,21 @@
       "scope": "本次未完成；不能据此判断无招聘"
     },
     {
-      "id": "gd-zcst",
-      "institution": "珠海科技学院",
+      "id": "gd-gdufe",
+      "institution": "广东财经大学",
       "region": "广东",
-      "city": "珠海",
+      "city": "广州 / 佛山",
       "type": "普通高校",
-      "url": "https://www.zcst.edu.cn/",
+      "url": "https://rsc.gdufe.edu.cn/",
       "priority": 78,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:34+08:00",
+      "checkedAt": "2027-01-01T15:32:21+08:00",
       "status": "ok",
-      "announcementsRead": 0,
+      "announcementsRead": 6,
       "leadsFound": 0,
       "errors": [],
-      "finalUrl": "https://www.zcst.edu.cn/",
-      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
+      "finalUrl": "https://rsc.gdufe.edu.cn/",
+      "scope": "访问3个入口，读取6则公告；入口扫描不代表该单位已穷尽"
     },
     {
       "id": "gd-gdufs",
@@ -11927,7 +11928,7 @@
       "url": "https://rsc.gdufs.edu.cn/",
       "priority": 78,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:26+08:00",
+      "checkedAt": "2027-01-01T15:32:31+08:00",
       "status": "ok",
       "announcementsRead": 6,
       "leadsFound": 1,
@@ -11944,30 +11945,30 @@
       "url": "https://rsc.scnu.edu.cn/",
       "priority": 78,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:32+08:00",
+      "checkedAt": "2027-01-01T15:32:36+08:00",
       "status": "ok",
       "announcementsRead": 6,
-      "leadsFound": 1,
+      "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://rsc.scnu.edu.cn/",
       "scope": "访问3个入口，读取6则公告；入口扫描不代表该单位已穷尽"
     },
     {
-      "id": "gd-gdufe",
-      "institution": "广东财经大学",
+      "id": "gd-zcst",
+      "institution": "珠海科技学院",
       "region": "广东",
-      "city": "广州 / 佛山",
+      "city": "珠海",
       "type": "普通高校",
-      "url": "https://rsc.gdufe.edu.cn/",
+      "url": "https://www.zcst.edu.cn/",
       "priority": 78,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:21+08:00",
+      "checkedAt": "2027-01-01T15:32:39+08:00",
       "status": "ok",
-      "announcementsRead": 6,
-      "leadsFound": 1,
+      "announcementsRead": 0,
+      "leadsFound": 0,
       "errors": [],
-      "finalUrl": "https://rsc.gdufe.edu.cn/",
-      "scope": "访问3个入口，读取6则公告；入口扫描不代表该单位已穷尽"
+      "finalUrl": "https://www.zcst.edu.cn/",
+      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
     },
     {
       "id": "gd-szu",
@@ -11978,7 +11979,7 @@
       "url": "https://hr.szu.edu.cn/",
       "priority": 78,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:31+08:00",
+      "checkedAt": "2027-01-01T15:32:35+08:00",
       "status": "ok",
       "announcementsRead": 6,
       "leadsFound": 0,
@@ -11995,12 +11996,49 @@
       "url": "https://pzrensc.peizheng.edu.cn/zpxx/index.htm",
       "priority": 78,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:36+08:00",
+      "checkedAt": "2027-01-01T15:32:40+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
         "<urlopen error [Errno 101] Network is unreachable>"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
+    },
+    {
+      "id": "js-party",
+      "institution": "中共江苏省委党校",
+      "region": "江苏",
+      "city": "南京",
+      "type": "党校",
+      "url": "https://www.sdx.js.cn/",
+      "priority": 69,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:32:41+08:00",
+      "status": "partial",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "Empty page or client-rendered content"
+      ],
+      "finalUrl": "https://www.sdx.js.cn/",
+      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
+    },
+    {
+      "id": "js-ass",
+      "institution": "江苏省社会科学院",
+      "region": "江苏",
+      "city": "南京",
+      "type": "社科院",
+      "url": "https://www.jsass.org.cn/",
+      "priority": 69,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:32:49+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "Empty page or client-rendered content"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -12013,30 +12051,12 @@
       "url": "https://dj.nantong.gov.cn/ntdjw/tzggt/",
       "priority": 69,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:44+08:00",
+      "checkedAt": "2027-01-01T15:32:48+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
-        "robots.txt access restriction: HTTP 403"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
-    },
-    {
-      "id": "js-ass",
-      "institution": "江苏省社会科学院",
-      "region": "江苏",
-      "city": "南京",
-      "type": "社科院",
-      "url": "https://www.jsass.org.cn/",
-      "priority": 69,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:46+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "Empty page or client-rendered content"
+        "HTTP Error 403: Forbidden"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -12049,32 +12069,13 @@
       "url": "https://ass.nanjing.gov.cn/ggtz/",
       "priority": 69,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:46+08:00",
+      "checkedAt": "2027-01-01T15:32:53+08:00",
       "status": "ok",
       "announcementsRead": 1,
-      "leadsFound": 1,
+      "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://ass.nanjing.gov.cn/ggtz/",
       "scope": "访问1个入口，读取1则公告；入口扫描不代表该单位已穷尽"
-    },
-    {
-      "id": "js-party",
-      "institution": "中共江苏省委党校",
-      "region": "江苏",
-      "city": "南京",
-      "type": "党校",
-      "url": "https://www.sdx.js.cn/",
-      "priority": 69,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:39+08:00",
-      "status": "partial",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "Empty page or client-rendered content"
-      ],
-      "finalUrl": "https://www.sdx.js.cn/",
-      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
     },
     {
       "id": "zj-party",
@@ -12085,7 +12086,7 @@
       "url": "https://www.zjdx.gov.cn/",
       "priority": 69,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:49+08:00",
+      "checkedAt": "2027-01-01T15:32:55+08:00",
       "status": "partial",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -12104,7 +12105,7 @@
       "url": "https://www.jaas.ac.cn/",
       "priority": 69,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:48+08:00",
+      "checkedAt": "2027-01-01T15:32:54+08:00",
       "status": "ok",
       "announcementsRead": 1,
       "leadsFound": 0,
@@ -12121,7 +12122,7 @@
       "url": "https://www.chineseafs.org/",
       "priority": 69,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:56+08:00",
+      "checkedAt": "2027-01-01T15:33:01+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -12129,41 +12130,6 @@
         "<urlopen error [Errno -2] Name or service not known>"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
-    },
-    {
-      "id": "bj-drc",
-      "institution": "国务院发展研究中心",
-      "region": "北京",
-      "city": "北京",
-      "type": "政府科研院所",
-      "url": "https://www.drc.gov.cn/",
-      "priority": 69,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:56+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "Empty page or client-rendered content"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
-    },
-    {
-      "id": "bj-ass",
-      "institution": "北京市社会科学院",
-      "region": "北京",
-      "city": "北京",
-      "type": "社科院",
-      "url": "https://www.bass.org.cn/xxgk/gsgg/",
-      "priority": 69,
-      "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:55+08:00",
-      "status": "ok",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [],
-      "finalUrl": "https://www.bass.org.cn/xxgk/gsgg/",
-      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
     },
     {
       "id": "bj-amr",
@@ -12174,30 +12140,31 @@
       "url": "https://www.amr.org.cn/",
       "priority": 69,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:55+08:00",
+      "checkedAt": "2027-01-01T15:32:59+08:00",
       "status": "ok",
       "announcementsRead": 1,
-      "leadsFound": 1,
+      "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://www.amr.org.cn/",
       "scope": "访问2个入口，读取1则公告；入口扫描不代表该单位已穷尽"
     },
     {
-      "id": "zj-jx-party",
-      "institution": "浙江红船干部学院 / 嘉兴市委党校",
-      "region": "浙江",
-      "city": "嘉兴",
-      "type": "党校",
-      "url": "https://www.zjhcgbxy.com/",
+      "id": "bj-drc",
+      "institution": "国务院发展研究中心",
+      "region": "北京",
+      "city": "北京",
+      "type": "政府科研院所",
+      "url": "https://www.drc.gov.cn/",
       "priority": 69,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:50+08:00",
-      "status": "ok",
-      "announcementsRead": 4,
-      "leadsFound": 1,
-      "errors": [],
-      "finalUrl": "https://www.zjhcgbxy.com/",
-      "scope": "访问1个入口，读取4则公告；入口扫描不代表该单位已穷尽"
+      "checkedAt": "2027-01-01T15:33:02+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "Empty page or client-rendered content"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
     },
     {
       "id": "bj-party",
@@ -12208,13 +12175,30 @@
       "url": "https://www.bai.gov.cn/bai/baixyxw/baitzgg/",
       "priority": 69,
       "mode": "listing",
-      "checkedAt": "2026-12-31T15:11:51+08:00",
+      "checkedAt": "2027-01-01T15:32:58+08:00",
       "status": "ok",
       "announcementsRead": 1,
       "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://www.bai.gov.cn/bai/baixyxw/baitzgg/",
       "scope": "访问1个入口，读取1则公告；入口扫描不代表该单位已穷尽"
+    },
+    {
+      "id": "zj-jx-party",
+      "institution": "浙江红船干部学院 / 嘉兴市委党校",
+      "region": "浙江",
+      "city": "嘉兴",
+      "type": "党校",
+      "url": "https://www.zjhcgbxy.com/",
+      "priority": 69,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:32:55+08:00",
+      "status": "ok",
+      "announcementsRead": 4,
+      "leadsFound": 0,
+      "errors": [],
+      "finalUrl": "https://www.zjhcgbxy.com/",
+      "scope": "访问1个入口，读取4则公告；入口扫描不代表该单位已穷尽"
     },
     {
       "id": "zj-ass",
@@ -12225,13 +12209,31 @@
       "url": "https://sky.zj.gov.cn/",
       "priority": 69,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:50+08:00",
+      "checkedAt": "2027-01-01T15:32:57+08:00",
       "status": "ok",
       "announcementsRead": 4,
-      "leadsFound": 1,
+      "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://sky.zj.gov.cn/",
       "scope": "访问3个入口，读取4则公告；入口扫描不代表该单位已穷尽"
+    },
+    {
+      "id": "bj-ass",
+      "institution": "北京市社会科学院",
+      "region": "北京",
+      "city": "北京",
+      "type": "社科院",
+      "url": "https://www.bass.org.cn/xxgk/gsgg/",
+      "priority": 69,
+      "mode": "listing",
+      "checkedAt": "2027-01-01T15:32:58+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "<urlopen error timed out>"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
     },
     {
       "id": "bj-cass",
@@ -12242,10 +12244,10 @@
       "url": "https://www.cass.cn/",
       "priority": 69,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:58+08:00",
+      "checkedAt": "2027-01-01T15:33:04+08:00",
       "status": "ok",
       "announcementsRead": 6,
-      "leadsFound": 5,
+      "leadsFound": 2,
       "errors": [],
       "finalUrl": "https://www.cass.cn/",
       "scope": "访问3个入口，读取6则公告；入口扫描不代表该单位已穷尽"
@@ -12259,7 +12261,25 @@
       "url": "https://renshi.nau.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:02+08:00",
+      "checkedAt": "2027-01-01T15:33:06+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "<urlopen error [Errno -2] Name or service not known>"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
+    },
+    {
+      "id": "js-njue",
+      "institution": "南京财经大学",
+      "region": "江苏",
+      "city": "南京",
+      "type": "普通高校",
+      "url": "https://rsc.njue.edu.cn/",
+      "priority": 58,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:33:05+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -12277,7 +12297,7 @@
       "url": "https://fzggw.jiangsu.gov.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:00+08:00",
+      "checkedAt": "2027-01-01T15:33:05+08:00",
       "status": "partial",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -12296,7 +12316,7 @@
       "url": "https://www.jvic.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:02+08:00",
+      "checkedAt": "2027-01-01T15:33:08+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -12314,47 +12334,12 @@
       "url": "https://www.jscc.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:03+08:00",
+      "checkedAt": "2027-01-01T15:33:09+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://www.jscc.edu.cn/",
-      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
-    },
-    {
-      "id": "js-njue",
-      "institution": "南京财经大学",
-      "region": "江苏",
-      "city": "南京",
-      "type": "普通高校",
-      "url": "https://rsc.njue.edu.cn/",
-      "priority": 58,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:01+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "<urlopen error [Errno -2] Name or service not known>"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
-    },
-    {
-      "id": "zj-zfc",
-      "institution": "浙江金融职业学院",
-      "region": "浙江",
-      "city": "杭州",
-      "type": "职业院校",
-      "url": "https://www.zfc.edu.cn/",
-      "priority": 58,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:07+08:00",
-      "status": "ok",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [],
-      "finalUrl": "https://www.zfc.edu.cn/",
       "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
     },
     {
@@ -12366,12 +12351,29 @@
       "url": "https://www.zjgsu.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:06+08:00",
+      "checkedAt": "2027-01-01T15:33:12+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [],
       "finalUrl": "https://www.zjgsu.edu.cn/",
+      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
+    },
+    {
+      "id": "zj-zfc",
+      "institution": "浙江金融职业学院",
+      "region": "浙江",
+      "city": "杭州",
+      "type": "职业院校",
+      "url": "https://www.zfc.edu.cn/",
+      "priority": 58,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:33:15+08:00",
+      "status": "ok",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [],
+      "finalUrl": "https://www.zfc.edu.cn/",
       "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
     },
     {
@@ -12383,7 +12385,7 @@
       "url": "https://jshrss.jiangsu.gov.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:11:58+08:00",
+      "checkedAt": "2027-01-01T15:33:05+08:00",
       "status": "partial",
       "announcementsRead": 5,
       "leadsFound": 0,
@@ -12394,20 +12396,20 @@
       "scope": "访问3个入口，读取5则公告；入口扫描不代表该单位已穷尽"
     },
     {
-      "id": "bj-cueb",
-      "institution": "首都经济贸易大学",
+      "id": "bj-hrss",
+      "institution": "北京市人社局事业单位招聘",
       "region": "北京",
       "city": "北京",
-      "type": "普通高校",
-      "url": "https://renshi.cueb.edu.cn/",
+      "type": "综合招聘平台",
+      "url": "https://rsj.beijing.gov.cn/xxgk/xxgkzt/sydwzp/",
       "priority": 58,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:15+08:00",
+      "mode": "listing",
+      "checkedAt": "2027-01-01T15:33:21+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
-        "<urlopen error [Errno -2] Name or service not known>"
+        "HTTP Error 404: Not Found"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -12420,7 +12422,7 @@
       "url": "https://www.zjtie.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:11+08:00",
+      "checkedAt": "2027-01-01T15:33:18+08:00",
       "status": "ok",
       "announcementsRead": 0,
       "leadsFound": 0,
@@ -12429,55 +12431,20 @@
       "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
     },
     {
-      "id": "bj-btbu",
-      "institution": "北京工商大学",
+      "id": "bj-cueb",
+      "institution": "首都经济贸易大学",
       "region": "北京",
       "city": "北京",
       "type": "普通高校",
-      "url": "https://rsc.btbu.edu.cn/",
+      "url": "https://renshi.cueb.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:18+08:00",
-      "status": "ok",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [],
-      "finalUrl": "https://inner.btbu.edu.cn/",
-      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
-    },
-    {
-      "id": "bj-hrss",
-      "institution": "北京市人社局事业单位招聘",
-      "region": "北京",
-      "city": "北京",
-      "type": "综合招聘平台",
-      "url": "https://rsj.beijing.gov.cn/xxgk/xxgkzt/sydwzp/",
-      "priority": 58,
-      "mode": "listing",
-      "checkedAt": "2026-12-31T15:12:15+08:00",
+      "checkedAt": "2027-01-01T15:33:22+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
-        "HTTP Error 404: Not Found"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
-    },
-    {
-      "id": "zj-hrss",
-      "institution": "浙江省人社厅",
-      "region": "浙江",
-      "city": "杭州",
-      "type": "综合招聘平台",
-      "url": "https://rlsbt.zj.gov.cn/",
-      "priority": 58,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:04+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "<urlopen error _ssl.c:994: The handshake operation timed out>"
+        "<urlopen error [Errno -2] Name or service not known>"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -12490,12 +12457,47 @@
       "url": "https://www.bjczy.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:22+08:00",
+      "checkedAt": "2027-01-01T15:33:24+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
         "Empty page or client-rendered content"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
+    },
+    {
+      "id": "bj-btbu",
+      "institution": "北京工商大学",
+      "region": "北京",
+      "city": "北京",
+      "type": "普通高校",
+      "url": "https://rsc.btbu.edu.cn/",
+      "priority": 58,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:33:24+08:00",
+      "status": "ok",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [],
+      "finalUrl": "https://inner.btbu.edu.cn/",
+      "scope": "访问1个入口，读取0则公告；入口扫描不代表该单位已穷尽"
+    },
+    {
+      "id": "zj-hrss",
+      "institution": "浙江省人社厅",
+      "region": "浙江",
+      "city": "杭州",
+      "type": "综合招聘平台",
+      "url": "https://rlsbt.zj.gov.cn/",
+      "priority": 58,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:33:10+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "<urlopen error _ssl.c:994: The handshake operation timed out>"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -12508,30 +12510,12 @@
       "url": "https://fzggw.zj.gov.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:05+08:00",
+      "checkedAt": "2027-01-01T15:33:11+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
         "<urlopen error _ssl.c:994: The handshake operation timed out>"
-      ],
-      "scope": "本次未完成；不能据此判断无招聘"
-    },
-    {
-      "id": "zj-zjbc",
-      "institution": "浙江商业职业技术学院",
-      "region": "浙江",
-      "city": "杭州",
-      "type": "职业院校",
-      "url": "https://www.zjbc.edu.cn/",
-      "priority": 58,
-      "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:11+08:00",
-      "status": "error",
-      "announcementsRead": 0,
-      "leadsFound": 0,
-      "errors": [
-        "<urlopen error [Errno -3] Temporary failure in name resolution>"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -12544,10 +12528,10 @@
       "url": "https://rsc.zufe.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:06+08:00",
+      "checkedAt": "2027-01-01T15:33:11+08:00",
       "status": "partial",
       "announcementsRead": 5,
-      "leadsFound": 4,
+      "leadsFound": 0,
       "errors": [
         "浙江财经大学2026年人才引进计划表.xlsx: Empty page or client-rendered content"
       ],
@@ -12555,20 +12539,20 @@
       "scope": "访问3个入口，读取5则公告；入口扫描不代表该单位已穷尽"
     },
     {
-      "id": "bj-bwu",
-      "institution": "北京物资学院",
-      "region": "北京",
-      "city": "北京",
-      "type": "普通高校",
-      "url": "https://rsc.bwu.edu.cn/",
+      "id": "zj-zjbc",
+      "institution": "浙江商业职业技术学院",
+      "region": "浙江",
+      "city": "杭州",
+      "type": "职业院校",
+      "url": "https://www.zjbc.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:21+08:00",
+      "checkedAt": "2027-01-01T15:33:18+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
-        "Empty page or client-rendered content"
+        "<urlopen error [Errno -3] Temporary failure in name resolution>"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     },
@@ -12581,12 +12565,30 @@
       "url": "https://www.biem.edu.cn/",
       "priority": 58,
       "mode": "homepage",
-      "checkedAt": "2026-12-31T15:12:23+08:00",
+      "checkedAt": "2027-01-01T15:33:29+08:00",
       "status": "error",
       "announcementsRead": 0,
       "leadsFound": 0,
       "errors": [
         "<urlopen error [Errno 101] Network is unreachable>"
+      ],
+      "scope": "本次未完成；不能据此判断无招聘"
+    },
+    {
+      "id": "bj-bwu",
+      "institution": "北京物资学院",
+      "region": "北京",
+      "city": "北京",
+      "type": "普通高校",
+      "url": "https://rsc.bwu.edu.cn/",
+      "priority": 58,
+      "mode": "homepage",
+      "checkedAt": "2027-01-01T15:33:24+08:00",
+      "status": "error",
+      "announcementsRead": 0,
+      "leadsFound": 0,
+      "errors": [
+        "Empty page or client-rendered content"
       ],
       "scope": "本次未完成；不能据此判断无招聘"
     }
@@ -12596,7 +12598,7 @@
       "query": "广东 (2026 OR 2027) 党校 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:42+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12604,7 +12606,7 @@
       "query": "广东 (2026 OR 2027) (社会科学院 OR 发展研究中心 OR 政府研究院) 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12612,7 +12614,7 @@
       "query": "广东 (2026 OR 2027) (高校 OR 大学 OR 职业学院) 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12620,7 +12622,7 @@
       "query": "江苏 (2026 OR 2027) 党校 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "江苏",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12628,7 +12630,7 @@
       "query": "江苏 (2026 OR 2027) (社会科学院 OR 发展研究中心 OR 政府研究院) 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "江苏",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12636,7 +12638,7 @@
       "query": "江苏 (2026 OR 2027) (高校 OR 大学 OR 职业学院) 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "江苏",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12644,7 +12646,7 @@
       "query": "浙江 (2026 OR 2027) 党校 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "浙江",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12652,7 +12654,7 @@
       "query": "浙江 (2026 OR 2027) (社会科学院 OR 发展研究中心 OR 政府研究院) 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "浙江",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12660,7 +12662,7 @@
       "query": "浙江 (2026 OR 2027) (高校 OR 大学 OR 职业学院) 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "浙江",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12668,7 +12670,7 @@
       "query": "北京 (2026 OR 2027) 党校 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "北京",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12676,7 +12678,7 @@
       "query": "北京 (2026 OR 2027) (社会科学院 OR 发展研究中心 OR 政府研究院) 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "北京",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12684,7 +12686,7 @@
       "query": "北京 (2026 OR 2027) (高校 OR 大学 OR 职业学院) 博士 招聘 (经济学 OR 金融学 OR 财政学)",
       "region": "北京",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12692,7 +12694,7 @@
       "query": "广州 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12700,7 +12702,7 @@
       "query": "深圳 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12708,7 +12710,7 @@
       "query": "珠海 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12716,7 +12718,7 @@
       "query": "汕头 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12724,7 +12726,7 @@
       "query": "佛山 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12732,7 +12734,7 @@
       "query": "韶关 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12740,7 +12742,7 @@
       "query": "河源 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12748,7 +12750,7 @@
       "query": "梅州 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12756,7 +12758,7 @@
       "query": "惠州 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12764,7 +12766,7 @@
       "query": "汕尾 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12772,7 +12774,7 @@
       "query": "东莞 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12780,7 +12782,7 @@
       "query": "中山 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12788,7 +12790,7 @@
       "query": "江门 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12796,7 +12798,7 @@
       "query": "阳江 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12804,7 +12806,7 @@
       "query": "湛江 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12812,7 +12814,7 @@
       "query": "茂名 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12820,7 +12822,7 @@
       "query": "肇庆 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12828,7 +12830,7 @@
       "query": "清远 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12836,7 +12838,7 @@
       "query": "潮州 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12844,7 +12846,7 @@
       "query": "揭阳 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12852,7 +12854,7 @@
       "query": "云浮 (2026 OR 2027) 党校 博士 招聘",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12860,7 +12862,7 @@
       "query": "深圳 光明区委党校 博士后 经济学 招聘 2026 2027",
       "region": "广东",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12868,7 +12870,7 @@
       "query": "南京 市委党校 经济学 科技创新 人文经济 2026 招聘 拟聘",
       "region": "江苏",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12876,7 +12878,7 @@
       "query": "常州 武进 党校 2026 招聘 拟聘 停招",
       "region": "江苏",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12884,7 +12886,7 @@
       "query": "义乌 党校 经济学 2026 招聘 拟聘 截止",
       "region": "浙江",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12892,7 +12894,7 @@
       "query": "嘉兴 党校 区域经济学 产业经济学 2026 招聘 后续",
       "region": "浙江",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     },
@@ -12900,7 +12902,7 @@
       "query": "绍兴 党校 2026 第二批 教师 经济学 招聘 岗位表",
       "region": "浙江",
       "status": "error",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "results": 0,
       "error": "robots.txt disallows this URL"
     }
@@ -12911,755 +12913,917 @@
       "url": "https://www.gdass.org/MessageInfo_10933.shtml",
       "sourceId": "gd-gdass",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:39+08:00"
     },
     {
       "title": "中共广州市委党校（广州行政学院）2026年公开招聘拟录用人员公示（第二批）",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202607/t20260714_10808.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校（广州行政学院）2026年公开招聘拟录用人员公示（第一批）",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202605/t20260527_10700.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校（广州行政学院）2026年公开招聘专业技术人员面试公告",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202604/t20260425_10669.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校(广州行政学院) 2025年第一次公开招聘拟录用人员公示（第三批）",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202512/t20251223_10451.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校(广州行政学院) 2025年第一次公开招聘拟录用人员公示（第二批）",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202511/t20251111_10374.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校(广州行政学院) 2025年第一次公开招聘拟录用人员公示（第一批）",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202507/t20250718_10192.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "广州市干部教育中心2025年集中公开招聘高校毕业生拟录用人员公示",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202507/t20250702_10176.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "广州市干部教育中心2025年集中公开招聘 高校毕业生考试综合成绩及入围体检 人员名单公告",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202505/t20250526_10097.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校（广州行政学院）2025年第一次公开招聘专业技术人员面试公告",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202505/t20250521_10090.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "广州市干部教育中心关于广东省事业单位2025年集中公开招聘高校毕业生资格复审和面试安排的公告",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202505/t20250513_10078.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校(广州行政学院) 2024年第一次公开招聘拟录用人员公示",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202405/t20240523_9698.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校2023年第一次公开招聘专业技术人员笔试成绩及进入面试人员公告",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202303/t20230323_8997.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共广州市委党校2022年第一次公开招聘 专业技术人员笔试成绩及进入面试人员公告",
       "url": "https://www.gzswdx.gov.cn/bszn/xyzp/202204/t20220414_8052.html",
       "sourceId": "gd-gz-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:40+08:00"
-    },
-    {
-      "title": "中共中山市委党校2026年公开招聘事业单位人员拟聘用人员名单公...",
-      "url": "http://www.zsswdx.gov.cn/gg/6953.htm",
-      "sourceId": "gd-party-45",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:10:47+08:00"
-    },
-    {
-      "title": "中共中山市委党校2026年公开招聘事业单位人员拟聘用人员名单公...",
-      "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2620031.html",
-      "sourceId": "gd-party-45",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:10:47+08:00"
-    },
-    {
-      "title": "中共中山市委党校2026年公开招聘事业单位人员考试综合成绩与入...",
-      "url": "http://www.zsswdx.gov.cn/gg/6918.htm",
-      "sourceId": "gd-party-45",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:10:47+08:00"
-    },
-    {
-      "title": "中共中山市委党校2024年第二期公开招聘事业单位人员拟聘用人员名单公示（第三批）“...",
-      "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2528422.html",
-      "sourceId": "gd-party-45",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:10:47+08:00"
-    },
-    {
-      "title": "中共中山市委党校2024年第二期公开招聘事业单位人员拟聘用人员名单公示（第二批）",
-      "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2494584.html",
-      "sourceId": "gd-party-45",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:10:47+08:00"
+      "detectedAt": "2027-01-01T15:31:43+08:00"
     },
     {
       "title": "中共江门市委党校2026年集中公开招聘高校毕业生直接业务考核公告",
       "url": "https://jmdx.jiangmen.cn/tzgg/xyzp/202605/t1068538.html",
       "sourceId": "gd-party-46",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:54+08:00"
+      "detectedAt": "2027-01-01T15:31:55+08:00"
     },
     {
       "title": "中共江门市委党校2025年集中招聘高层次和急需紧缺人才直接业务考核公告",
       "url": "https://jmdx.jiangmen.cn/tzgg/xyzp/202512/t1051211.html",
       "sourceId": "gd-party-46",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:10:54+08:00"
+      "detectedAt": "2027-01-01T15:31:55+08:00"
+    },
+    {
+      "title": "中共中山市委党校2026年公开招聘事业单位人员拟聘用人员名单公...",
+      "url": "http://www.zsswdx.gov.cn/gg/6953.htm",
+      "sourceId": "gd-party-45",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:31:53+08:00"
+    },
+    {
+      "title": "中共中山市委党校2026年公开招聘事业单位人员拟聘用人员名单公...",
+      "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2620031.html",
+      "sourceId": "gd-party-45",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:31:53+08:00"
+    },
+    {
+      "title": "中共中山市委党校2026年公开招聘事业单位人员考试综合成绩与入...",
+      "url": "http://www.zsswdx.gov.cn/gg/6918.htm",
+      "sourceId": "gd-party-45",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:31:53+08:00"
+    },
+    {
+      "title": "中共中山市委党校2024年第二期公开招聘事业单位人员拟聘用人员名单公示（第三批）“...",
+      "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2528422.html",
+      "sourceId": "gd-party-45",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:31:53+08:00"
+    },
+    {
+      "title": "中共中山市委党校2024年第二期公开招聘事业单位人员拟聘用人员名单公示（第二批）",
+      "url": "http://hrss.zs.gov.cn/tzgg/gggs/content/post_2494584.html",
+      "sourceId": "gd-party-45",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:31:53+08:00"
     },
     {
       "title": "2026年汕尾市公开招聘干部储备人才（中共汕尾市委党校招聘岗位）拟聘用人员公示 2026.07.14",
       "url": "https://gdswdx.gov.cn/p1/tzgg/20260714/38043.html",
       "sourceId": "gd-shanwei-party",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:03+08:00"
+      "detectedAt": "2027-01-01T15:32:02+08:00"
     },
     {
       "title": "广东省农业科学院2026年第二批公开招聘专业技术人员拟聘人员名单（第一批）公示",
       "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1343384.html",
       "sourceId": "gd-gdaas",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:03+08:00"
+      "detectedAt": "2027-01-01T15:32:03+08:00"
     },
     {
       "title": "广东省农业科学院2026年第一批公开招聘工作人员拟聘人员名单公示",
       "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1332716.html",
       "sourceId": "gd-gdaas",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:03+08:00"
+      "detectedAt": "2027-01-01T15:32:03+08:00"
     },
     {
       "title": "广东省农业科学院2026年集中公开招聘高校毕业生拟聘人员名单公示",
       "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1329617.html",
       "sourceId": "gd-gdaas",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:03+08:00"
+      "detectedAt": "2027-01-01T15:32:03+08:00"
     },
     {
       "title": "广东省农业科学院2026年第一批公开招聘资格复审及直接业务考核公告",
       "url": "http://www.gdaas.cn/tzggn/rczp/content/post_1327746.html",
       "sourceId": "gd-gdaas",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:03+08:00"
+      "detectedAt": "2027-01-01T15:32:03+08:00"
     },
     {
       "title": "中共南京市委党校（南京市行政学院、南京雨花台干部学院）2026年公开招聘拟聘用人...",
       "url": "https://dx.nanjing.gov.cn/xwpd_0/tzgg_78621/202607/t20260713_5875752.html",
       "sourceId": "js-nj-party",
       "region": "江苏",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "中共南京市委党校（南京市行政学院、南京雨花台干部学院）2025年公开招聘拟聘用人...",
       "url": "https://dx.nanjing.gov.cn/xwpd_0/tzgg_78621/202510/t20251016_5668598.html",
       "sourceId": "js-nj-party",
       "region": "江苏",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-30 广东建设职业技术学院2026年项目制（非事业编制）工作人员招聘拟聘人员公示（第二批）",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/0d342077b65d4223b1d7d988c18c93f8.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-24 广东建设职业技术学院2026年校编（非事业编制）辅导员招聘体检公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/bdea094f26644bcdb80d3c95e78f78e9.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-24 广东建设职业技术学院2026年第二批校编（非事业编制）工作人员招聘第二轮滚动补招体检公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/8525c2844e4a4a569e8432feab8f6e8a.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-23 广东建设职业技术学院2026年项目制（非事业编制）工作人员招聘拟聘人员公示（第一批）",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/e719c8e663a54ae084e864dcc2fbf938.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-23 广东建设职业技术学院2026年校编（非事业编制）辅导员招聘考试综合成绩公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/56f11a941e6b4901a939af3c402d8c45.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-23 广东建设职业技术学院2026年第二批校编（非事业编制）工作人员招聘第二轮滚动补招考试综合成绩公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/be8648ae0ddf4865bf9c947ab99e40f0.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-17 广东建设职业技术学院2026年校编（非事业编制）辅导员招聘面试公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/9e7f50024912473394e6d5916fda7a53.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-17 广东建设职业技术学院2026年第二批校编（非事业编制）工作人员招聘第二轮滚动补招面试公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/2294297022a24c429d67ca14fc413a62.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-17 广东建设职业技术学院2026年第二批校编（非事业编制）工作人员招聘拟聘人员公示",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/a37e119d2adc47579accb685554310c4.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-10 广东建设职业技术学院2026年校编（非事业编制）辅导员招聘考生笔试成绩及进入资格复审人员名单公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/917f728964be46c2898034c8a8726fcf.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-10 广东建设职业技术学院2026年第二批校编（非事业编制）工作人员招聘第二轮滚动补招考生笔试成绩及进入资格复审人员名单公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/ae98dad5398840e2b24a58cab79488ab.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-07 广东建设职业技术学院2026年公开招聘博士研究生体检公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/6cd4dae0c71b440998e6fbc105dc694d.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-02 广东建设职业技术学院2026年公开招聘博士研究生考核综合成绩公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/fb6598dd2986414caaa27c7db911b99f.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "2026-12-01 广东建设职业技术学院2026年项目制（非事业编制）工作人员招聘考生面试成绩及入围体检人员名单公告",
       "url": "https://www.gdcvi.edu.cn/xyxx/tzgg/a8ed8f2eb6a34f23b43c19379a246a67.htm",
       "sourceId": "gd-gdcvi",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:13+08:00"
-    },
-    {
-      "title": "12.25 深圳职业技术大学2026-2027学年招聘结果公示（九）",
-      "url": "https://www.szpu.edu.cn/info/1046/24146.htm",
-      "sourceId": "gd-szpu",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:20+08:00"
-    },
-    {
-      "title": "深圳职业技术大学2026-2027学年招聘结果公示（九） 12-25 2026",
-      "url": "https://www.szpu.edu.cn/info/1025/24145.htm",
-      "sourceId": "gd-szpu",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:20+08:00"
+      "detectedAt": "2027-01-01T15:32:12+08:00"
     },
     {
       "title": "广东金融学院大数据与人工智能学院2026年招聘第二批合同聘用制硕士专任教师拟聘人员公示",
       "url": "https://rsc.gduf.edu.cn/info/1045/2042.htm",
       "sourceId": "gd-gduf",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:29+08:00"
+      "detectedAt": "2027-01-01T15:32:33+08:00"
     },
     {
       "title": "广东金融学院国际教育学院2026年招聘合同聘用制专任教师（第二批）拟聘人员公示",
       "url": "https://rsc.gduf.edu.cn/info/1045/2028.htm",
       "sourceId": "gd-gduf",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:29+08:00"
-    },
-    {
-      "title": "2026年12月校医院公开招聘非事业编制工作人员的资格复审、笔试及面试公告",
-      "url": "https://rsc.gdufs.edu.cn/info/1016/13999.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "2026年12月总务后勤部公寓中心公开招聘非事业编制工作人员的资格复审及面试公告",
-      "url": "https://rsc.gdufs.edu.cn/info/1016/13989.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员资格复审公告",
-      "url": "https://rsc.gdufs.edu.cn/info/1093/12919.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员笔试成绩公告",
-      "url": "https://rsc.gdufs.edu.cn/info/1093/12859.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员拟聘人员公示",
-      "url": "https://rsc.gdufs.edu.cn/info/1093/13309.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员综合成绩表",
-      "url": "https://rsc.gdufs.edu.cn/info/1093/13049.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员5月27日面试成绩",
-      "url": "https://rsc.gdufs.edu.cn/info/1093/13039.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员5月26日面试成绩",
-      "url": "https://rsc.gdufs.edu.cn/info/1093/13029.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员5月25日面试成绩",
-      "url": "https://rsc.gdufs.edu.cn/info/1093/12999.htm",
-      "sourceId": "gd-gdufs",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:33+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年公开招聘教学科研人员体检递补公告（三）",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11964.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年公开招聘教学科研人员体检递补公告（二）",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11896.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年公开招聘教学科研人员体检递补公告",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11885.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年招聘实习指导教师（教学助理）拟聘人员公示",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11860.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年（第三批）招聘校编工作人员拟聘人员公示",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11859.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年公开招聘教学科研人员考试综合成绩及进入体检环节人员名单公…",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11855.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年（第三批）招聘校编工作人员考试成绩及进入体检环节人员名单…",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11854.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年（第三批）招聘校编工作人员面试公告",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11842.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年（第二批）招聘校编工作人员拟聘人员公示（二）",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11814.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年（第二批）招聘校编工作人员体检递补公告（二）",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11804.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年招聘实习指导教师（教学助理）面试公告",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11803.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年公开招聘教学科研人员资格复审及直接业务考核公告",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11800.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年集中公开招聘高校毕业生拟聘用人员公示",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11797.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年（第二批）招聘校编工作人员拟聘人员公示",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11768.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "广东行政职业学院2026年（第二批）招聘校编工作人员体检递补公告",
-      "url": "https://www.gdxzzy.edu.cn/info/1122/11660.htm",
-      "sourceId": "gd-gdppla",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:24+08:00"
-    },
-    {
-      "title": "华南师范大学2026年公开招聘工作人员笔试成绩公告",
-      "url": "https://rsc.scnu.edu.cn/a/20260506/1018.html",
-      "sourceId": "gd-scnu",
-      "region": "广东",
-      "detectedAt": "2026-12-31T15:11:38+08:00"
+      "detectedAt": "2027-01-01T15:32:33+08:00"
     },
     {
       "title": "广东财经大学2026年公开招聘辅导员成绩公告",
       "url": "https://rsc.gdufe.edu.cn/2026/0709/c7198a241308/page.htm",
       "sourceId": "gd-gdufe",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:29+08:00"
+      "detectedAt": "2027-01-01T15:32:28+08:00"
     },
     {
       "title": "广东财经大学2026年公开招聘辅导员笔试成绩公告",
       "url": "https://rsc.gdufe.edu.cn/2026/0703/c7198a241103/page.htm",
       "sourceId": "gd-gdufe",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:29+08:00"
+      "detectedAt": "2027-01-01T15:32:28+08:00"
     },
     {
       "title": "广东财经大学2026年公开招聘辅导员现场资格复审及面试通知",
       "url": "https://rsc.gdufe.edu.cn/2026/0706/c7198a241164/page.htm",
       "sourceId": "gd-gdufe",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:29+08:00"
+      "detectedAt": "2027-01-01T15:32:28+08:00"
     },
     {
       "title": "广东财经大学2025年集中公开招聘高层次和急需紧缺人才资格复审结...",
       "url": "https://rsc.gdufe.edu.cn/2025/0618/c7198a222499/page.htm",
       "sourceId": "gd-gdufe",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:29+08:00"
+      "detectedAt": "2027-01-01T15:32:28+08:00"
+    },
+    {
+      "title": "2026年12月校医院公开招聘非事业编制工作人员的资格复审、笔试及面试公告",
+      "url": "https://rsc.gdufs.edu.cn/info/1016/13999.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "2026年12月总务后勤部公寓中心公开招聘非事业编制工作人员的资格复审及面试公告",
+      "url": "https://rsc.gdufs.edu.cn/info/1016/13989.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员资格复审公告",
+      "url": "https://rsc.gdufs.edu.cn/info/1093/12919.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员笔试成绩公告",
+      "url": "https://rsc.gdufs.edu.cn/info/1093/12859.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员拟聘人员公示",
+      "url": "https://rsc.gdufs.edu.cn/info/1093/13309.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员综合成绩表",
+      "url": "https://rsc.gdufs.edu.cn/info/1093/13049.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员5月27日面试成绩",
+      "url": "https://rsc.gdufs.edu.cn/info/1093/13039.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员5月26日面试成绩",
+      "url": "https://rsc.gdufs.edu.cn/info/1093/13029.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "广东外语外贸大学2026年公开招聘事业编制工作人员5月25日面试成绩",
+      "url": "https://rsc.gdufs.edu.cn/info/1093/12999.htm",
+      "sourceId": "gd-gdufs",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:38+08:00"
+    },
+    {
+      "title": "华南师范大学2026年公开招聘工作人员笔试成绩公告",
+      "url": "https://rsc.scnu.edu.cn/a/20260506/1018.html",
+      "sourceId": "gd-scnu",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:42+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年公开招聘教学科研人员体检递补公告（三）",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11964.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年公开招聘教学科研人员体检递补公告（二）",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11896.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年公开招聘教学科研人员体检递补公告",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11885.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年招聘实习指导教师（教学助理）拟聘人员公示",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11860.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年（第三批）招聘校编工作人员拟聘人员公示",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11859.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年公开招聘教学科研人员考试综合成绩及进入体检环节人员名单公…",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11855.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年（第三批）招聘校编工作人员考试成绩及进入体检环节人员名单…",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11854.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年（第三批）招聘校编工作人员面试公告",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11842.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年（第二批）招聘校编工作人员拟聘人员公示（二）",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11814.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年（第二批）招聘校编工作人员体检递补公告（二）",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11804.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年招聘实习指导教师（教学助理）面试公告",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11803.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年公开招聘教学科研人员资格复审及直接业务考核公告",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11800.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年集中公开招聘高校毕业生拟聘用人员公示",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11797.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年（第二批）招聘校编工作人员拟聘人员公示",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11768.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
+    },
+    {
+      "title": "广东行政职业学院2026年（第二批）招聘校编工作人员体检递补公告",
+      "url": "https://www.gdxzzy.edu.cn/info/1122/11660.htm",
+      "sourceId": "gd-gdppla",
+      "region": "广东",
+      "detectedAt": "2027-01-01T15:32:24+08:00"
     },
     {
       "title": "南京市社会科学院及所属事业单位2026年公开招聘高层次人才拟聘用人员名单公示（二）",
       "url": "https://ass.nanjing.gov.cn/ggtz/202612/t20261228_6078145.html",
       "sourceId": "js-nj-ass",
       "region": "江苏",
-      "detectedAt": "2026-12-31T15:11:48+08:00"
+      "detectedAt": "2027-01-01T15:32:56+08:00"
     },
     {
       "title": "南京市社会科学院及所属事业单位2026年公开招聘高层次人才拟聘用人员名单公示（一）",
       "url": "https://ass.nanjing.gov.cn/ggtz/202610/t20261008_5921816.html",
       "sourceId": "js-nj-ass",
       "region": "江苏",
-      "detectedAt": "2026-12-31T15:11:48+08:00"
+      "detectedAt": "2027-01-01T15:32:56+08:00"
     },
     {
       "title": "南京市社会科学院及所属事业单位2026年公开招聘高层次人才资格复审通过人员名单",
       "url": "https://ass.nanjing.gov.cn/ggtz/202607/t20260716_5878426.html",
       "sourceId": "js-nj-ass",
       "region": "江苏",
-      "detectedAt": "2026-12-31T15:11:48+08:00"
+      "detectedAt": "2027-01-01T15:32:56+08:00"
     },
     {
       "title": "深圳大学关于转发深圳大学附属中学2026年5月面向2026年应届毕业生赴外公开招聘教师拟聘人员公示",
       "url": "https://hr.szu.edu.cn/info/1013/25551.htm",
       "sourceId": "gd-szu",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:41+08:00"
+      "detectedAt": "2027-01-01T15:32:46+08:00"
     },
     {
       "title": "转发：深圳大学总医院2026年9月公开选聘事业单位工作人员面试公告",
       "url": "https://hr.szu.edu.cn/info/1013/25341.htm",
       "sourceId": "gd-szu",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:41+08:00"
+      "detectedAt": "2027-01-01T15:32:46+08:00"
     },
     {
       "title": "深圳大学关于转发深圳大学附属中学2025年11月面向2026届应届毕业生赴外公开招聘教师拟聘人员公示",
       "url": "https://hr.szu.edu.cn/info/1013/24751.htm",
       "sourceId": "gd-szu",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:41+08:00"
+      "detectedAt": "2027-01-01T15:32:46+08:00"
     },
     {
       "title": "转发：深圳大学附属实验中学2026年5月面向2026年应届毕业生赴外公开招聘教师拟聘人员公示",
       "url": "https://hr.szu.edu.cn/info/1013/24681.htm",
       "sourceId": "gd-szu",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:41+08:00"
+      "detectedAt": "2027-01-01T15:32:46+08:00"
     },
     {
       "title": "深圳大学2026年7月公开选聘高层次人才拟聘人员公示",
       "url": "https://hr.szu.edu.cn/info/1017/25401.htm",
       "sourceId": "gd-szu",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:41+08:00"
+      "detectedAt": "2027-01-01T15:32:46+08:00"
     },
     {
       "title": "深圳大学2026年9月公开选聘高层次人才面试公告",
       "url": "https://hr.szu.edu.cn/info/1017/25371.htm",
       "sourceId": "gd-szu",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:41+08:00"
+      "detectedAt": "2027-01-01T15:32:46+08:00"
     },
     {
       "title": "深圳大学2025年12月公开选聘高层次人才面试公告",
       "url": "https://hr.szu.edu.cn/info/1017/21211.htm",
       "sourceId": "gd-szu",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:41+08:00"
+      "detectedAt": "2027-01-01T15:32:46+08:00"
     },
     {
       "title": "深圳大学2025年9月公开选聘高层次人才面试公告",
       "url": "https://hr.szu.edu.cn/info/1017/19841.htm",
       "sourceId": "gd-szu",
       "region": "广东",
-      "detectedAt": "2026-12-31T15:11:41+08:00"
+      "detectedAt": "2027-01-01T15:32:46+08:00"
     },
     {
       "title": "浙江省社会科学院2026年度公开招聘拟聘用人员公示 发布时间：2026-08-25 查看详情 >",
       "url": "https://sky.zj.gov.cn/gbrs_show?id=20356",
       "sourceId": "zj-ass",
       "region": "浙江",
-      "detectedAt": "2026-12-31T15:11:58+08:00"
+      "detectedAt": "2027-01-01T15:33:04+08:00"
     },
     {
       "title": "浙江省社会科学院2026年公开招聘补充考察人员公告 发布时间：2026-08-04 查看详情 >",
       "url": "https://sky.zj.gov.cn/gbrs_show?id=19026",
       "sourceId": "zj-ass",
       "region": "浙江",
-      "detectedAt": "2026-12-31T15:11:58+08:00"
+      "detectedAt": "2027-01-01T15:33:04+08:00"
     },
     {
       "title": "浙江省社会科学院2026年公开招聘拟考察人员通知 发布时间：2026-07-31 查看详情 >",
       "url": "https://sky.zj.gov.cn/gbrs_show?id=19942",
       "sourceId": "zj-ass",
       "region": "浙江",
-      "detectedAt": "2026-12-31T15:11:58+08:00"
+      "detectedAt": "2027-01-01T15:33:04+08:00"
     },
     {
       "title": "浙江省社会科学院2025年度公开招聘拟聘用人员公示 发布时间：2025-10-28 查看详情 >",
       "url": "https://sky.zj.gov.cn/gbrs_show?id=19460",
       "sourceId": "zj-ass",
       "region": "浙江",
-      "detectedAt": "2026-12-31T15:11:58+08:00"
+      "detectedAt": "2027-01-01T15:33:04+08:00"
     },
     {
       "title": "浙江省社会学院2025年公开招聘政治学研究岗位补充考察人员公告 发布时间：2025-07-29 查看详情 >",
       "url": "https://sky.zj.gov.cn/gbrs_show?id=20341",
       "sourceId": "zj-ass",
       "region": "浙江",
-      "detectedAt": "2026-12-31T15:11:58+08:00"
+      "detectedAt": "2027-01-01T15:33:04+08:00"
     },
     {
       "title": "浙江省社会科学院2025年公开招聘综合成绩 发布时间：2025-07-23 查看详情 >",
       "url": "https://sky.zj.gov.cn/gbrs_show?id=20476",
       "sourceId": "zj-ass",
       "region": "浙江",
-      "detectedAt": "2026-12-31T15:11:58+08:00"
+      "detectedAt": "2027-01-01T15:33:04+08:00"
     },
     {
       "title": "中国社会科学院2027年度公开招聘第一批专业技术人员补充公告",
       "url": "https://www.cass.cn/tongzhigonggao/202612/t20261230_6087914.shtml",
       "sourceId": "bj-cass",
       "region": "北京",
-      "detectedAt": "2026-12-31T15:12:06+08:00"
+      "detectedAt": "2027-01-01T15:33:11+08:00"
     }
   ],
   "reviewedChecks": {
-    "https://bs.bnu.edu.cn/bshzs/2746687546e2434192f9d60f81a249da.html": {
-      "url": "https://bs.bnu.edu.cn/bshzs/2746687546e2434192f9d60f81a249da.html",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+    "https://hr.szu.edu.cn/info/1016/25391.htm": {
+      "url": "https://hr.szu.edu.cn/info/1016/25391.htm",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "status": "unreachable",
-      "contentHash": "0d600c4a97742e7ce14cc010d64520b06a8c1e8b8245e51fd002c4e5c6a9dcd3",
+      "contentHash": "5362b6d99bd31448a00891d42da6e1d44a674e89a4b5717a5e3accf31b97e16b",
+      "changedAt": "2026-11-11T15:02:19+08:00",
       "error": "HTTP Error 404: Not Found"
     },
-    "https://www.gdaas.cn/tzggn/rczp/content/post_1331727.html": {
-      "url": "https://www.gdaas.cn/tzggn/rczp/content/post_1331727.html",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+    "https://ipp.scut.edu.cn/2025/0609/c36428a593582/page.htm": {
+      "url": "https://ipp.scut.edu.cn/2025/0609/c36428a593582/page.htm",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "status": "reachable",
-      "contentHash": "132e946b2c1884d8feba3865fb6d879810f1720c74217609ed1c19aae21c0c1d"
-    },
-    "https://www.zjdx.gov.cn/col/col1229656576/art/2025/art_a96cf7e1b13e42c69ff2b5368ac5e060.html": {
-      "url": "https://www.zjdx.gov.cn/col/col1229656576/art/2025/art_a96cf7e1b13e42c69ff2b5368ac5e060.html",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
-      "status": "reachable",
-      "contentHash": "2bbe66b9ca8eaf6f61cbdc6ef676af5d8bcc07f5531b071c95b992159393aa70",
+      "contentHash": "006c50d46444f47d7edf7be8708892905e442c0e70353f0776e6cdad5d24612c",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
-    "https://hr.szu.edu.cn/info/1070/25541.htm": {
-      "url": "https://hr.szu.edu.cn/info/1070/25541.htm",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+    "https://www.phbs.pku.edu.cn/info/1471/181291.htm": {
+      "url": "https://www.phbs.pku.edu.cn/info/1471/181291.htm",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "status": "reachable",
-      "contentHash": "b55d01a48412edf86dab347ec013a784d90ff99e83931bcae3d4652f57523c65",
-      "changedAt": "2026-12-16T19:57:37+08:00"
+      "contentHash": "114412036d0a4be3938e71038a2004bf76c26813dcc6dd8f3af12900b5ee3c8b",
+      "error": "<urlopen error timed out>"
     },
-    "https://m.gaoxiaojob.com/announcement/detail/452421.html": {
-      "url": "https://m.gaoxiaojob.com/announcement/detail/452421.html",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+    "https://rcite.gdufs.edu.cn/info/1139/3137.htm": {
+      "url": "https://rcite.gdufs.edu.cn/info/1139/3137.htm",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "status": "reachable",
-      "contentHash": "f8ac487fe1b9dcc653f2c67bfdfe91986a59f7dc6987e5c8f0ec647fdc5c8feb",
-      "changedAt": "2026-12-31T15:12:45+08:00",
-      "error": "Remote end closed connection without response"
+      "contentHash": "1ad5ffd9115f659e990fa1f6582daf4c84454d00ec6a01755389e1c381fa8fe4"
     },
-    "https://www-new.gwng.edu.cn/rsc/2026/0602/c992a108621/page.htm": {
-      "url": "https://www-new.gwng.edu.cn/rsc/2026/0602/c992a108621/page.htm",
-      "checkedAt": "2026-12-31T15:12:43+08:00",
+    "https://rsc.zjtie.edu.cn/2026/0312/c240a130787/page.htm": {
+      "url": "https://rsc.zjtie.edu.cn/2026/0312/c240a130787/page.htm",
+      "checkedAt": "2027-01-01T15:33:51+08:00",
       "status": "reachable",
-      "contentHash": "5af95005fa0cea6c9ffd40d00b213009f6cd0c5b65422e970147ac3b783477c6",
-      "changedAt": "2026-12-30T15:11:12+08:00"
+      "contentHash": "969ceb882a331eb3e01a5caef281460e636d15d7ed2de9180c07d98d03321a46",
+      "changedAt": "2026-12-31T15:13:05+08:00"
     },
-    "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261116_6040896.html": {
-      "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261116_6040896.html",
-      "checkedAt": "2026-12-31T15:12:44+08:00",
+    "https://gdnfu.edu.cn/a/xiaoyuangonggao/24333.html": {
+      "url": "https://gdnfu.edu.cn/a/xiaoyuangonggao/24333.html",
+      "checkedAt": "2027-01-01T15:33:53+08:00",
       "status": "reachable",
-      "contentHash": "68d35b2a4385cfa12c743bd86faf829ec22f5229a0fa4338e51dfc27228125f4"
+      "contentHash": "1e453e5788f299e6be58c13a4edb42b9be075aef17fea92e9d86f08066939de8",
+      "changedAt": "2026-12-29T15:39:28+08:00"
+    },
+    "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261118/i432494.html": {
+      "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261118/i432494.html",
+      "checkedAt": "2027-01-01T15:33:55+08:00",
+      "status": "reachable",
+      "contentHash": "2ba8cf676dc9f1f469033379a026abfdaf22a3c4a9c0b4e5176871a318767da7",
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    "https://rcite.gdufs.edu.cn/info/1124/3107.htm": {
+      "url": "https://rcite.gdufs.edu.cn/info/1124/3107.htm",
+      "checkedAt": "2027-01-01T15:33:56+08:00",
+      "status": "reachable",
+      "contentHash": "f2fff536d600375f89954a41be052336cd46f3c27afac43ce962415c71399698"
     },
     "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261123/i432681.html": {
       "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261123/i432681.html",
-      "checkedAt": "2026-12-31T15:12:45+08:00",
+      "checkedAt": "2027-01-01T15:33:56+08:00",
       "status": "reachable",
       "contentHash": "1ffa43a5caa38a52a0383ab64dddc37ff3fd3488aca0fae137d9c49e18d36224",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
+    "https://bs.bnu.edu.cn/bshzs/856ca3701b1143aa99c9845d17b5eebc.html": {
+      "url": "https://bs.bnu.edu.cn/bshzs/856ca3701b1143aa99c9845d17b5eebc.html",
+      "checkedAt": "2027-01-01T15:33:56+08:00",
+      "status": "reachable",
+      "contentHash": "74b625c53db19ee8b79887558b82f9578b42e903bc30d257ed448d8dcdfb8337"
+    },
+    "https://m.gaoxiaojob.com/announcement/detail/454332.html": {
+      "url": "https://m.gaoxiaojob.com/announcement/detail/454332.html",
+      "checkedAt": "2027-01-01T15:33:58+08:00",
+      "status": "reachable",
+      "contentHash": "5f6f8806dda6595730f4a1aba77fcc15779083758dea6cf91d8c6fbcaf9420db",
+      "changedAt": "2027-01-01T15:34:00+08:00",
+      "error": "<urlopen error timed out>"
+    },
+    "https://rlzy.gdbtu.edu.cn/info/1262/1351.htm": {
+      "url": "https://rlzy.gdbtu.edu.cn/info/1262/1351.htm",
+      "checkedAt": "2027-01-01T15:34:00+08:00",
+      "status": "reachable",
+      "contentHash": "698f363e73641f6551d989c554ee258a638be8f18a414e9eff85052917265702",
+      "error": "<urlopen error timed out>"
+    },
+    "https://www.gdqy.gov.cn/qyrlzybzj/gkmlpt/content/2/2221/post_2221349.html": {
+      "url": "https://www.gdqy.gov.cn/qyrlzybzj/gkmlpt/content/2/2221/post_2221349.html",
+      "checkedAt": "2027-01-01T15:34:00+08:00",
+      "status": "unreachable",
+      "error": "HTTP Error 405: Not Allowed"
+    },
     "https://www.zjyc.edu.cn/info/1028/21674.htm": {
       "url": "https://www.zjyc.edu.cn/info/1028/21674.htm",
-      "checkedAt": "2026-12-31T15:12:45+08:00",
+      "checkedAt": "2027-01-01T15:34:02+08:00",
       "status": "reachable",
       "contentHash": "a6bf21a31b384c39cba63e9b7bbdc26c78bf4ed5a8f2da9be4e603832eadf959",
       "error": "<urlopen error [Errno 101] Network is unreachable>",
       "changedAt": "2026-11-17T16:27:39+08:00"
     },
-    "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4916210.html": {
-      "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4916210.html",
-      "checkedAt": "2026-12-31T15:12:49+08:00",
+    "https://hr.uibe.edu.cn/jszp/zpxx/42a1c9a09c4c4457ac30438f6c253461.htm": {
+      "url": "https://hr.uibe.edu.cn/jszp/zpxx/42a1c9a09c4c4457ac30438f6c253461.htm",
+      "checkedAt": "2027-01-01T15:34:03+08:00",
       "status": "reachable",
-      "contentHash": "ec5b7ea239ee8b1a7df0fb391f812f2f4f55e748d8c2dafd77bc38ec9be20c0a",
+      "contentHash": "3de1726b950f563814931d783650e0a2785a29d3c60af20e99f655bc712179d6",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
-    "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4891473.html": {
-      "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4891473.html",
-      "checkedAt": "2026-12-31T15:12:49+08:00",
+    "https://zjacc.zufe.edu.cn/info/1505/18538.htm": {
+      "url": "https://zjacc.zufe.edu.cn/info/1505/18538.htm",
+      "checkedAt": "2027-01-01T15:34:03+08:00",
       "status": "reachable",
-      "contentHash": "009186435677c6c256bcb5d2da5fc5d80f4936459c7819fcbeea60d866462187",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "contentHash": "52463d9db7780488c31a0ec48250544a20eea4dd4184f4ab0374c6993c03fd90"
     },
-    "https://career.cuhk.edu.cn/job/view/id/470082": {
-      "url": "https://career.cuhk.edu.cn/job/view/id/470082",
-      "checkedAt": "2026-12-31T15:12:50+08:00",
-      "status": "reachable",
-      "contentHash": "26a79e4bc60711a9045a4060feb09e35129c769f71aea00fabd54b79c665f592",
-      "error": "The read operation timed out",
-      "changedAt": "2026-11-14T14:59:17+08:00"
-    },
-    "https://lingnan.sysu.edu.cn/article/3913": {
-      "url": "https://lingnan.sysu.edu.cn/article/3913",
-      "checkedAt": "2026-12-31T15:12:51+08:00",
+    "https://caqit.org.cn/tzgg/2026/12/913366.shtml": {
+      "url": "https://caqit.org.cn/tzgg/2026/12/913366.shtml",
+      "checkedAt": "2027-01-01T15:34:04+08:00",
       "status": "unreachable",
-      "error": "robots.txt access restriction: HTTP 403"
+      "error": "<urlopen error timed out>"
+    },
+    "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261116_6040896.html": {
+      "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202611/t20261116_6040896.html",
+      "checkedAt": "2027-01-01T15:34:04+08:00",
+      "status": "reachable",
+      "contentHash": "68d35b2a4385cfa12c743bd86faf829ec22f5229a0fa4338e51dfc27228125f4"
+    },
+    "https://www.zzjc.edu.cn/info/1026/20911.htm": {
+      "url": "https://www.zzjc.edu.cn/info/1026/20911.htm",
+      "checkedAt": "2027-01-01T15:34:05+08:00",
+      "status": "reachable",
+      "contentHash": "03be1aa647327231fe895dc2a0c3334e4091f98ceeb41178b244b7b79c1304c5"
+    },
+    "https://m.gaoxiaojob.com/announcement/detail/387113.html": {
+      "url": "https://m.gaoxiaojob.com/announcement/detail/387113.html",
+      "checkedAt": "2027-01-01T15:34:06+08:00",
+      "status": "reachable",
+      "contentHash": "b2062736ed855e4abc15905775203ad51059ef40c382fb591abefee5e423e30d",
+      "changedAt": "2027-01-01T15:34:08+08:00",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    "https://rlzy.baiyunu.edu.cn/info/1554/5308.htm": {
+      "url": "https://rlzy.baiyunu.edu.cn/info/1554/5308.htm",
+      "checkedAt": "2027-01-01T15:34:08+08:00",
+      "status": "reachable",
+      "contentHash": "f9deea7d69b32f33fefa9e9b1fc3225af674d34dc5630c0020b476cbdab97165"
+    },
+    "https://m.gaoxiaojob.com/announcement/detail/435286.html": {
+      "url": "https://m.gaoxiaojob.com/announcement/detail/435286.html",
+      "checkedAt": "2027-01-01T15:34:08+08:00",
+      "status": "reachable",
+      "contentHash": "2204e923e6756ad8b77b300f8ba0802a93f19fdfbebd6d4db16629d890fde5a1",
+      "changedAt": "2027-01-01T15:34:10+08:00"
+    },
+    "https://rsc.zufe.edu.cn/info/1073/3604.htm": {
+      "url": "https://rsc.zufe.edu.cn/info/1073/3604.htm",
+      "checkedAt": "2027-01-01T15:34:10+08:00",
+      "status": "reachable",
+      "contentHash": "5058f6f3c76b4c20d214a57638897ab72b38bbe5521756477c7b6dcf3d056ad2",
+      "changedAt": "2026-11-19T15:53:40+08:00"
+    },
+    "https://m.gaoxiaojob.com/announcement/detail/454194.html": {
+      "url": "https://m.gaoxiaojob.com/announcement/detail/454194.html",
+      "checkedAt": "2027-01-01T15:34:10+08:00",
+      "status": "reachable",
+      "contentHash": "eb84d15fb0515f1829e35c44eaa05d0b665d1fe57be87305079f72db4a17c74f",
+      "error": "<urlopen error timed out>",
+      "changedAt": "2027-01-01T15:34:12+08:00"
+    },
+    "https://fgw.sz.gov.cn/zwgk/qt/tzgg/content/post_13117697.html": {
+      "url": "https://fgw.sz.gov.cn/zwgk/qt/tzgg/content/post_13117697.html",
+      "checkedAt": "2027-01-01T15:34:11+08:00",
+      "status": "unreachable",
+      "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>"
+    },
+    "https://hr.szu.edu.cn/info/1070/25541.htm": {
+      "url": "https://hr.szu.edu.cn/info/1070/25541.htm",
+      "checkedAt": "2027-01-01T15:34:12+08:00",
+      "status": "reachable",
+      "contentHash": "b55d01a48412edf86dab347ec013a784d90ff99e83931bcae3d4652f57523c65",
+      "changedAt": "2026-12-16T19:57:37+08:00"
+    },
+    "https://cifer.pbcsf.tsinghua.edu.cn/info/1136/3905.htm": {
+      "url": "https://cifer.pbcsf.tsinghua.edu.cn/info/1136/3905.htm",
+      "checkedAt": "2027-01-01T15:34:14+08:00",
+      "status": "reachable",
+      "contentHash": "e60dfef95e94cdef99fc30591c58a9d1744b86235b279a4e3fd2ac590197fcfa"
+    },
+    "https://bs.bnu.edu.cn/bshzs/2746687546e2434192f9d60f81a249da.html": {
+      "url": "https://bs.bnu.edu.cn/bshzs/2746687546e2434192f9d60f81a249da.html",
+      "checkedAt": "2027-01-01T15:34:15+08:00",
+      "status": "unreachable",
+      "contentHash": "0d600c4a97742e7ce14cc010d64520b06a8c1e8b8245e51fd002c4e5c6a9dcd3",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://hr.szu.edu.cn/info/1016/25181.htm": {
+      "url": "https://hr.szu.edu.cn/info/1016/25181.htm",
+      "checkedAt": "2027-01-01T15:34:15+08:00",
+      "status": "reachable",
+      "contentHash": "d581462f374a4e0d88ea20edaef2d1bad2a8dd26475ca41db10919ddcbc4b786",
+      "changedAt": "2026-12-25T14:55:31+08:00"
     },
     "https://rsc.suda.edu.cn/08/eb/c276a723179/pagem.htm": {
       "url": "https://rsc.suda.edu.cn/08/eb/c276a723179/pagem.htm",
-      "checkedAt": "2026-12-31T15:12:52+08:00",
+      "checkedAt": "2027-01-01T15:34:15+08:00",
       "status": "reachable",
       "contentHash": "65573ee929bb871d8e79ab7d5d1d4f4fcc78f1866fc67855e63cf00f9ca7537e",
       "changedAt": "2026-12-18T13:53:17+08:00"
     },
+    "https://gda.gzhu.edu.cn/info/1097/5081.htm": {
+      "url": "https://gda.gzhu.edu.cn/info/1097/5081.htm",
+      "checkedAt": "2027-01-01T15:34:18+08:00",
+      "status": "unreachable",
+      "contentHash": "945665b296e1312a5e11e9d801696999b518ddd984e33e534937698fcd23bf3d",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    "https://www.phbs.pku.edu.cn/info/1471/181611.htm": {
+      "url": "https://www.phbs.pku.edu.cn/info/1471/181611.htm",
+      "checkedAt": "2027-01-01T15:34:18+08:00",
+      "status": "reachable",
+      "contentHash": "a15544cd92bff3daf94a43aa7b2a8fb529f74b862ad49258f7f9eb361a7ec95a",
+      "error": "<urlopen error timed out>"
+    },
+    "https://m.gaoxiaojob.com/job/detail/2435874.html": {
+      "url": "https://m.gaoxiaojob.com/job/detail/2435874.html",
+      "checkedAt": "2027-01-01T15:34:19+08:00",
+      "status": "reachable",
+      "contentHash": "e5c4cbf6c297a35e4868f1ec6d32c61e9d2dee13e5e457f88233d42ace69ded9",
+      "error": "<urlopen error timed out>",
+      "changedAt": "2027-01-01T15:34:20+08:00"
+    },
+    "https://gggl.just.edu.cn/rczp/list.htm": {
+      "url": "https://gggl.just.edu.cn/rczp/list.htm",
+      "checkedAt": "2027-01-01T15:34:20+08:00",
+      "status": "reachable",
+      "contentHash": "5e026bb425225a0c808d402e281a053cbead129b1ed8d677ad7c1c3bec92bbfc",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    "https://www.phbs.pku.edu.cn/info/1451/129371.htm": {
+      "url": "https://www.phbs.pku.edu.cn/info/1451/129371.htm",
+      "checkedAt": "2027-01-01T15:34:21+08:00",
+      "status": "reachable",
+      "contentHash": "2aa86a717c3e537dcc66d13b24f65d08b3eea0ad06eb89727855e592ff6194d3",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    "https://www.szpu.edu.cn/info/1025/22744.htm": {
+      "url": "https://www.szpu.edu.cn/info/1025/22744.htm",
+      "checkedAt": "2027-01-01T15:34:23+08:00",
+      "status": "reachable",
+      "contentHash": "4a812bd071e34f7ae7dd15874a1f73897741a2b2e494f3ceb960d27b190ff073",
+      "changedAt": "2026-11-25T17:04:53+08:00",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+    },
+    "https://www.pbcsf.tsinghua.edu.cn/info/1413/10819.htm": {
+      "url": "https://www.pbcsf.tsinghua.edu.cn/info/1413/10819.htm",
+      "checkedAt": "2027-01-01T15:34:24+08:00",
+      "status": "reachable",
+      "contentHash": "4770b7468d52f2640e25c70de80a233012cbc0e6a6068e8110466c0b8f402954"
+    },
+    "https://drc.sz.gov.cn/fzlm/sylb/content/post_11987365.html": {
+      "url": "https://drc.sz.gov.cn/fzlm/sylb/content/post_11987365.html",
+      "checkedAt": "2027-01-01T15:34:24+08:00",
+      "status": "unreachable",
+      "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>"
+    },
+    "https://www.nbufe.edu.cn/hhyc/show.htm?id=35717": {
+      "url": "https://www.nbufe.edu.cn/hhyc/show.htm?id=35717",
+      "checkedAt": "2027-01-01T15:34:24+08:00",
+      "status": "unreachable",
+      "error": "<urlopen error [Errno 101] Network is unreachable>",
+      "contentHash": "f2271dad78d8bb5c139e09048281a6b4f70adffd5fe62d803ed8604954017451"
+    },
+    "https://www-new.gwng.edu.cn/rsc/2026/0602/c992a108621/page.htm": {
+      "url": "https://www-new.gwng.edu.cn/rsc/2026/0602/c992a108621/page.htm",
+      "checkedAt": "2027-01-01T15:34:26+08:00",
+      "status": "reachable",
+      "contentHash": "5af95005fa0cea6c9ffd40d00b213009f6cd0c5b65422e970147ac3b783477c6",
+      "changedAt": "2026-12-30T15:11:12+08:00"
+    },
     "https://nubs.nju.edu.cn/d9/72/c8896a842098/pagem.htm": {
       "url": "https://nubs.nju.edu.cn/d9/72/c8896a842098/pagem.htm",
-      "checkedAt": "2026-12-31T15:12:52+08:00",
+      "checkedAt": "2027-01-01T15:34:26+08:00",
       "status": "reachable",
       "contentHash": "9470269a8d5ca7ee960c92b0d7d19a3c2a752fb1419745c860963b2dd711beff",
       "changedAt": "2026-12-16T03:51:29+08:00",
@@ -13667,381 +13831,92 @@
     },
     "https://www.zdpi.org.cn/txtread.php?id=20063&sid=112005": {
       "url": "https://www.zdpi.org.cn/txtread.php?id=20063&sid=112005",
-      "checkedAt": "2026-12-31T15:12:53+08:00",
+      "checkedAt": "2027-01-01T15:34:26+08:00",
       "status": "reachable",
       "contentHash": "6ba7a4ec7b8774c50ed8ec8526be85ef836b6f8ce8893d94111776e6fe4d1e99",
       "changedAt": "2026-12-16T03:50:52+08:00",
       "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
-    "https://www.gaoxiaojob.com/announcement/detail/445457.html": {
-      "url": "https://www.gaoxiaojob.com/announcement/detail/445457.html",
-      "checkedAt": "2026-12-31T15:12:53+08:00",
+    "https://www.gaoxiaojob.com/job/detail/2394086.html": {
+      "url": "https://www.gaoxiaojob.com/job/detail/2394086.html",
+      "checkedAt": "2027-01-01T15:34:28+08:00",
       "status": "reachable",
-      "contentHash": "b8a17e7ffa9eb26383e2e8ec8146ae57f6e7d9e91922fa0da5d0177565a6de89",
-      "changedAt": "2026-12-31T15:12:55+08:00",
+      "contentHash": "5b3fa6657a60719da18de3d30eff6f8370c2856ce078447f19293e9c9440a64a",
+      "changedAt": "2027-01-01T15:34:31+08:00",
       "error": "<urlopen error timed out>"
     },
-    "https://dx.nanjing.gov.cn/xwpd_0/tzgg_78621/202602/t20260206_5788860.html": {
-      "url": "https://dx.nanjing.gov.cn/xwpd_0/tzgg_78621/202602/t20260206_5788860.html",
-      "checkedAt": "2026-12-31T15:12:54+08:00",
+    "https://m.gaoxiaojob.com/announcement/detail/452421.html": {
+      "url": "https://m.gaoxiaojob.com/announcement/detail/452421.html",
+      "checkedAt": "2027-01-01T15:34:29+08:00",
       "status": "reachable",
-      "contentHash": "ef444d8647b9d783e5ed800ad6c4818252e33d6a177c46ac1f9a47dfda56363b"
-    },
-    "https://www.gaoxiaojob.com/job/detail/2397272.html": {
-      "url": "https://www.gaoxiaojob.com/job/detail/2397272.html",
-      "checkedAt": "2026-12-31T15:12:55+08:00",
-      "status": "reachable",
-      "contentHash": "834f76e2d928dc9239b999b503199ad44ab7276e10309516107795bd115e6901",
-      "changedAt": "2026-12-30T15:11:12+08:00",
-      "error": "<urlopen error timed out>"
-    },
-    "https://cifer.pbcsf.tsinghua.edu.cn/info/1136/3905.htm": {
-      "url": "https://cifer.pbcsf.tsinghua.edu.cn/info/1136/3905.htm",
-      "checkedAt": "2026-12-31T15:12:55+08:00",
-      "status": "reachable",
-      "contentHash": "e60dfef95e94cdef99fc30591c58a9d1744b86235b279a4e3fd2ac590197fcfa"
-    },
-    "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/rsxx/zkzp/content/post_12892460.html": {
-      "url": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/rsxx/zkzp/content/post_12892460.html",
-      "checkedAt": "2026-12-31T15:12:55+08:00",
-      "status": "unreachable",
-      "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>"
-    },
-    "https://www.gaoxiaojob.com/announcement/detail/442262.html": {
-      "url": "https://www.gaoxiaojob.com/announcement/detail/442262.html",
-      "checkedAt": "2026-12-31T15:12:56+08:00",
-      "status": "reachable",
-      "contentHash": "5429d4a26eac5a7a9c1cda8bd71fa4ab5b9699166929f028ec534f8c423927d2",
-      "changedAt": "2026-12-31T15:12:59+08:00",
-      "error": "<urlopen error timed out>"
-    },
-    "https://hr.szu.edu.cn/info/1016/25391.htm": {
-      "url": "https://hr.szu.edu.cn/info/1016/25391.htm",
-      "checkedAt": "2026-12-31T15:12:56+08:00",
-      "status": "unreachable",
-      "contentHash": "5362b6d99bd31448a00891d42da6e1d44a674e89a4b5717a5e3accf31b97e16b",
-      "changedAt": "2026-11-11T15:02:19+08:00",
-      "error": "HTTP Error 404: Not Found"
-    },
-    "https://rsc.zufe.edu.cn/info/1073/3759.htm": {
-      "url": "https://rsc.zufe.edu.cn/info/1073/3759.htm",
-      "checkedAt": "2026-12-31T15:12:56+08:00",
-      "status": "reachable",
-      "contentHash": "4019c287383f7a7a3f46083937f83a7c95c4648570074ee03ea25caaad21f482",
-      "changedAt": "2026-11-19T15:53:45+08:00"
-    },
-    "https://rcite.gdufs.edu.cn/info/1139/3137.htm": {
-      "url": "https://rcite.gdufs.edu.cn/info/1139/3137.htm",
-      "checkedAt": "2026-12-31T15:12:57+08:00",
-      "status": "reachable",
-      "contentHash": "1ad5ffd9115f659e990fa1f6582daf4c84454d00ec6a01755389e1c381fa8fe4"
-    },
-    "https://m.gaoxiaojob.com/job/detail/2432851.html": {
-      "url": "https://m.gaoxiaojob.com/job/detail/2432851.html",
-      "checkedAt": "2026-12-31T15:12:57+08:00",
-      "status": "reachable",
-      "contentHash": "10acc7c746613cd28f0f6feb9babe798c4a0d548251a8cc8319ea69bd61133d6",
-      "changedAt": "2026-12-23T14:30:12+08:00",
-      "error": "<urlopen error timed out>"
-    },
-    "https://caqit.org.cn/tzgg/2026/12/913366.shtml": {
-      "url": "https://caqit.org.cn/tzgg/2026/12/913366.shtml",
-      "checkedAt": "2026-12-31T15:12:58+08:00",
-      "status": "unreachable",
-      "error": "<urlopen error timed out>"
-    },
-    "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202603/c3348f852b544726a73c06049b1628e7.shtml": {
-      "url": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202603/c3348f852b544726a73c06049b1628e7.shtml",
-      "checkedAt": "2026-12-31T15:12:59+08:00",
-      "status": "unreachable",
-      "error": "robots.txt access restriction: HTTP 403"
-    },
-    "https://rsc.zjtie.edu.cn/2026/0312/c240a130787/page.htm": {
-      "url": "https://rsc.zjtie.edu.cn/2026/0312/c240a130787/page.htm",
-      "checkedAt": "2026-12-31T15:12:59+08:00",
-      "status": "reachable",
-      "contentHash": "969ceb882a331eb3e01a5caef281460e636d15d7ed2de9180c07d98d03321a46",
-      "changedAt": "2026-12-31T15:13:05+08:00"
+      "contentHash": "0dded37ee74a7a8f93bc6dfe6035dbeeffdb7d9b6b3e0fbbc6cc584286db70ac",
+      "changedAt": "2027-01-01T15:34:31+08:00",
+      "error": "Remote end closed connection without response"
     },
     "https://m.gaoxiaojob.com/announcement/detail/435339.html": {
       "url": "https://m.gaoxiaojob.com/announcement/detail/435339.html",
-      "checkedAt": "2026-12-31T15:12:59+08:00",
+      "checkedAt": "2027-01-01T15:34:31+08:00",
       "status": "reachable",
-      "contentHash": "3a0cb5b7838abe8dcda6c805916ab73a7e7087945aabf91a5ca9a3fd2167bee0",
-      "changedAt": "2026-12-30T15:11:54+08:00",
+      "contentHash": "b32d5c831cccb34a157e3254c6c4bb659f46b67b9959c02a17ff94e473228534",
+      "changedAt": "2027-01-01T15:34:33+08:00",
       "error": "<urlopen error timed out>"
     },
-    "https://gda.gzhu.edu.cn/info/1097/5081.htm": {
-      "url": "https://gda.gzhu.edu.cn/info/1097/5081.htm",
-      "checkedAt": "2026-12-31T15:13:01+08:00",
+    "https://m.gaoxiaojob.com/job/detail/2432851.html": {
+      "url": "https://m.gaoxiaojob.com/job/detail/2432851.html",
+      "checkedAt": "2027-01-01T15:34:31+08:00",
       "status": "reachable",
-      "contentHash": "945665b296e1312a5e11e9d801696999b518ddd984e33e534937698fcd23bf3d",
-      "error": "The read operation timed out"
-    },
-    "https://ipp.scut.edu.cn/2025/0609/c36428a593582/page.htm": {
-      "url": "https://ipp.scut.edu.cn/2025/0609/c36428a593582/page.htm",
-      "checkedAt": "2026-12-31T15:13:01+08:00",
-      "status": "reachable",
-      "contentHash": "006c50d46444f47d7edf7be8708892905e442c0e70353f0776e6cdad5d24612c",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4945757.html": {
-      "url": "https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4945757.html",
-      "checkedAt": "2026-12-31T15:13:03+08:00",
-      "status": "reachable",
-      "contentHash": "1073db6c6746939d6663b752b465df28e05086d78f6a6214248a914ed0c4f351",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    "https://www.nbufe.edu.cn/hhyc/show.htm?id=35717": {
-      "url": "https://www.nbufe.edu.cn/hhyc/show.htm?id=35717",
-      "checkedAt": "2026-12-31T15:13:04+08:00",
-      "status": "unreachable",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "contentHash": "f2271dad78d8bb5c139e09048281a6b4f70adffd5fe62d803ed8604954017451"
-    },
-    "https://m.gaoxiaojob.com/announcement/detail/435286.html": {
-      "url": "https://m.gaoxiaojob.com/announcement/detail/435286.html",
-      "checkedAt": "2026-12-31T15:13:04+08:00",
-      "status": "reachable",
-      "contentHash": "7a07fd59878c646d0ad24b43d860ea9124cbffea0b1de5d635eed8a58630282a",
-      "changedAt": "2026-12-30T15:11:26+08:00"
-    },
-    "https://zjacc.zufe.edu.cn/info/1505/18538.htm": {
-      "url": "https://zjacc.zufe.edu.cn/info/1505/18538.htm",
-      "checkedAt": "2026-12-31T15:13:05+08:00",
-      "status": "reachable",
-      "contentHash": "52463d9db7780488c31a0ec48250544a20eea4dd4184f4ab0374c6993c03fd90"
-    },
-    "https://rcite.gdufs.edu.cn/info/1124/3107.htm": {
-      "url": "https://rcite.gdufs.edu.cn/info/1124/3107.htm",
-      "checkedAt": "2026-12-31T15:13:06+08:00",
-      "status": "reachable",
-      "contentHash": "f2fff536d600375f89954a41be052336cd46f3c27afac43ce962415c71399698"
-    },
-    "https://hr.szu.edu.cn/info/1016/25181.htm": {
-      "url": "https://hr.szu.edu.cn/info/1016/25181.htm",
-      "checkedAt": "2026-12-31T15:13:06+08:00",
-      "status": "reachable",
-      "contentHash": "d581462f374a4e0d88ea20edaef2d1bad2a8dd26475ca41db10919ddcbc4b786",
-      "changedAt": "2026-12-25T14:55:31+08:00"
-    },
-    "https://rlzy.gdbtu.edu.cn/info/1262/1351.htm": {
-      "url": "https://rlzy.gdbtu.edu.cn/info/1262/1351.htm",
-      "checkedAt": "2026-12-31T15:13:07+08:00",
-      "status": "reachable",
-      "contentHash": "698f363e73641f6551d989c554ee258a638be8f18a414e9eff85052917265702",
+      "contentHash": "865f357f79ed4d9279b6bd635cbcab5678210b0728e9bedf0883bdcf214d0184",
+      "changedAt": "2027-01-01T15:34:35+08:00",
       "error": "<urlopen error timed out>"
-    },
-    "https://www.phbs.pku.edu.cn/info/1471/181291.htm": {
-      "url": "https://www.phbs.pku.edu.cn/info/1471/181291.htm",
-      "checkedAt": "2026-12-31T15:13:09+08:00",
-      "status": "reachable",
-      "contentHash": "114412036d0a4be3938e71038a2004bf76c26813dcc6dd8f3af12900b5ee3c8b",
-      "error": "<urlopen error timed out>"
-    },
-    "https://m.gaoxiaojob.com/announcement/detail/454194.html": {
-      "url": "https://m.gaoxiaojob.com/announcement/detail/454194.html",
-      "checkedAt": "2026-12-31T15:13:09+08:00",
-      "status": "reachable",
-      "contentHash": "251fb3632e1a9ecf671e463f5bd5acb11b95c3dd9252a15c338a26a8f04bf48d",
-      "error": "<urlopen error timed out>",
-      "changedAt": "2026-12-25T14:56:01+08:00"
-    },
-    "https://gdnfu.edu.cn/a/xiaoyuangonggao/24333.html": {
-      "url": "https://gdnfu.edu.cn/a/xiaoyuangonggao/24333.html",
-      "checkedAt": "2026-12-31T15:13:10+08:00",
-      "status": "reachable",
-      "contentHash": "1e453e5788f299e6be58c13a4edb42b9be075aef17fea92e9d86f08066939de8",
-      "changedAt": "2026-12-29T15:39:28+08:00"
-    },
-    "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitPostNew.jsp?FM_SYS_ID=gpy&page=2&postTypeCode=1": {
-      "url": "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitPostNew.jsp?FM_SYS_ID=gpy&page=2&postTypeCode=1",
-      "checkedAt": "2026-12-31T15:13:11+08:00",
-      "status": "reachable",
-      "contentHash": "c859788f0c45a6731d341cca8b46bab53b15cd4c83fa52c1175271cc369ebbd7",
-      "error": "<urlopen error [Errno 101] Network is unreachable>",
-      "changedAt": "2026-12-11T23:43:13+08:00"
-    },
-    "https://www.phbs.pku.edu.cn/info/1451/129371.htm": {
-      "url": "https://www.phbs.pku.edu.cn/info/1451/129371.htm",
-      "checkedAt": "2026-12-31T15:13:13+08:00",
-      "status": "reachable",
-      "contentHash": "2aa86a717c3e537dcc66d13b24f65d08b3eea0ad06eb89727855e592ff6194d3",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    "https://fgw.sz.gov.cn/zwgk/qt/tzgg/content/post_13117697.html": {
-      "url": "https://fgw.sz.gov.cn/zwgk/qt/tzgg/content/post_13117697.html",
-      "checkedAt": "2026-12-31T15:13:13+08:00",
-      "status": "unreachable",
-      "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>"
-    },
-    "https://rsc.gdufs.edu.cn/info/1083/13929.htm": {
-      "url": "https://rsc.gdufs.edu.cn/info/1083/13929.htm",
-      "checkedAt": "2026-12-31T15:13:17+08:00",
-      "status": "reachable",
-      "contentHash": "772e646ee4866f946d251e90f3a0052dbaaddf0ae5205848a915802ec884616f"
-    },
-    "https://www.gdqy.gov.cn/qyrlzybzj/gkmlpt/content/2/2221/post_2221349.html": {
-      "url": "https://www.gdqy.gov.cn/qyrlzybzj/gkmlpt/content/2/2221/post_2221349.html",
-      "checkedAt": "2026-12-31T15:13:18+08:00",
-      "status": "unreachable",
-      "error": "HTTP Error 405: Not Allowed"
-    },
-    "https://www.naujsc.edu.cn/2026/0527/c54a23777/page.htm": {
-      "url": "https://www.naujsc.edu.cn/2026/0527/c54a23777/page.htm",
-      "checkedAt": "2026-12-31T15:13:19+08:00",
-      "status": "reachable",
-      "contentHash": "bc978a5e8e1ead842f352129143d67171125202c3b22f2ce5bef9217fb038796",
-      "changedAt": "2026-12-16T19:57:12+08:00",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    "https://www.phbs.pku.edu.cn/info/1471/181611.htm": {
-      "url": "https://www.phbs.pku.edu.cn/info/1471/181611.htm",
-      "checkedAt": "2026-12-31T15:13:19+08:00",
-      "status": "reachable",
-      "contentHash": "a15544cd92bff3daf94a43aa7b2a8fb529f74b862ad49258f7f9eb361a7ec95a",
-      "error": "<urlopen error timed out>"
-    },
-    "https://hr.uibe.edu.cn/jszp/zpxx/42a1c9a09c4c4457ac30438f6c253461.htm": {
-      "url": "https://hr.uibe.edu.cn/jszp/zpxx/42a1c9a09c4c4457ac30438f6c253461.htm",
-      "checkedAt": "2026-12-31T15:13:20+08:00",
-      "status": "reachable",
-      "contentHash": "3de1726b950f563814931d783650e0a2785a29d3c60af20e99f655bc712179d6",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    "https://hr.szu.edu.cn/info/1070/23981.htm": {
-      "url": "https://hr.szu.edu.cn/info/1070/23981.htm",
-      "checkedAt": "2026-12-31T15:13:20+08:00",
-      "status": "reachable",
-      "contentHash": "406d77dad1f29103d89db2ae823c9eeae552a015a5000c77c5217423fa0b32c1"
-    },
-    "https://www.pbcsf.tsinghua.edu.cn/info/1413/10819.htm": {
-      "url": "https://www.pbcsf.tsinghua.edu.cn/info/1413/10819.htm",
-      "checkedAt": "2026-12-31T15:13:21+08:00",
-      "status": "reachable",
-      "contentHash": "4770b7468d52f2640e25c70de80a233012cbc0e6a6068e8110466c0b8f402954"
-    },
-    "https://rsc.zufe.edu.cn/info/1073/3604.htm": {
-      "url": "https://rsc.zufe.edu.cn/info/1073/3604.htm",
-      "checkedAt": "2026-12-31T15:13:23+08:00",
-      "status": "reachable",
-      "contentHash": "5058f6f3c76b4c20d214a57638897ab72b38bbe5521756477c7b6dcf3d056ad2",
-      "changedAt": "2026-11-19T15:53:40+08:00"
-    },
-    "https://rlzy.baiyunu.edu.cn/info/1554/5308.htm": {
-      "url": "https://rlzy.baiyunu.edu.cn/info/1554/5308.htm",
-      "checkedAt": "2026-12-31T15:13:23+08:00",
-      "status": "reachable",
-      "contentHash": "f9deea7d69b32f33fefa9e9b1fc3225af674d34dc5630c0020b476cbdab97165"
-    },
-    "https://m.gaoxiaojob.com/announcement/detail/454332.html": {
-      "url": "https://m.gaoxiaojob.com/announcement/detail/454332.html",
-      "checkedAt": "2026-12-31T15:13:24+08:00",
-      "status": "reachable",
-      "contentHash": "a816c36470b680aea3efe47959790ae7b8b65918ad5fb77af23c3e558700fa47",
-      "changedAt": "2026-12-31T15:13:25+08:00",
-      "error": "<urlopen error timed out>"
-    },
-    "https://www.hzcu.edu.cn/rczp/rczp/bshzpgg/zpgw.htm": {
-      "url": "https://www.hzcu.edu.cn/rczp/rczp/bshzpgg/zpgw.htm",
-      "checkedAt": "2026-12-31T15:13:24+08:00",
-      "status": "reachable",
-      "contentHash": "ddd3f11db859bd3ef7cba4f541ec129fba03c289175c8ad363f8c1b92fac9574"
     },
     "https://sz.bendibao.com/job/20261216/1016786.shtm": {
       "url": "https://sz.bendibao.com/job/20261216/1016786.shtm",
-      "checkedAt": "2026-12-31T15:13:25+08:00",
-      "status": "unreachable",
-      "error": "Empty page or client-rendered content"
-    },
-    "https://www.zjhcgbxy.com/gsgg/48723.jhtml": {
-      "url": "https://www.zjhcgbxy.com/gsgg/48723.jhtml",
-      "checkedAt": "2026-12-31T15:13:25+08:00",
-      "status": "reachable",
-      "contentHash": "4110284231891b018885472cc6af13437f68f7f9ea8b59190e5c27327ba5d9fe",
-      "error": "HTTP Error 500: "
-    },
-    "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitPostViewNew.jsp?FM_SYS_ID=gpy&postTypeCode=7&postId=DBB92B5BAFAC4E7EB28D3D1AF43ECFD4T50K": {
-      "url": "https://pzrszp.peizheng.edu.cn/product/recruit/website/RecruitPostViewNew.jsp?FM_SYS_ID=gpy&postTypeCode=7&postId=DBB92B5BAFAC4E7EB28D3D1AF43ECFD4T50K",
-      "checkedAt": "2026-12-31T15:13:25+08:00",
-      "status": "reachable",
-      "contentHash": "be6d520db1c202bca55680f38193e2eee6b56070809dd0afb14910bde490bd06"
-    },
-    "https://sxdx.sx.gov.cn/col/col1483091/art/2026/art_2c28ecab43c34b0798f01e4ade2479e9.html": {
-      "url": "https://sxdx.sx.gov.cn/col/col1483091/art/2026/art_2c28ecab43c34b0798f01e4ade2479e9.html",
-      "checkedAt": "2026-12-31T15:13:25+08:00",
-      "status": "reachable",
-      "contentHash": "9151f7baff9c8f4867b8cb6f213908a9071d475446ddc94099c237b19af4483a",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    "https://bs.bnu.edu.cn/bshzs/856ca3701b1143aa99c9845d17b5eebc.html": {
-      "url": "https://bs.bnu.edu.cn/bshzs/856ca3701b1143aa99c9845d17b5eebc.html",
-      "checkedAt": "2026-12-31T15:13:26+08:00",
-      "status": "reachable",
-      "contentHash": "74b625c53db19ee8b79887558b82f9578b42e903bc30d257ed448d8dcdfb8337"
-    },
-    "https://m.gaoxiaojob.com/announcement/detail/387113.html": {
-      "url": "https://m.gaoxiaojob.com/announcement/detail/387113.html",
-      "checkedAt": "2026-12-31T15:13:27+08:00",
-      "status": "reachable",
-      "contentHash": "d77f6cc7a80107e6b3ab016ee5a685a66bb99e5d1708d29c02685670c6c51218",
-      "changedAt": "2026-12-31T15:13:29+08:00",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    "https://m.gaoxiaojob.com/job/detail/2435874.html": {
-      "url": "https://m.gaoxiaojob.com/job/detail/2435874.html",
-      "checkedAt": "2026-12-31T15:13:28+08:00",
-      "status": "reachable",
-      "contentHash": "7bf90180fcf2808a87691359841f7b66138034f54c69b2c8012eeccb0b757cf5",
-      "error": "<urlopen error timed out>"
-    },
-    "https://drc.sz.gov.cn/fzlm/sylb/content/post_11987365.html": {
-      "url": "https://drc.sz.gov.cn/fzlm/sylb/content/post_11987365.html",
-      "checkedAt": "2026-12-31T15:13:29+08:00",
-      "status": "unreachable",
-      "error": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>"
-    },
-    "https://gggl.just.edu.cn/rczp/list.htm": {
-      "url": "https://gggl.just.edu.cn/rczp/list.htm",
-      "checkedAt": "2026-12-31T15:13:29+08:00",
-      "status": "reachable",
-      "contentHash": "5e026bb425225a0c808d402e281a053cbead129b1ed8d677ad7c1c3bec92bbfc",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    "https://www.zzjc.edu.cn/info/1026/20911.htm": {
-      "url": "https://www.zzjc.edu.cn/info/1026/20911.htm",
-      "checkedAt": "2026-12-31T15:13:29+08:00",
-      "status": "reachable",
-      "contentHash": "03be1aa647327231fe895dc2a0c3334e4091f98ceeb41178b244b7b79c1304c5"
-    },
-    "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261118/i432494.html": {
-      "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261118/i432494.html",
-      "checkedAt": "2026-12-31T15:13:29+08:00",
-      "status": "reachable",
-      "contentHash": "2ba8cf676dc9f1f469033379a026abfdaf22a3c4a9c0b4e5176871a318767da7",
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
-    },
-    "https://www.szpu.edu.cn/info/1025/22744.htm": {
-      "url": "https://www.szpu.edu.cn/info/1025/22744.htm",
-      "checkedAt": "2026-12-31T15:13:30+08:00",
-      "status": "reachable",
-      "contentHash": "4a812bd071e34f7ae7dd15874a1f73897741a2b2e494f3ceb960d27b190ff073",
-      "changedAt": "2026-11-25T17:04:53+08:00",
-      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-    },
-    "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202603/7c3618482d5f40fd83dbd5b3bb2932ec.shtml": {
-      "url": "https://hrss.suzhou.gov.cn/jsszhrss/gsgg/202603/7c3618482d5f40fd83dbd5b3bb2932ec.shtml",
-      "checkedAt": "2026-12-31T15:13:31+08:00",
+      "checkedAt": "2027-01-01T15:34:33+08:00",
       "status": "unreachable",
       "error": "robots.txt access restriction: HTTP 403"
     },
-    "https://www.gaoxiaojob.com/job/detail/2394086.html": {
-      "url": "https://www.gaoxiaojob.com/job/detail/2394086.html",
-      "checkedAt": "2026-12-31T15:13:32+08:00",
+    "https://rsc.gdufs.edu.cn/info/1083/13929.htm": {
+      "url": "https://rsc.gdufs.edu.cn/info/1083/13929.htm",
+      "checkedAt": "2027-01-01T15:34:35+08:00",
       "status": "reachable",
-      "contentHash": "53c0333ee8c32a0b11e248dcc8a563172e7a0f3798e19ab5779c0f5e34466023",
-      "changedAt": "2026-12-30T15:11:28+08:00",
+      "contentHash": "772e646ee4866f946d251e90f3a0052dbaaddf0ae5205848a915802ec884616f"
+    },
+    "https://career.cuhk.edu.cn/job/view/id/470082": {
+      "url": "https://career.cuhk.edu.cn/job/view/id/470082",
+      "checkedAt": "2027-01-01T15:34:35+08:00",
+      "status": "reachable",
+      "contentHash": "26a79e4bc60711a9045a4060feb09e35129c769f71aea00fabd54b79c665f592",
+      "error": "The read operation timed out",
+      "changedAt": "2026-11-14T14:59:17+08:00"
+    },
+    "https://www.hzcu.edu.cn/rczp/rczp/bshzpgg/zpgw.htm": {
+      "url": "https://www.hzcu.edu.cn/rczp/rczp/bshzpgg/zpgw.htm",
+      "checkedAt": "2027-01-01T15:34:37+08:00",
+      "status": "reachable",
+      "contentHash": "ddd3f11db859bd3ef7cba4f541ec129fba03c289175c8ad363f8c1b92fac9574"
+    },
+    "https://www.gaoxiaojob.com/job/detail/2397272.html": {
+      "url": "https://www.gaoxiaojob.com/job/detail/2397272.html",
+      "checkedAt": "2027-01-01T15:34:37+08:00",
+      "status": "reachable",
+      "contentHash": "f89823ca6e853cce98c604f2ef2e76b5627e9fef0a90bee2c4747630d972fb57",
+      "changedAt": "2027-01-01T15:34:38+08:00",
       "error": "<urlopen error timed out>"
+    },
+    "https://www.gaoxiaojob.com/announcement/detail/445457.html": {
+      "url": "https://www.gaoxiaojob.com/announcement/detail/445457.html",
+      "checkedAt": "2027-01-01T15:34:38+08:00",
+      "status": "reachable",
+      "contentHash": "0bbdd97af36a7467845ac62d0b1730a9170e2f5598b5ab874e451f74283c6558",
+      "changedAt": "2027-01-01T15:34:40+08:00",
+      "error": "<urlopen error timed out>"
+    },
+    "https://rsc.zufe.edu.cn/info/1073/3759.htm": {
+      "url": "https://rsc.zufe.edu.cn/info/1073/3759.htm",
+      "checkedAt": "2027-01-01T15:34:40+08:00",
+      "status": "reachable",
+      "contentHash": "4019c287383f7a7a3f46083937f83a7c95c4648570074ee03ea25caaad21f482",
+      "changedAt": "2026-11-19T15:53:45+08:00"
     }
   }
 }
