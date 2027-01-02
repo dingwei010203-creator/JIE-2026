@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastVerifiedAt": "2027-01-01T09:57:35+08:00",
+  "lastVerifiedAt": "2027-01-02T09:54:36+08:00",
   "reviewPolicy": "具体岗位依据正文和岗位表；只读到综合计划或转载线索的不提升为已核验具体岗位。",
   "jobs": [
     {
@@ -9790,42 +9790,42 @@
       "summary": "经济学相关博士后待核线索：农业产业与经营主体，转载要求35岁以下、已获或即将获博士、相关成果和定量方法。官方本批微信原文未读，人数/截止/空额未确认。"
     },
     {
-      "headcount": null,
+      "headcount": 1,
       "rolling": false,
-      "verifiedAt": "2026-12-20T09:43:44+08:00",
+      "verifiedAt": "2027-01-02T09:54:36+08:00",
       "firstSeenAt": "2026-12-20T09:43:44+08:00",
-      "remainingVacancies": "转载计划1名未核官方本批原文，headcount=null；当前空额待确认",
+      "remainingVacancies": "官方原计划1名；本次未确认当前剩余空额，不将原计划人数视作剩余名额。",
       "id": "sysu-ndi-research-assistant-20261218-lead",
       "institution": "中山大学国家发展研究院",
       "region": "广东",
       "city": "广州",
       "type": "普通高校",
       "kind": "faculty",
-      "title": "科研助理 · 硕士及以上、第三方劳务派遣（原文待核）",
-      "positionCode": "12月18日转载／科研助理",
-      "url": "https://m.gaoxiaojob.com/announcement/detail/454194.html",
+      "title": "科研助理 · 硕士及以上、第三方劳务派遣（非博士专岗）",
+      "positionCode": "科研助理（官方正文未列代码）",
+      "url": "https://lingnan.sysu.edu.cn/article/3809",
       "alternateUrls": [
-        "https://mp.weixin.qq.com/s/eR_YP9wZm3zSVBRODWkbog"
+        "https://mp.weixin.qq.com/s/eR_YP9wZm3zSVBRODWkbog",
+        "https://m.gaoxiaojob.com/announcement/detail/454194.html"
       ],
-      "publishedAt": null,
-      "startDate": "2026-12-18",
+      "publishedAt": "2026-12-21",
+      "startDate": "2026-12-21",
       "deadline": "2027-01-07",
-      "verifiedLevel": "lead",
-      "sourceAuthority": "repost",
+      "verifiedLevel": "position",
+      "sourceAuthority": "official",
       "affiliation": "中山大学所属研究院，非政府直属科研院所；科研支持岗为第三方劳务派遣，并非博士专岗",
       "majors": [
-        "经济学",
-        "管理学等相关专业（转载）"
+        "经济学、管理学等相关专业"
       ],
       "requirements": {
-        "education": "转载为全日制大学硕士及以上学历，经济学、管理学等相关专业；不是博士专门招聘，正式资格待核",
-        "freshGraduate": "未明确应届届别和未获证可否申请，不推定2026届符合",
-        "ageText": "转载正文未列年龄上限，不能据此视作不限年龄",
-        "partyText": "转载未单列党员条件；官方具体要求待核",
-        "overseas": "未列港澳及境外学历认证、专业比对与材料时限，待确认",
-        "research": "专职协助教师学术研究：文献、数据、实地调研、研究及政策咨询报告；须学术写作、研究方法和数据工具（Stata/SPSS/Python/R等）、英文阅读翻译能力，数据处理经验优先",
-        "employment": "转载明确第三方劳务派遣，工作地点中山大学南校园；不视作事业编、博士专任教师或独立科研编制岗",
-        "application": "转载正文明确2026年12月18日至2027年1月7日邮件报名，提交简历、身份证、学历学位证等；原文待核，不把认证或获证时限推作报名截止"
+        "education": "官方要求全日制大学硕士及以上学历，经济学、管理学等相关专业；并非博士专门招聘。",
+        "freshGraduate": "官方未限定毕业届别，未明确未获证可否申请及获证节点，不据公告年份推定2026届符合。",
+        "ageText": "官方具体正文未列年龄上限，其他审核条件待确认。",
+        "partyText": "官方具体正文未单列必须党员条件，后续审核要求待确认。",
+        "overseas": "官方未列港澳及境外学历认证、专业比对与材料时限，待确认。",
+        "research": "协助教师团队开展文献、数据、调研及研究报告、政策咨询报告工作；要求学术写作、数据分析工具（Stata/SPSS/Python/R等）、英文阅读翻译和协作能力，数据处理经验优先；正文未列量化论文门槛。",
+        "employment": "官方明确第三方劳务派遣；广州校区南校园，薪资面议、五险一金。属于高校科研支持岗，不是博士专任教师或独立科研编制岗。",
+        "application": "官方报名2026年12月21日至2027年1月7日，邮件提交简历、身份证、学历学位证等，标题注明岗位及姓名；正文未列截止时刻、独立岗位表或表单附件。官方开始日与转载12月18日不同，以12月21日为准。"
       },
       "evidence": [
         {
@@ -9839,9 +9839,18 @@
         {
           "note": "实读学院人才招聘列表，目前对应国发院助理入口标9月10日，未在该列表定位12月本批；不把列表访问成功当本批岗位核验。",
           "url": "https://lingnan.sysu.edu.cn/Recruitment"
+        },
+        {
+          "note": "2027年1月2日实读岭南学院官方具体招聘全文及人才招聘列表。正文发布12月21日，原计划1名；核对经济学/管理学全日制硕士及以上、研究及数据能力、第三方劳务派遣、12月21日至1月7日报名。更正既有转载的12月18日起始日，保留历史证据；未列代码、年龄、党员及境外认证时限，不补推。",
+          "url": "https://lingnan.sysu.edu.cn/article/3809"
+        },
+        {
+          "note": "本次定向检索后续更正、延期和拟聘/招满信息，并检查学院人才招聘列表，未确认针对本批的更新；未列剩余空额。本批具体正文可读，核验至position；无独立岗位附件可供核对，不保证后续信息穷尽覆盖。",
+          "url": "https://lingnan.sysu.edu.cn/Recruitment"
         }
       ],
-      "summary": "补充科研支持待核线索：经济学/管理学硕士及以上，第三方劳务派遣、非博士专岗。转载正文报名12月18日至1月7日；官方本批原文、资格与空额未核。"
+      "summary": "1月2日实读官方具体岗位，原计划1名，经济学/管理学硕士及以上，第三方劳务派遣科研支持岗、非博士专岗。官方发布及报名开始为12月21日（更正转载12月18日），2027年1月7日截止；港澳认证与未列资格待确认。",
+      "reviewNeeded": false
     },
     {
       "headcount": null,
